@@ -1,6 +1,6 @@
 # Apéry factorization down-sets and Wilf's conjecture: an exact slack formula and the criteria it gives
 
-**Result type: THEOREM (sufficient criteria, fully proved), plus a computer-assisted proof of Wilf's inequality for e = 4 with m ≤ 63, e = 5 with m ≤ 37, e = 6 with m ≤ 26 and e = 7 with m ≤ 22 (§14.1; known before for m ≤ 19). No counterexample. Wilf's conjecture for e = 5 is not settled here.**
+**Proved sufficient criteria and computer-assisted proofs of Wilf's inequality in the multiplicity ranges of §14.1. No Wilf counterexample found.**
 
 Notation throughout: S ≠ ℕ is a numerical semigroup with multiplicity m ≥ 2, minimal generators m < a_1 < … < a_k (so e = k + 1 ≥ 2), conductor c, genus g, n = c − g, and W = e·n − c = k·n − g.
 
@@ -23,13 +23,13 @@ Notation throughout: S ≠ ℕ is a numerical semigroup with multiplicity m ≥ 
 | – | Wilf-type inequality for weighted down-set *tiles* without Apéry minimality (the closing question of Hellus–Rechenauer–Waldi) | **open**; no counterexample in §8 |
 | T | W = Σ_t μ(t)·δ(t) + e(θ*) and **W ≥ w(B, r)**, a number computed from the tile alone (no generator sizes) | proved (§14) |
 | T1 | Wilf's inequality for every numerical semigroup of multiplicity m ≤ 15, by checking w ≥ 0 on all 7 693 362 tiles of those sizes | proved, computer-assisted (§14); **not new**: the literature has m ≤ 19 |
-| T2 | Wilf's inequality for every numerical semigroup with e = 4 and m ≤ 63, e = 5 and m ≤ 37, e = 6 and m ≤ 26, e = 7 and m ≤ 22 | proved, computer-assisted (§14.1); for 20 ≤ m not in the sources checked, novelty not established |
+| T2 | Wilf's inequality for every numerical semigroup with e = 4 and m ≤ 63, e = 5 and m ≤ 37, e = 6 and m ≤ 26, e = 7 and m ≤ 22 | proved, computer-assisted (§14.1). See §10 for prior coverage. |
 | N | Every chain top is a maximal cell iff B is a simplex Δ_L; for tiles with k ≥ 2 only Δ_1 | proved (§14.1) |
 | – | Hellus–Rechenauer–Waldi tile inequality for weights compatible with the tiling | proved for m ≤ 15, computer-assisted (§14.1); open beyond |
 | – | Strong tile inequality e(θ) ≥ 0 for all shifts θ (it would give W ≥ Σ δ(top), "anti-carries ≥ carries") | **false**: holds for all 476 792 tiles with m ≤ 13, fails for 3 tiles with m = 14 and 5 with m = 15, and for the semigroup ⟨14, 22, 23, 48, 49, 57, 61⟩ (§14); the failures deepen with m (least value −4 at k = 4, m = 29), but none occurs for k = 3 up to m = 63 |
 | – | Conjecture T: w(B, r) ≥ 0 for every tile of every size (implies Wilf) | **conjectured**; true for m ≤ 15, for k = 3, 4, 5, 6 up to m = 63, 37, 26, 22, and on 19.0 million ray semigroups with e = 4..7 (§14.1) |
 
-What the criteria reach (exact counts in §9): Theorem C certifies W ≥ 0 for every one of the 34 776 387 semigroups with e = 5 in the first three exhaustive scans, for 11 731 460 more on stabilized rays, and for every numerical semigroup of genus ≤ 25. Corollary G1, a closed formula in m, e and the number of gaps in the last window, certifies 34 685 075 of the 34 776 387. Of these semigroups 24 592 298 have type ≥ 5, where the classical criterion t ≤ e − 1 does not apply.
+In §9, Theorem C certifies W ≥ 0 for all 34 776 387 semigroups with e = 5 in the first three exhaustive scans, for 11 731 460 more at the fixed ray height Q = 12, and for every numerical semigroup of genus ≤ 25. Corollary G1, a closed formula in m, e and the number of gaps in the last window, certifies 34 685 075 of the 34 776 387. Of these semigroups 24 592 298 have type ≥ 5, where the classical criterion t ≤ e − 1 does not apply.
 
 What they do not reach: these are lower bounds, not Wilf. Theorem G needs d ≲ √((e−2)m), and the semigroups with the smallest Wilf numbers have d near m/2. Theorem C would give Wilf for all semigroups if the Apéry elements in [c, c+m) could never crowd the top of that window (Conjecture C); I have no proof of that, and shape alone does not give it (§7). That is the first remaining obstacle (§12).
 
@@ -218,7 +218,7 @@ Consequence. For unit weights the slack in Lemma 2 is σ(B) = Σ_{x,i} (L − |t
 
 So in these ranges weight-minimality is not what makes the inequality true; the tiling is. This is evidence about an open question, not a theorem.
 
-**Conjecture Φ.** For a down-set B put N_max = Σ over maximal cells of μ, and Φ(B) = m(km − N_max) + R(B) − (k−1)m(m−1)/2. Since T ⊂ maximal cells, C+ gives m·W ≥ Φ(B). Conjecture: Φ(B) ≥ 0 for every Apéry normal-form down-set (`deglex`). This is a statement about the shape of a lattice tile with no weights in it, and it implies Wilf. It is an equality on both known equality families and fails for non-tiles (§7.3). Evidence: §9 (every scanned semigroup); the 16 down-sets with Φ < 0 of size ≤ 16 (k = 2) or ≤ 12 (k = 3) admit no bijective residue vector; and the graded tiles of ℤ/m for all generator triples with m ≤ 70 (854 694 tiles) and quadruples with m ≤ 34 (271 580 tiles) have Φ > 0 (`shape_tiles.py`). Heuristic limit: a tile sandwiched between Δ_{L−1} and Δ_L with L large would have Φ < 0, so the conjecture needs such near-perfect tiles not to exist. Lemma S shows they do not exist for L ≥ 5 when k = 4; it says nothing yet about tiles that are close to a weighted simplex with unequal weights. **Refuted in §14.1:** the Apéry down-set of ⟨19, 20, 22, 31, 33, 34⟩ (Δ_2 minus two cells, k = 5) has Φ = −4.
+**Conjecture Φ.** For a down-set B put N_max = Σ over maximal cells of μ, and Φ(B) = m(km − N_max) + R(B) − (k−1)m(m−1)/2. Since T ⊂ maximal cells, C+ gives m·W ≥ Φ(B). Conjecture: Φ(B) ≥ 0 for every Apéry normal-form down-set (`deglex`). This is a statement about the shape of a lattice tile with no weights in it, and it implies Wilf. It is an equality on both known equality families and fails for non-tiles (§7.3). Evidence: §9 (the five-generator scans); the 16 down-sets with Φ < 0 of size ≤ 16 (k = 2) or ≤ 12 (k = 3) admit no bijective residue vector; and the graded tiles of ℤ/m for all generator triples with m ≤ 70 (854 694 tiles) and quadruples with m ≤ 34 (271 580 tiles) have Φ > 0 (`shape_tiles.py`). Heuristic limit: a tile sandwiched between Δ_{L−1} and Δ_L with L large would have Φ < 0, so the conjecture needs such near-perfect tiles not to exist. Lemma S shows they do not exist for L ≥ 5 when k = 4; it says nothing yet about tiles that are close to a weighted simplex with unequal weights. **Refuted in §14.1:** the Apéry down-set of ⟨19, 20, 22, 31, 33, 34⟩ (Δ_2 minus two cells, k = 5) has Φ = −4.
 
 ## 9. Bounded computations
 
@@ -229,13 +229,17 @@ All exact integer arithmetic. Counts are of semigroups with embedding dimension 
 | m = 6..19, every 4-subset of (m, 4m] without multiples of m, any conductor | 715 736 | 297 147 | 700 991 | 283 249 | 0 | 0 | 0 | 3 at [6, 7, 15, 16, 17] | 0.50 at [6, 11, 19, 20, 21] |
 | m = 20..26, every 4-subset of (m, 5m] without multiples of m, c > 4m | 10 814 803 | 6 025 009 | 10 787 079 | 5 997 285 | 0 | 0 | 0 | 37 at [25, 36, 42, 43, 44] | 5.76 at [25, 51, 54, 57, 58] |
 | m = 20..80, every 4-subset of (m, 2m), c > 4m | 23 293 614 | 18 291 278 | 23 243 588 | 18 241 252 | 0 | 0 | 0 | 37 at [25, 36, 42, 43, 44] | 10.68 at [22, 31, 40, 41, 43] |
-| m = 20..70, every 4-subset of (12m, 13m) (stabilized rays), c > 4m | 11 731 460 | 9 860 132 | 11 715 018 | 9 843 690 | 0 | 0 | 0 | 240 at [25, 301, 304, 307, 308] | 5.76 at [25, 301, 304, 307, 308] |
+| m = 20..70, every 4-subset of (12m, 13m) at fixed height Q = 12, c > 4m | 11 731 460 | 9 860 132 | 11 715 018 | 9 843 690 | 0 | 0 | 0 | 240 at [25, 301, 304, 307, 308] | 5.76 at [25, 301, 304, 307, 308] |
 
-The third scan for m ≤ 26 (47 766 semigroups) is contained in the second. The first three scans cover 34 776 387 distinct semigroups, 24 592 298 of type ≥ 5. On every one of them the bound of Theorem C is positive, so Theorem C alone certifies W ≥ 0; the closed formula of Corollary G1 certifies 34 685 075 of them (24 501 833 of type ≥ 5). No negative Wilf number occurs. A seeded pseudo-random sample (m = 100..130, 50 000 lists per m with a_i ∈ (m, 3m), c > 4m: 1 393 214 lists with e = 5, 1 234 743 of type ≥ 5) shows the same: G holds for all but 26, C, C+ and Φ are never negative, and the least W is 3.97m. It is a sample, not a scan, and random lists are far from extremal.
+The third scan for m ≤ 26 (47 766 semigroups) is contained in the second. The first three scans cover 34 776 387 distinct semigroups, 24 592 298 of type ≥ 5. On every one of them the bound of Theorem C is positive, so Theorem C alone certifies W ≥ 0; the closed formula of Corollary G1 certifies 34 685 075 of them (24 501 833 of type ≥ 5). No negative Wilf number occurs.
 
-The fourth scan is aimed at Conjecture C. Along a ray ⟨m, qm + b_1, …, qm + b_4⟩ the Apéry down-set and the top window stop changing once q exceeds the longest factorization, so the bound of Theorem C is constant in q while W grows linearly; the bound is therefore smallest relative to W there. Its least value per multiplicity has local minima 5.76 at m = 25, 14.05 at m = 41 and 26.23 at m = 61, and does not approach 0 in this range. These three belong to one family, m = 2s² − 2s + 1 with residues (1, s, 2s − 1, 2s): for s = 3..12 (m up to 265, computed with `apery_downset.py`, not proved in general) it satisfies (G) with L = s − 1, ρ = 0, d = 4(s − 1), σ = (2/3)(s − 2)(s − 1)(2s − 3), so W = qσ, and the Theorem C bound grows from 1.23 (s = 3, the semigroup [13, 14, 16, 18, 19] at q = 1) to 182.6 (s = 12). The least Wilf numbers at m = 13 in the first scan and at m = 61 in the third are attained by its members with q = 1 ([13, 14, 16, 18, 19] and [61, 62, 67, 72, 73]).
+The seeded random sample drew 50 000 lists per m in 100..130 with a_i ∈ (m, 3m). Of these, 1 393 214 lists have e = 5 and c > 4m, including 1 234 743 of type ≥ 5. G holds for all but 26 retained lists, C, C+ and Φ are nonnegative throughout, and the least observed W/m is about 3.97. The replay command is in §13. [Sample log](results/criteria_rnd_m100-130_N50000_c4m.txt)
 
-**Other embedding dimensions (an attempt to break Conjecture C).** `scan_general.c` evaluates Theorem C for any number of generators; it reproduces the five-generator scanner exactly on rays (m = 20..24). Every k-subset b of [1, m − 1] was taken as the residues of a ray ⟨m, Qm + b_1, …, Qm + b_k⟩, with Q = 40 (stabilized) and for some k also Q = 1:
+The fourth scan tests Conjecture C at Q = 12 along rays ⟨m, Qm + b_1, …, Qm + b_4⟩. At m = 70 and b = (1, 2, 68, 69), the `deglex` Apéry normal form of residue 36 changes from (0, 18, 0, 0) at Q = 12 to (0, 0, 17, 0) at Q = 17. The fixed-height results apply at the listed Q. See §13 for the replay.
+
+At Q = 12 the least Theorem C bound per multiplicity has local minima 5.76 at m = 25, 14.05 at m = 41 and 26.23 at m = 61. These three belong to one family, m = 2s² − 2s + 1 with residues (1, s, 2s − 1, 2s). The computation with `apery_downset.py` for s = 3..12 (m up to 265) verifies (G) with L = s − 1, ρ = 0, d = 4(s − 1) and σ = (2/3)(s − 2)(s − 1)(2s − 3), so W = qσ by Corollary B2 in these cases. The Theorem C bound grows from 1.23 (s = 3, the semigroup [13, 14, 16, 18, 19] at q = 1) to 182.6 (s = 12). The least Wilf numbers at m = 13 in the first scan and at m = 61 in the third are attained by its members with q = 1 ([13, 14, 16, 18, 19] and [61, 62, 67, 72, 73]).
+
+**Other embedding dimensions (an attempt to break Conjecture C).** `scan_general.c` evaluates Theorem C for any number of generators and reproduces the five-generator scanner on rays with m = 20..24. It takes every k-subset b of [1, m − 1] as the residues of a ray ⟨m, Qm + b_1, …, Qm + b_k⟩ and tests Q = 40, plus Q = 1 for the listed cases.
 
 | e | multiplicities | Q | semigroups | G1 holds | Theorem C bound < 0 | W < 0 |
 |---|---|---|---|---|---|---|
@@ -263,14 +267,15 @@ Other checks:
 
 ## 10. Prior work and the scope of the exclusion filters
 
-Accessed 2026-11-27 through fetch agents (arXiv HTML) and the PDF text they saved; what was read is stated per item. Statements below are from the parts read.
+Sources were accessed on 2026-11-27 unless otherwise dated below. Each entry specifies what was read.
 
 - Zhai, arXiv:1111.2779 (HTML read via a fetch agent): lex-minimal Apéry factorizations form a down-set; Lemma 3 is the generic inequality, proved by the same chain reversal; Theorem 1 is W ≥ −(e−2)(m−1)/2; "weaker than the Wilf conjecture".
 - Hellus–Rechenauer–Waldi, arXiv:1804.06141 (PDF text; §1, §2.5–2.6 and §3 read directly): formula (10) is the target identity; Prop. 3.2 is the box bound of §6; Cor. 3.3 settles k = 2 tiles; the example of §7.4 and the tile question of §8 are theirs.
 - Eliahou, arXiv:1909.03699 (PDF text, §§1–2 read): 3e ≥ m; W = |P|τ(X) − |X∩D|q + ρ; "downset" there means closed under summands in S, a different structure from B.
 - Delgado–Eliahou–Fromentin, arXiv:2310.07742 (HTML read in full by a fetch agent): g ≤ 100; g ≤ 120 only when m divides c. Their list of known cases has m ≤ 19 (Kliem–Stump), so the m ≤ 18 filter is conservative, and it has e ≤ 3 and c ≤ 3m only.
 - Bruns–García-Sánchez–O'Neill–Wilburne, arXiv:1903.04342 (abstract and §§1–4 start read by a fetch agent): m ≤ 18; uses e > t ⟹ Wilf.
-- conjectures.io source23 (c ≤ 4m): page says "Approved 12 Oct 2026", Lean verification "Passed"; the Lean source and review were not read, and the page cites arXiv:1703.01761, which is the c ≤ 3m paper. source22 (e = 4): "Solved elsewhere", "Withdrawn"; no citation for the prior proof on the page, and none of the papers above lists e = 4 as known. Both are treated as reported, not verified.
+- conjectures.io source23 (c ≤ 4m): page says "Approved 12 Oct 2026", Lean verification "Passed"; the Lean source and review were not read, and the page cites arXiv:1703.01761, which is the c ≤ 3m paper.
+- The prior `wilf-e4` computer-assisted proof covers every numerical semigroup with four minimal generators. The Conjectures.io decision for source22 identifies the pinned proof as public on 2026-10-05. The repository overview and recorded decision were read on 2026-12-02. [Pinned proof](https://github.com/kseth/wilf-e4/tree/caa574de768d15b5095284d97e9e272ba69973c1) · [Proof repository](https://github.com/kseth/wilf-e4) · [Recorded decision](https://conjectures.io/results/487cb5cc-804d-4a17-963a-c938408637a5)
 - Dhayni, arXiv:1610.08726 (HTML §§1–4 read by a fetch agent): sufficient conditions of the form w_{m−1} ≥ w_1 + w_α with (2 + (α−3)/q)e ≥ m, m − e ≤ 5, (2 + 1/q)e ≥ m; the index α is free and no condition counts Apéry elements above the conductor.
 - Marashdeh, arXiv:2608.12531 (first third read): W = (e − t − 1)n + σ + Θ; no theorem with hypothesis t ≥ e other than a reduction to a conjecture.
 - Filters missing from the README list that matter for a hunt: type t ≤ e − 1 (FGH); n ≤ 12 (Eliahou–Marín-Aragón); m | c with 4e ≥ m (Eliahou, cited by Delgado–Eliahou–Fromentin and by Marashdeh); almost symmetric semigroups. By G1, add: d(d−1) ≤ (e−2)(m+1−2d) with d the number of gaps in [c − m, c); in particular d ≤ e − 1. By C, add: Σ_{w∈Ap, w≥c} (ℓ(w) + e − 1)(w − c + 1) ≤ m(em + e − 2)/2, which no semigroup in §9 violates.
@@ -287,17 +292,17 @@ Novelty. Lemma 1, Lemma 2 as an inequality, the target identity and the box boun
 6. *Distinct residues of the chain tops alone (rearrangement over T).* Not enough for shapes near a simplex (§7.3); gives C+ and (C1), (C2) when combined with δ ≥ 1 off T.
 7. *Generators just below multiples of m, a_i = Q_i m − b_i.* If Σ b_i x_i ≤ m − 1 on B then W = Σ_{x,i} (Q* − Σ_j Q_j top_i(x)_j) + (m − 1) − kβ*, with Q* = max_B Σ Q_j x_j and β* the least Σ b_j t_j among cells attaining Q* (checked on 411 random semigroups in `test_claude.py`). Carries are maximal here, and I could not prove non-negativity from this formula.
 8. *Drop minimality and look for a negative weighted tile.* None found (§8).
-9. *Hill-climbing on residue quadruples for a tile with Φ < 0, m up to 210.* Uninformative: it finds values far above the exhaustive minima.
+9. *Hill climbing on residue quadruples for a tile with Φ < 0, m up to 210.* The exploratory run reported values above the exhaustive minima. The run is not reproducible from committed code.
 10. *Scan a_i = 2m − b_i separately.* It is the same family as a_i = m + b_i; removed.
 11. *One box per heavy top plus chains elsewhere (FGH inside chain reversal), aiming at "d ≤ e − 1 ⟹ Wilf".* The cells directly above a box in the direction assigned to it lose an unbounded amount, so the interval partitions do not close. The counting Lemma 3 gives the result instead, for m ≥ 3e − 4.
 12. *Sharper constant for few gaps.* On all 90 515 semigroups of genus ≤ 20 with d ≤ e − 1, W ≥ (e − 1 − d)·m (`census_extras.py`; the least values are (e−1−d)·e, attained at m = e). Theorem G gives about half of that for d = 1 and I have no proof of the sharper form.
 13. *A bound that needs no tile.* Since D(top_i(x)) ≥ D(x) mod a_i, Theorem A gives m·W ≥ Σ_{w∈Ap} Σ_{i≥1} ((F + m − w) mod a_i) − (e−2)m(m−1)/2, in terms of the Apéry set and the generators only. It is an equality on both W = 0 families, but its right side is negative for 178 of the 93 141 semigroups of genus ≤ 20, the smallest being ⟨5, 6, 7⟩ (`census_extras.py`). Chains that stop early (ties) make it lose too much; it cannot replace Theorem C.
 
-14. *A weight-free inequality on tiles (§14).* Dropping δ from (A′) leaves a statement about the tile and one shift of its residues. The form for all shifts held on every tile with m ≤ 13 and on 13 500 random semigroups with m ≤ 150, and is false from m = 14 on, including for ⟨14, 22, 23, 48, 49, 57, 61⟩ at its own shift. Adding the term km − N_max (chain tops that are not maximal cells lie at least m below the top) gives the bound w of Proposition T, which is ≥ 0 on all tiles with m ≤ 15.
+14. *A weight-free inequality on tiles (§14).* Dropping δ from (A′) leaves a statement about the tile and one shift of its residues. The all-shift inequality held on every tile with m ≤ 13 and fails for ⟨14, 22, 23, 48, 49, 57, 61⟩ at its own shift. A separate exploratory run reported no failures on 13 500 random semigroups with m ≤ 150, with no replay from committed code. Adding km − N_max gives the bound w of Proposition T, which is ≥ 0 on all tiles with m ≤ 15.
 
-15. *Shape only, on all tiles (Conjecture Φ).* Φ implies Conjecture T by rearrangement. It held on every tile with m ≤ 15 and fails at m = 19, k = 5, also for ⟨19, 20, 22, 31, 33, 34⟩ (§14.1).
+15. *Shape-only bound Φ on all tiles.* Nonnegativity on all tiles would imply Conjecture T by rearrangement. The bound is negative for the Apéry down-set of ⟨19, 20, 22, 31, 33, 34⟩ (§14.1).
 16. *A general proof of Conjecture T.* Reformulations tried: e(θ_z) = (m − 1)/2 + the mean of the walk j ↦ Σ (μ − k) over the j residues just above ρ(z); w ≥ 0 ⟺ carries ≤ anti-carries + N_nonmax; a per-direction form in which each i-chain contributes Σ_j (j·r_i mod m). Proved along the way: Lemma N. None of them gave a proof. Lemma S-type packing cannot be enough (§14.1, the down-set Δ_3 ∪ {4e_1, 4e_2}).
-17. *Looking for a tile with w < 0.* A simplex plus one extra generator per unused residue, and near-perfect additive bases of order 2 (tiles inside Δ_2): none found; the least ratio w/m seen is 0.26 (§14.1).
+17. *Looking for a tile with w < 0.* See the exploratory searches in §14.1 for a simplex plus single extra generators and for tiles inside Δ_2.
 
 ## 12. Open points
 
@@ -306,7 +311,7 @@ Novelty. Lemma 1, Lemma 2 as an inequality, the target identity and the box boun
 3. Conjecture Φ is false (§14.1). The Hellus–Rechenauer–Waldi tile question is settled here only for compatible weights and m ≤ 15 (§14.1); weights not tied to the tiling remain open beyond the data of §8.
 4. Whether Theorems A–G are in the literature in another form.
 5. No Lean formalization was attempted: no Lean toolchain is installed in this container.
-6. Conjecture T (§14) is the remaining route to the general case: a statement about lattice tilings of ℤ^k by staircases with cyclic quotient, which would need a structure theorem for such tilings (§14.1, last paragraph). For all k the number of tiles grows by a factor between 3 and 5 per unit of m (5 951 619 at m = 15), so all-e multiplicities beyond the published m ≤ 19 are out of reach of this enumeration; for a fixed small number of directions it reaches much further (Theorem T2). Whether Theorem T2 is new needs a full literature check for e = 4, 5.
+6. Conjecture T (§14) is the remaining route to the general case: a statement about lattice tilings of ℤ^k by staircases with cyclic quotient, which would need a structure theorem for such tilings (§14.1, last paragraph). For all k the number of tiles grows by a factor between 3 and 5 per unit of m (5 951 619 at m = 15), so all-e multiplicities beyond the published m ≤ 19 are out of reach of this enumeration; for a fixed small number of directions it reaches much further (Theorem T2).
 
 ## 13. Reproduce
 
@@ -330,7 +335,7 @@ python3 -B baseline_family.py                        # the repository family thr
 python3 -B coverage_exhaustive.py 20 5
 gcc -O2 -o scan_criteria scan_criteria.c
 ./scan_criteria box 6 19 4 0 ; ./scan_criteria box 20 26 5 4 ; ./scan_criteria pos 20 80 1 4
-./scan_criteria pos 20 70 12 4                       # stabilized rays
+./scan_criteria pos 20 70 12 4                       # fixed height Q = 12
 ./scan_criteria rnd 100 130 50000 4                  # seeded sample, not exhaustive
 gcc -O2 -o scan_general scan_general.c
 ./scan_general ray 3 4 120 40 ; ./scan_general ray 6 7 32 40    # Theorem C for other embedding dimensions (see results/COMMANDS.txt)
@@ -342,7 +347,25 @@ for m in $(seq 16 26); do ./tile_shift $m 5; done ; for m in $(seq 16 22); do ./
 python3 -B tile_check.py tiles 16 21 3                    # independent re-check of the k = 3 run, first sizes
 ```
 
-Outputs are in `results/`; `results/COMMANDS.txt` maps each file to the command that wrote it. Nothing was submitted or posted anywhere.
+Replay the residue-36 normal-form change at m = 70 from the same directory.
+
+```sh
+python3 -B - <<'PY'
+from apery_downset import normal_forms
+
+m, r = 70, (1, 2, 68, 69)
+for Q in (12, 17):
+    w, forms = normal_forms(m, [Q*m + b for b in r], "deglex")
+    print(f"Q={Q}: w[36]={w[36]}, nf[36]={forms[36]}")
+PY
+```
+
+```text
+Q=12: w[36]=15156, nf[36]=(0, 18, 0, 0)
+Q=17: w[36]=21386, nf[36]=(0, 0, 17, 0)
+```
+
+The run index maps the retained outputs to their commands. Nothing was submitted or posted anywhere. [Run index](results/COMMANDS.txt)
 
 ## 14. Tiles of a fixed multiplicity: a bound for W that uses no generator sizes
 
@@ -404,7 +427,9 @@ Its down-set is the triangle {i·e_1 + j·e_2 : i + j ≤ 3} on the generators 2
 
 ### 14.1 Larger tiles, a refutation of Conjecture Φ, and what the general case needs
 
-**Φ implies T, and Φ is false.** For every maximal cell z, D̄_z is a bijection B → {0, …, m−1}, so Σ_t μ(t)·D̄_z(t) ≥ R(B) by the rearrangement inequality, and m·w(B, r) ≥ Φ(B). So Conjecture Φ of §8 would have implied Conjecture T. Φ holds on every tile with m ≤ 15 (it is 0 only for k = m − 1), but not beyond: for m = 19 and k = 5 there are 18 tiles with Φ = −4, and they occur in real semigroups. For
+**How Φ bounds w.** For every maximal cell z of a tile (B, r), D̄_z(t) = (ρ(z) − ρ(t)) mod m is a bijection B → {0, …, m−1}. By rearrangement, Σ_t μ(t)·D̄_z(t) ≥ R(B), so m·w(B, r) ≥ Φ(B). If Φ(B) were nonnegative for every tile, Conjecture T would follow. The Apéry-only hypothesis in §8 would give Wilf's inequality via C+.
+
+For m ≤ 15, the tile enumeration gives Φ ≥ 0, with equality exactly for k = 1 or k = m − 1. The m = 19, k = 5 enumeration found 18 tiles with Φ = −4. One comes from the semigroup
 
     S = ⟨19, 20, 22, 31, 33, 34⟩:   c = 50, g = 37, n = 13, W = 28;   Φ = −4,   w = 5,   2m·(Theorem C bound) = 590
 
@@ -431,7 +456,7 @@ So N_nonmax measures how far a tile is from a simplex, and Conjecture T says tha
 | 5 (6) | 16..26 | 225 225 | 108 058 262 | 0 | 5 (19) | 18 | 3 471 | −3 |
 | 6 (7) | 16..22 | 164 109 | 193 590 181 | 0 | 11 (19) | 0 | 3 148 | −2 |
 
-By Corollary T1 and the table of §14, **Wilf's inequality holds for every numerical semigroup with e = 4 and m ≤ 63, with e = 5 and m ≤ 37, with e = 6 and m ≤ 26, and with e = 7 and m ≤ 22.** For fixed m and e each case is an infinite set of semigroups (the generators are unbounded). For m ≤ 19 this is already known (§10). For 20 ≤ m it is not in the sources of §10, and two web searches on 2026-11-27 (results read as snippets only, not full texts) found no proof for e = 4 and no multiplicity bound beyond 19. So novelty is not established. The proof rests on Proposition T, proved above, and on the completeness of the enumeration in `tile_shift.c`. The independent search of `tile_check.py` reproduces its lines exactly for every k with m ≤ 11, and for k = 3 with m = 16..21. Beyond that, the counts rest on the C program alone.
+By Corollary T1 and the table of §14, **Wilf's inequality holds for every numerical semigroup with e = 4 and m ≤ 63, with e = 5 and m ≤ 37, with e = 6 and m ≤ 26, and with e = 7 and m ≤ 22.** For fixed m and e the generators are unbounded. Prior work covers all e = 4 and all m ≤ 19 (§10). Novelty of the remaining ranges is unestablished. The proof rests on Proposition T and on the completeness of the enumeration in `tile_shift.c`. The independent search of `tile_check.py` reproduces its summaries for every k with m ≤ 11, and for k = 3 with m = 16..21. Beyond those checks, the counts rest on the C program alone.
 
 For k = 3 the strong inequality also holds on every tile up to m = 63 (no tile has e(θ) < 0), and the least w per size grows roughly like 0.8m (49 at m = 63). For k ≥ 4 the strong inequality fails more often and more deeply as m grows (least e(θ) = −4 at k = 4, m = 29), while in these runs w stays at least 0.26m.
 
@@ -444,11 +469,13 @@ For k = 3 the strong inequality also holds on every tile up to m = 63 (no tile h
 | 6 | 6..36 | 40 | 1 928 298 | 0 | 0 | 0 | 0.26 (m = 19) |
 | 7 | 7..30 | 40 | 2 029 245 | 0 | 0 | 0 | 0.58 (m = 19) |
 
-**Searches aimed at Conjecture T.** These are samples, not proofs.
+**Exploratory searches for Conjecture T.** The sample figures below are not reproducible from committed code.
 
-- *A simplex plus single extra generators* (the shape of the m = 14 failure of the strong inequality): Δ_L in two or three directions, plus one unit vector for each unused residue. For every m ≤ 40 the least w is at least 0.29m. Every low cell of the simplex gets an exit in each extra direction, so N_nonmax is large.
-- *Tiles inside Δ_2.* A down-set B ⊆ Δ_2 is a tile exactly when every residue outside {0, r_1, …, r_k} is a sum r_i + r_j, i.e. {0, r_1, …, r_k} is an additive basis of order 2 of ℤ/m. The dangerous ones have m close to C(k+2, 2), since then there are few collisions and few non-maximal tops. Random search found 35 605 such tiles with k = 4..12. Hill climbing for k = 6, 7, 8 found none with m above 21, 30 and 35 respectively, i.e. 0.75, 0.83 and 0.78 of C(k+2, 2). The least w among all of them is 5 = 0.26m, attained by the m = 19, k = 5 tiles above.
+- *A simplex plus single extra generators.* The search used Δ_L in two or three directions plus one unit vector for each unused residue, the shape of the m = 14 failure of the all-shift inequality. The reported least w was at least 0.29m at each tested m ≤ 40.
+- *Tiles inside Δ_2.* For fixed distinct nonzero residues r_1, …, r_k, a tile (B, r) with B ⊆ Δ_2 exists exactly when {0, r_1, …, r_k} is an additive basis of order 2 of ℤ/m. Every residue outside {0, r_1, …, r_k} must come from a degree-two cell. Conversely, include 0 and all the unit vectors, then choose one degree-two representative for each remaining residue. This gives a down-set with bijective residues.
+
+  The random search reported 35 605 tiles for k = 4..12. Hill climbing reported finding none above m = 21, 30 and 35 for k = 6, 7 and 8, respectively (0.75, 0.83 and 0.78 of |Δ_2| = C(k+2, 2)). The least w reported in these two searches was 5, about 0.26m, at m = 19 and k = 5.
 
 **Packing alone does not decide it.** Lemma S gives |P − Q| ≤ m whenever P + Q ⊆ B. For the interior I = {t : t + e_i ∈ B for all i} and Q = Δ_1 it says that every tile satisfies |I| + Σ_i |I ∩ {x_i = 0}| ≤ m, with equality for Δ_1. But these conditions do not characterize tiles. The 12-cell down-set Δ_3 ∪ {4e_1, 4e_2} ⊂ ℕ² satisfies |P − Q| ≤ 12 for every down-set Q ⊆ B (P = {t : t + Q ⊆ B}), has Φ = −2, and admits no bijective residue vector. So a proof of Conjecture T has to use the tiling itself, not only Lemma S-type counting.
 
-**What a general proof needs.** Conjecture T is a statement about lattice tilings of ℤ^k by staircases with cyclic quotient. It is tight near simplices (Lemma N), and there the data show two effects: such tiles are rare (Lemma S, and the thin-basis searches), and the residues of their top layer cannot all sit just below the residue of the top cell. A proof would need a structure theorem for these tilings that controls both effects at once. For k = 2 the Apéry staircases are known to have at most two maximal cells (3-generated semigroups have type at most 2), which fits the observed least value w = m − 3 for k = 2 and m = 4..15. For k ≥ 3 I know of no such theorem.
+**What a general proof needs.** Conjecture T concerns lattice tilings of ℤ^k by staircases with cyclic quotient. Near simplices, Lemma N and the exploratory searches motivate studying how many non-maximal chain tops the tiling forces and how closely the top residues can cluster. For k = 2 the Apéry staircases are known to have at most two maximal cells (3-generated semigroups have type at most 2), which fits the observed least value w = m − 3 for k = 2 and m = 4..15.
