@@ -17,8 +17,15 @@ Wilf's conjecture is **e · n ≥ c**. The project's decisive target is one exac
 
 - [Delgado, Eliahou and Fromentin](https://arxiv.org/abs/2310.07742) verified all genera through 100, and through 120 when m divides c.
 - [Bruns, García-Sánchez, O'Neill and Wilburne](https://arxiv.org/abs/1903.04342) proved the conjecture through multiplicity 18. [Eliahou](https://arxiv.org/abs/1909.03699) proved it when 3e ≥ m.
-- The formal-results registry reports an [accepted proof for conductor at most 4m](https://conjectures.io/problems/math30catalog-source23) and records [public proof evidence for embedding dimension four](https://conjectures.io/problems/math30catalog-source22). Treat both as exclusion filters; neither settles the full conjecture.
+- The formal-results registry reports an accepted proof for conductor at most 4m. [Registry entry](https://conjectures.io/problems/math30catalog-source23)
+- The prior computer-assisted proof covers all numerical semigroups with four minimal generators. [Pinned proof](https://github.com/kseth/wilf-e4/tree/caa574de768d15b5095284d97e9e272ba69973c1) · [Recorded decision](https://conjectures.io/results/487cb5cc-804d-4a17-963a-c938408637a5)
 - [An August 2026 preprint](https://arxiv.org/abs/2608.12531) gives a separate type-based reduction. Read it before claiming novelty for a similar bound.
+
+## Apéry down-sets and tile checks
+
+The research note proves exact formulas for the Wilf margin and sufficient criteria for Wilf's inequality. It gives semigroup counterexamples to Conjecture Φ and to the all-shift tile inequality. Both witnesses have positive Wilf margins. [Research note](claude/NOTE.md)
+
+Exhaustive tile checks give computer-assisted proofs through m = 15 for all embedding dimensions, and through m = 63, 37, 26 and 22 for e = 4, 5, 6 and 7, respectively. The branch also contains fixed-height ray scans of Conjecture C, independent checkers, retained outputs and replay commands. [Run index](claude/results/COMMANDS.txt)
 
 ## Reproduce the baseline
 
@@ -57,4 +64,4 @@ Here x[0] = 0 and all other coordinates are positive. A nonzero residue is primi
 3. Reconstruct any proposed negative solution as a generator list and verify its Apéry certificate independently. A solver timeout or an infeasible branch is not a theorem.
 4. If the hunt fails, pursue a proved inequality for a precisely defined infinite family outside the published cases. Do not treat a wider finite scan as the result.
 
-Only the verifier and bounded baseline are implemented here. Nothing was submitted to Epoch.
+Nothing was submitted to Epoch.
