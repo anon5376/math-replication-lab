@@ -1,16 +1,16 @@
 # Exact checks of Wilf’s inequality with five generators, and a replication at multiplicity 19
 
-There are **45,493,113** numerical semigroups with five minimal generators and depth exactly eight. Two different enumerations count them; none violates Wilf’s inequality. This note also gives exact certificates for five generators at multiplicities 19 through 25 **without bounding the conductor**. Combining the check at multiplicity 19 with a six-generator calculation and known theorems gives a different verification of the multiplicity-19 theorem of [Kliem and Stump, §6](https://doi.org/10.1007/s00454-021-00344-x). Their theorem predates this calculation. No priority is claimed for these restricted results.
+There are **45,493,113** numerical semigroups with five minimal generators and depth exactly eight. Two different enumerations count them; none violates Wilf’s inequality. This note also gives exact certificates for five generators at multiplicities 19 through 30 **without bounding the conductor**. Combining the check at multiplicity 19 with a six-generator calculation and known theorems gives a different verification of the multiplicity-19 theorem of [Kliem and Stump, §6](https://doi.org/10.1007/s00454-021-00344-x). Their theorem predates this calculation. No priority is claimed for these restricted results.
 
 Let a numerical semigroup be a cofinite additive submonoid of the nonnegative integers. Write $`m`$ for its least positive element, $`e`$ for the number of minimal generators, $`c`$ for its least conductor, $`n=|S\cap[0,c)|`$, and $`g=c-n`$ for its genus. The Wilf number is $`W=en-c`$; the conjecture asks whether $`W\ge0`$. Define depth by $`q=\lceil c/m\rceil`$. The three conclusions here are:
 
 | Covered family | What establishes it |
 |---|---|
 | $`e=5`$, $`q\le8`$, all $`m`$ | Published $`c\le3m`$ and $`m\le18`$ results, plus complete integer searches at depths 4–8. The depth-eight census itself includes every possible $`m`$. |
-| $`e=5`$, $`m\le25`$, all $`c`$ | Published $`m\le18`$ result; for $`19\le m\le25`$, the first row and two real-box exclusions for $`c>8m`$. |
+| $`e=5`$, $`m\le30`$, all $`c`$ | Published $`m\le18`$ result; for $`19\le m\le30`$, the first row and two real-box exclusions for $`c>8m`$. |
 | $`m=19`$, all $`e,c`$ | A replication: classical $`e\le3`$, a formalized $`e=4`$ theorem, the second row for $`e=5`$, the explicit $`e=6`$ calculation below, and the known $`m\le3e`$ theorem for $`e\ge7`$. |
 
-These are overlapping families, not a verification at all embedding dimensions for $`20\le m\le25`$, nor one at every multiplicity for five generators. Nothing here proves the unrestricted conjecture.
+These are overlapping families, not a verification at all embedding dimensions for $`20\le m\le30`$, nor one at every multiplicity for five generators. Nothing here proves the unrestricted conjecture.
 
 ## 1. The bounded-depth integer enumeration
 
@@ -72,6 +72,11 @@ At $`e=5,q_0=8`$, the following counts include every generating four-element sup
 | 23 | 7,315 | 335 | 13,534,937 | 4,837,346 |
 | 24 | 8,490 | 1,165 | 28,968,129 | 11,747,845 |
 | 25 | 10,625 | 535 | 18,638,027 | 9,020,569 |
+| 26 | 12,155 | 1,019 | 42,529,565 | 16,736,603 |
+| 27 | 14,880 | 836 | 46,462,472 | 17,273,219 |
+| 28 | 16,835 | 1,466 | 73,921,266 | 25,257,521 |
+| 29 | 20,475 | 735 | 79,317,697 | 23,105,433 |
+| 30 | 22,620 | 2,902 | 144,217,122 | 42,901,528 |
 
 ## 3. Six generators at multiplicity 19: one orbit needs integers
 

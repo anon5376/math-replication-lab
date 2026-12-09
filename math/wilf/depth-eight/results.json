@@ -250,6 +250,41 @@
         "orbits": 535,
         "dyadic_nodes": 18638027,
         "ternary_nodes": 9020569
+      },
+      {
+        "m": 26,
+        "orbits": 1019,
+        "supports": 12155,
+        "dyadic_nodes": 42529565,
+        "ternary_nodes": 16736603
+      },
+      {
+        "m": 27,
+        "orbits": 836,
+        "supports": 14880,
+        "dyadic_nodes": 46462472,
+        "ternary_nodes": 17273219
+      },
+      {
+        "m": 28,
+        "orbits": 1466,
+        "supports": 16835,
+        "dyadic_nodes": 73921266,
+        "ternary_nodes": 25257521
+      },
+      {
+        "m": 29,
+        "orbits": 735,
+        "supports": 20475,
+        "dyadic_nodes": 79317697,
+        "ternary_nodes": 23105433
+      },
+      {
+        "m": 30,
+        "orbits": 2902,
+        "supports": 22620,
+        "dyadic_nodes": 144217122,
+        "ternary_nodes": 42901528
       }
     ]
   },
