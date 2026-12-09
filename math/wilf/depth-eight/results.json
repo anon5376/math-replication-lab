@@ -1,0 +1,308 @@
+{
+  "notation": {
+    "W": "e*n-c where n includes zero but not c",
+    "q": "ceil(c/m)",
+    "finite_witness": "[m,g1,g2,g3,g4,c,n,W]",
+    "e6_witness": "[m,g1,g2,g3,g4,g5,c,n,genus,W]"
+  },
+  "finite_q4_to_q7_m_ge_19": [
+    {
+      "q": 4,
+      "m": [
+        19,
+        70
+      ],
+      "semigroups": 14128,
+      "witness": [
+        19,
+        22,
+        24,
+        25,
+        39,
+        60,
+        17,
+        25
+      ]
+    },
+    {
+      "q": 5,
+      "m": [
+        19,
+        126
+      ],
+      "semigroups": 226209,
+      "witness": [
+        19,
+        28,
+        31,
+        32,
+        48,
+        78,
+        23,
+        37
+      ]
+    },
+    {
+      "q": 6,
+      "m": [
+        19,
+        210
+      ],
+      "semigroups": 1762132,
+      "witness": [
+        25,
+        51,
+        54,
+        57,
+        58,
+        150,
+        38,
+        40
+      ]
+    },
+    {
+      "q": 7,
+      "m": [
+        19,
+        330
+      ],
+      "semigroups": 9871095,
+      "witness": [
+        20,
+        43,
+        47,
+        48,
+        85,
+        125,
+        34,
+        45
+      ]
+    }
+  ],
+  "finite_q8": {
+    "intervals": [
+      {
+        "m": [
+          5,
+          18
+        ],
+        "semigroups": 578906,
+        "witness": [
+          5,
+          41,
+          42,
+          43,
+          44,
+          40,
+          8,
+          0
+        ]
+      },
+      {
+        "m": [
+          19,
+          35
+        ],
+        "semigroups": 5966939,
+        "witness": [
+          19,
+          51,
+          52,
+          54,
+          75,
+          140,
+          39,
+          55
+        ]
+      },
+      {
+        "m": [
+          36,
+          70
+        ],
+        "semigroups": 21552512,
+        "witness": [
+          41,
+          83,
+          87,
+          91,
+          92,
+          328,
+          88,
+          112
+        ]
+      },
+      {
+        "m": [
+          71,
+          120
+        ],
+        "semigroups": 14851557,
+        "witness": [
+          73,
+          76,
+          81,
+          84,
+          429,
+          525,
+          152,
+          235
+        ]
+      },
+      {
+        "m": [
+          121,
+          200
+        ],
+        "semigroups": 2537749,
+        "witness": [
+          121,
+          127,
+          142,
+          144,
+          279,
+          888,
+          270,
+          462
+        ]
+      },
+      {
+        "m": [
+          201,
+          300
+        ],
+        "semigroups": 5450,
+        "witness": [
+          206,
+          211,
+          238,
+          240,
+          251,
+          1568,
+          496,
+          912
+        ]
+      },
+      {
+        "m": [
+          301,
+          495
+        ],
+        "semigroups": 0,
+        "witness": null
+      }
+    ],
+    "total": 45493113,
+    "m_ge_19": 44914207,
+    "largest_m_with_example": 254,
+    "min_W_m_ge_19_unique": 55
+  },
+  "e5_unbounded": {
+    "q0": 8,
+    "dyadic_power": 11,
+    "ternary_power": 7,
+    "rows": [
+      {
+        "m": 19,
+        "supports": 3060,
+        "orbits": 172,
+        "dyadic_nodes": 4872868,
+        "ternary_nodes": 1685935
+      },
+      {
+        "m": 20,
+        "supports": 3750,
+        "orbits": 503,
+        "dyadic_nodes": 8721173,
+        "ternary_nodes": 3868679
+      },
+      {
+        "m": 21,
+        "supports": 4830,
+        "orbits": 422,
+        "dyadic_nodes": 10128146,
+        "ternary_nodes": 3892613
+      },
+      {
+        "m": 22,
+        "supports": 5775,
+        "orbits": 581,
+        "dyadic_nodes": 16349127,
+        "ternary_nodes": 6142769
+      },
+      {
+        "m": 23,
+        "supports": 7315,
+        "orbits": 335,
+        "dyadic_nodes": 13534937,
+        "ternary_nodes": 4837346
+      },
+      {
+        "m": 24,
+        "supports": 8490,
+        "orbits": 1165,
+        "dyadic_nodes": 28968129,
+        "ternary_nodes": 11747845
+      },
+      {
+        "m": 25,
+        "supports": 10625,
+        "orbits": 535,
+        "dyadic_nodes": 18638027,
+        "ternary_nodes": 9020569
+      }
+    ]
+  },
+  "m19_e6_unbounded": {
+    "q0": 3,
+    "orbits": 476,
+    "supports": 8568,
+    "dyadic_power": 10,
+    "ternary_power": 7,
+    "dyadic_nodes": 125054321,
+    "ternary_nodes": 65427047,
+    "unresolved_orbit": 447,
+    "labels": [
+      1,
+      3,
+      12,
+      14,
+      15
+    ],
+    "orbit_size": 18,
+    "q0_residual": 18,
+    "dyadic_power_residual": 11,
+    "ternary_power_residual": 7,
+    "dyadic_nodes_residual": 185871,
+    "ternary_nodes_residual": 46256
+  },
+  "m19_e6_finite_residual": {
+    "q_band": [
+      4,
+      18
+    ],
+    "label_assignments": 34012224,
+    "semigroups": 1170987,
+    "min_W": 12,
+    "witness": [
+      19,
+      40,
+      41,
+      45,
+      46,
+      48,
+      78,
+      15,
+      63,
+      12
+    ]
+  },
+  "source_sha256": {
+    "box_diameter.cpp": "598add523a53a0455962f504c39cdcefa562b29d470f2e1659c40625dc543918",
+    "box_generator.cpp": "a2982222ff1e0404f6d55e39600dda4fbb667fff83f2c3fa73ad96a8f31320ee",
+    "exception_apery.cpp": "4cf287c506518bfc2acc1e99ffecc643b2b6a9196641c382cc360bca78b35e15",
+    "exception_membership.cpp": "229445ec71d097e13846bf1706241f8083523f85e46f427d27bf9591fb7dde01",
+    "finite_apery.cpp": "4e670b1750ec60ecb4c9e467488e2afb5c1a4f12d385fd59486f60ace9b26bf2",
+    "finite_membership.cpp": "0bb91355c681b8ddf01b6c1c1818f919ab74144f96127461cdf68a3b24c06300"
+  }
+}
