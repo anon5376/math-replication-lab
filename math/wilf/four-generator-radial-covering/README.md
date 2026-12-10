@@ -1,5 +1,7 @@
 # Actual tail-fibre factorial moments: four-generator multiplicity at most 20,982
 
+**Prior work and scope.** Luke Friedrichs posted a [Lean 4 proof of the full four-generator case](https://delphi.science/r/palomar/PALOMAR-2026-12-03-000023) on December 3, 2026. Its [pinned theorem](https://github.com/LckyLke/wilf-four/blob/0566191b81ccbfe851b21a0706d9224ff54cf76f/Wilf/WilfFourAll.lean) proves the standard conductor inequality; the [pinned build and axiom audit](https://github.com/LckyLke/wilf-four/actions/runs/46541071173) passed. The independent argument below gives a weaker bound and is retained for its method, not as a remaining four-generator search. General Wilf is not proved here.
+
 **Theorem.** Every negative-W semigroup of embedding dimension four has $m\le20,982$.
 
 This is an actual inter-height identity on translated true Apéry tails. It avoids treating cheap-fibre lengths as unrelated level marginals; that relaxation loses the main benefit. The proof uses the exact head, centroid and covering identities in the [radial moment bound](radial-moment.md), and the actual parent-edge angular tail lemma in the [paid angular bound](paid-angular.md). Here the necessary normalized values are $t>.0698074$, $\theta\ge25/18$, and $S/a_1<1707/207$.
