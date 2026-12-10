@@ -1,12 +1,12 @@
-# Exact Wilf supplements: 5.500 to 5.564
+# Exact Wilf supplements: 5.500 to 5.565
 
 Let $m$ be the multiplicity, $e$ the embedding dimension, $c$ the
 conductor, and $n=|S\cap[0,c)|$ for a numerical semigroup $S$.
 
 **New range.** The adjacent closed intervals below prove $en\ge c$
-for $e\ge10^{150}$ and $5.500\le c/m\le 5.564$, with no
+for $e\ge10^{150}$ and $5.500\le c/m\le 5.565$, with no
 multiplicity restriction. Joined to the [earlier bound](../conductor-ratio-55/README.md),
-this gives $en\ge c$ for $e\ge10^{240}$ and $c\le 5.564m$.
+this gives $en\ge c$ for $e\ge10^{240}$ and $c\le 5.565m$.
 The lower embedding-dimension threshold is for the listed intervals,
 not for the entire range down to zero. This is not a proof of Wilf's
 conjecture in general.
@@ -15,7 +15,7 @@ Each archive contains the written proof, common lemmas, exact arithmetic
 checks, and a certificate for the parent-type case analysis. The proof
 keeps the true conditional incidences when comparing accepted and
 rejected immediate extensions; independence is used only for the
-explicit comparison laws. The verifier requires no packages or solver.
+explicit comparison laws. The verifiers require no optimization solver. Some archives use NumPy for vectorized integer arithmetic; see each archive's README.
 
 | Closed interval for $c/m$ | Proof and verifier |
 |---|---|
@@ -43,6 +43,7 @@ explicit comparison laws. The verifier requires no packages or solver.
 | 5.561–5.562 | [5562](packets/wilf-5562.zip) |
 | 5.562–5.563 | [5563](packets/wilf-5563.zip) |
 | 5.563–5.564 | [5564](packets/wilf-5564.zip) |
+| 5.564–5.565 | [5565](packets/wilf-5565.zip) |
 
 To replay an interval, download and extract its archive, then run
 `python3 -B replay.py` from the extracted directory using CPython with

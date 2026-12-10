@@ -18,7 +18,7 @@ The proof uses canonical Apéry words of the appropriate degree. The main quarti
 From this directory, run the standalone certificates with Python 3, with assertions enabled:
 ```sh
 for cert in certificates/e5-*.py; do
-    case "$cert" in *e5-95-4695-*|*e5-109-4700-*|*e5-115-4710-*) continue ;; esac
+    case "$cert" in *e5-95-4695-*|*e5-109-4700-*|*e5-115-4710-*|*e5-118-4715-*|*e5-122-4715-*|*e5-123-4715-*|*e5-*-4720-*) continue ;; esac
     python3 -I -B "$cert" || exit 1
 done
 ```
@@ -45,3 +45,13 @@ The core drivers for 4.695 and 4.700 need the explicit argument lists in their l
 ## Extension through 4.710m
 
 The [4.710m extension](addendum-4710.md) preserves the threshold of 50 million generators and has no multiplicity restriction. Run the six explicit argument lists in that addendum for the 4.710 core file.
+
+## Extension through 4.715m
+
+The [4.715m extension](addendum-4715.md) still applies for at least 50 million minimal generators, with no multiplicity restriction. Its physical pencil and two core drivers need the explicit arguments in that addendum.
+
+See the [joint omitted-row debit](prefix-omission-reserve.md) for the explicit reserve check shared by the 4.710m and 4.715m phase tallies.
+
+## Extension through 4.720m
+
+The [4.720m extension](addendum-4720.md) holds for at least 50 million minimal generators, with no multiplicity restriction. Use the replay commands in that addendum for its 11 certificates.
