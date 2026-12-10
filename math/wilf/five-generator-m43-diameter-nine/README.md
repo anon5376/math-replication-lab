@@ -1,6 +1,6 @@
-# High-height weighted-diameter-nine exclusion for five generators at multiplicity 43
+# Weighted-diameter-nine exclusion for five generators at multiplicity 43
 
-Let $S$ be a numerical semigroup of multiplicity $43$ and embedding dimension $5$, with exactly one minimal generator $43+a$ in $(43,86)$. Give its residue cost $1$ and each of the other three nonzero minimal-generator residues cost $2$. Suppose the resulting maximum shortest-path cost from zero on $\mathbb Z/43\mathbb Z$ is $9$. Also require that all three other minimal generators have height at least 8 (each is at least $8\cdot43$). Under these conditions,
+Let $S$ be a numerical semigroup of multiplicity $43$ and embedding dimension $5$, with exactly one minimal generator $43+a$ in $(43,86)$. Give its residue cost $1$ and each of the other three nonzero minimal-generator residues cost $2$. Suppose the resulting maximum shortest-path cost from zero on $\mathbb Z/43\mathbb Z$ is $9$. Under these conditions,
 $$
 W=5(c-g)-c\ge0,\qquad W/c\ge 12180/42440.
 $$
@@ -12,7 +12,7 @@ Distinct minimal generators other than 43 have distinct nonzero residues: the la
 
 The heavy generators are $43h_i+r_i$, where $h_i\ge2$. Since $p_i(43+a)$ is an available value in the same residue, minimality requires $43h_i+r_i<p_i(43+a)$. Thus
 $$
-8\le h_i\le \left\lfloor\frac{p_i(43+a)-r_i-1}{43}\right\rfloor.
+2\le h_i\le \left\lfloor\frac{p_i(43+a)-r_i-1}{43}\right\rfloor.
 $$
 This is a minimality bound, not a cutoff derived from either objective. It applies equally to both passes. It can include redundant tuples, which are not counted as distinct semigroups. Equal heavy heights at the lower limit give a minimal tuple whenever all three upper bounds reach that limit, so the nonempty-box support count is the realizable-support count.
 
@@ -30,8 +30,11 @@ then $qW-pc\ge0$ on the box. Use the two certificates separately (no negative-ob
 
 ```sh
 g++ -O3 -std=c++17 -Wall -Wextra -Werror verify.cc -o verify
+./verify 1 42 2    # all three heavy heights at least two
 ./verify 1 42 8    # regression: all three heavy heights at least eight
 ```
 
-The full high-height run has 102,501 realizable supports and 2,591,505,746 capped tuples. Its two ledgers use 5,536,971 and 10,831,857 nodes respectively; each excludes all tuples with zero surviving true singleton. A separate implementation reproduced the support count with weighted bitset reachability and the high-height result with cyclic Apéry insertion.
+The regression has 102,501 realizable supports and 2,591,505,746 capped tuples. Its two ledgers use 5,536,971 and 10,831,857 nodes respectively; each excludes all tuples with zero surviving true singleton. A separate implementation reproduced the support count with weighted bitset reachability and the high-height result with cyclic Apéry insertion.
+
+The all-height run has 141,456 realizable marked supports and 4,638,964,480 capped triples. The separate negative and strict normalized passes use 109,677,296 and 173,923,836 boxes, respectively, and each prunes the entire cap volume with zero surviving true singletons. No capped-triple count is a count of individually enumerated semigroups. A second implementation uses disjoint earliest-low-coordinate boxes and a clipped Apéry-sum certificate. The latter reproduced all 2,030,027,030 complementary triples for physical marks 2–42, with the same zero survivors; mark 1's full-height replay and the full high-height replay are separate checks.
 
