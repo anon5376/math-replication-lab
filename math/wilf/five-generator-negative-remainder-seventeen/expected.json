@@ -1,0 +1,571 @@
+{
+  "totals": [
+    "45450",
+    "8367892712",
+    "6113589836",
+    "2209703094",
+    "40697202",
+    "784337",
+    "2350455",
+    "767788"
+  ],
+  "frontierPerAspect": {
+    "10": 26222,
+    "16": 25966,
+    "22": 27640,
+    "28": 31945,
+    "34": 34962,
+    "40": 32007,
+    "46": 29449,
+    "52": 27913,
+    "58": 26597,
+    "64": 24645,
+    "70": 22979,
+    "76": 21943,
+    "82": 21236,
+    "88": 19900,
+    "94": 18738,
+    "100": 18061,
+    "106": 17720,
+    "112": 16769,
+    "118": 15979,
+    "124": 15575,
+    "130": 15369,
+    "136": 14667,
+    "142": 14118,
+    "148": 13873,
+    "154": 13775,
+    "160": 13243,
+    "166": 12825,
+    "172": 12697,
+    "178": 12668,
+    "184": 12236,
+    "190": 11912,
+    "196": 11868,
+    "202": 11690,
+    "208": 10217,
+    "214": 9371,
+    "220": 8835,
+    "226": 8503,
+    "232": 7870,
+    "238": 7299,
+    "244": 6860,
+    "250": 6648,
+    "256": 6123,
+    "262": 5644,
+    "268": 5195,
+    "274": 5039,
+    "280": 4590,
+    "286": 4168,
+    "292": 3731,
+    "298": 3581,
+    "304": 3174,
+    "310": 2799,
+    "316": 2414,
+    "322": 2204,
+    "328": 1845,
+    "334": 1505,
+    "340": 1160,
+    "346": 899,
+    "352": 569,
+    "358": 262,
+    "364": 35,
+    "370": 18,
+    "376": 12,
+    "382": 13,
+    "388": 5,
+    "394": 5,
+    "400": 1,
+    "406": 4,
+    "418": 1,
+    "430": 2
+  },
+  "frontierWidths": 3774,
+  "Rlast": 430,
+  "smax": 2029,
+  "ideal": {
+    "initial": [
+      853,
+      733154,
+      26616772,
+      140
+    ],
+    "extension": [
+      407,
+      862636,
+      31161548,
+      408
+    ],
+    "fifteen": [
+      54,
+      139347,
+      5030640,
+      324
+    ],
+    "seventeen": [
+      55,
+      147923,
+      5339620,
+      330
+    ],
+    "pen40": [
+      157,
+      25670,
+      964996,
+      85
+    ]
+  },
+  "r4": [
+    {
+      "lo": 15,
+      "hi": 1071,
+      "rows": 133,
+      "prices": 70756,
+      "intervals": 729,
+      "endpoints": 1458,
+      "min": "5071",
+      "where": [
+        175,
+        164,
+        326
+      ],
+      "maxCap": "9367452567",
+      "maxSum": "9322405056",
+      "controls": 28,
+      "audit": [
+        [
+          175,
+          164,
+          326,
+          "5071"
+        ],
+        [
+          23,
+          0,
+          22,
+          "9948"
+        ],
+        [
+          39,
+          0,
+          26,
+          "30476"
+        ],
+        [
+          15,
+          0,
+          6,
+          "43903"
+        ],
+        [
+          167,
+          156,
+          310,
+          "44826"
+        ],
+        [
+          31,
+          0,
+          18,
+          "63883"
+        ],
+        [
+          159,
+          148,
+          294,
+          "80613"
+        ],
+        [
+          151,
+          140,
+          278,
+          "112432"
+        ]
+      ]
+    },
+    {
+      "lo": 1079,
+      "hi": 2135,
+      "rows": 133,
+      "prices": 212268,
+      "intervals": 798,
+      "endpoints": 1596,
+      "min": "20582472",
+      "where": [
+        1103,
+        0,
+        136
+      ],
+      "maxCap": "73983272381",
+      "maxSum": "73804875885",
+      "controls": 48,
+      "audit": [
+        [
+          1103,
+          0,
+          136,
+          "20582472"
+        ],
+        [
+          1111,
+          0,
+          136,
+          "20806125"
+        ],
+        [
+          1079,
+          0,
+          132,
+          "20868011"
+        ],
+        [
+          1119,
+          0,
+          138,
+          "21112587"
+        ],
+        [
+          1087,
+          0,
+          134,
+          "21174305"
+        ],
+        [
+          1127,
+          0,
+          138,
+          "22192332"
+        ],
+        [
+          1095,
+          0,
+          134,
+          "22234842"
+        ],
+        [
+          1135,
+          0,
+          140,
+          "22509090"
+        ]
+      ]
+    },
+    {
+      "lo": 2143,
+      "hi": 3199,
+      "rows": 133,
+      "prices": 353780,
+      "intervals": 798,
+      "endpoints": 1596,
+      "min": "55395320",
+      "where": [
+        2143,
+        0,
+        266
+      ],
+      "maxCap": "248622795299",
+      "maxSum": "248222746330",
+      "controls": 48,
+      "audit": [
+        [
+          2143,
+          0,
+          266,
+          "55395320"
+        ],
+        [
+          2247,
+          0,
+          278,
+          "56743092"
+        ],
+        [
+          2199,
+          0,
+          272,
+          "56996297"
+        ],
+        [
+          2255,
+          0,
+          280,
+          "57142520"
+        ],
+        [
+          2191,
+          0,
+          272,
+          "57278868"
+        ],
+        [
+          2151,
+          0,
+          266,
+          "57335058"
+        ],
+        [
+          2207,
+          0,
+          274,
+          "57521433"
+        ],
+        [
+          2159,
+          0,
+          268,
+          "57858709"
+        ]
+      ]
+    },
+    {
+      "lo": 3207,
+      "hi": 4263,
+      "rows": 133,
+      "prices": 495292,
+      "intervals": 798,
+      "endpoints": 1596,
+      "min": "99773481",
+      "where": [
+        3223,
+        0,
+        400
+      ],
+      "maxCap": "585735276057",
+      "maxSum": "585029802420",
+      "controls": 48,
+      "audit": [
+        [
+          3223,
+          0,
+          400,
+          "99773481"
+        ],
+        [
+          3231,
+          0,
+          402,
+          "99915541"
+        ],
+        [
+          3239,
+          0,
+          402,
+          "102729206"
+        ],
+        [
+          3247,
+          0,
+          404,
+          "103477174"
+        ],
+        [
+          3215,
+          0,
+          400,
+          "103553768"
+        ],
+        [
+          3255,
+          0,
+          404,
+          "106310655"
+        ],
+        [
+          3271,
+          0,
+          406,
+          "106577032"
+        ],
+        [
+          3343,
+          0,
+          416,
+          "106651984"
+        ]
+      ]
+    },
+    {
+      "lo": 4271,
+      "hi": 5295,
+      "rows": 129,
+      "prices": 615588,
+      "intervals": 774,
+      "endpoints": 1548,
+      "min": "161035581",
+      "where": [
+        4319,
+        0,
+        538
+      ],
+      "maxCap": "1122568313607",
+      "maxSum": "1121479536795",
+      "controls": 48,
+      "audit": [
+        [
+          4319,
+          0,
+          538,
+          "161035581"
+        ],
+        [
+          4311,
+          0,
+          536,
+          "162020337"
+        ],
+        [
+          4367,
+          0,
+          544,
+          "164038012"
+        ],
+        [
+          4327,
+          0,
+          538,
+          "164733830"
+        ],
+        [
+          4359,
+          0,
+          542,
+          "165251928"
+        ],
+        [
+          4335,
+          0,
+          540,
+          "165719022"
+        ],
+        [
+          4271,
+          0,
+          532,
+          "166857078"
+        ],
+        [
+          4303,
+          0,
+          536,
+          "167142104"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "aspects": 69,
+    "prices": 767788,
+    "routePrices": 364528,
+    "exactPrices": 403260,
+    "routeIntervals": 2648,
+    "exactIntervals": 7591,
+    "routeEvaluations": 20278,
+    "exactEvaluations": 16953,
+    "pureExacts": 763,
+    "literalAudits": 66,
+    "min": {
+      "R": 70,
+      "widthRows": 290,
+      "leftwidths": 107,
+      "prices": 22979,
+      "routePrices": 1349,
+      "exactPrices": 21630,
+      "routeIntervals": 20,
+      "exactIntervals": 252,
+      "routeEvaluations": 537,
+      "exactEvaluations": 516,
+      "pureExacts": 3,
+      "minimum": "1126",
+      "where": [
+        70,
+        1,
+        0,
+        22,
+        1
+      ],
+      "arith": {
+        "cap": "170137664340",
+        "sum": "169435805064",
+        "numericFallback": 106,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "49244",
+        "g": "39170",
+        "cross": "1126"
+      }
+    }
+  },
+  "rows":[
+    {"R":10,"widthRows":289,"leftwidths":254,"prices":26222,"routePrices":0,"exactPrices":26222,"routeIntervals":0,"exactIntervals":598,"routeEvaluations":1189,"exactEvaluations":1189,"pureExacts":129,"minimum":"18461","where":[10,5,0,6,1],"arith":{"cap":"4561972604","sum":"95351362696","numericFallback":253,"bigIntFallback":0},"audit":{"literal":true,"C":"26434","g":"17455","cross":"18461"}},
+    {"R":16,"widthRows":290,"leftwidths":212,"prices":25966,"routePrices":0,"exactPrices":25966,"routeIntervals":0,"exactIntervals":539,"routeEvaluations":1074,"exactEvaluations":1074,"pureExacts":126,"minimum":"20511","where":[16,3,0,6,1],"arith":{"cap":"7388251535","sum":"140373343632","numericFallback":211,"bigIntFallback":0},"audit":{"literal":true,"C":"24834","g":"15765","cross":"20511"}},
+    {"R":22,"widthRows":289,"leftwidths":190,"prices":27640,"routePrices":0,"exactPrices":27640,"routeIntervals":0,"exactIntervals":498,"routeEvaluations":992,"exactEvaluations":992,"pureExacts":124,"minimum":"5350","where":[22,17,0,26,1],"arith":{"cap":"15506069520","sum":"187920186384","numericFallback":190,"bigIntFallback":0},"audit":{"literal":true,"C":"697270","g":"556746","cross":"5350"}},
+    {"R":28,"widthRows":289,"leftwidths":176,"prices":31945,"routePrices":0,"exactPrices":31945,"routeIntervals":0,"exactIntervals":489,"routeEvaluations":973,"exactEvaluations":973,"pureExacts":125,"minimum":"57880","where":[28,31,268,534,1],"arith":{"cap":"31624627821","sum":"235708065730","numericFallback":176,"bigIntFallback":0},"audit":{"literal":true,"C":"9521760","g":"7605832","cross":"57880"}},
+    {"R":34,"widthRows":289,"leftwidths":164,"prices":34962,"routePrices":0,"exactPrices":34962,"routeIntervals":0,"exactIntervals":441,"routeEvaluations":878,"exactEvaluations":878,"pureExacts":97,"minimum":"9068","where":[34,13,0,32,1],"arith":{"cap":"56788830058","sum":"285015906972","numericFallback":164,"bigIntFallback":0},"audit":{"literal":true,"C":"942352","g":"752068","cross":"9068"}},
+    {"R":40,"widthRows":290,"leftwidths":153,"prices":32007,"routePrices":24,"exactPrices":31983,"routeIntervals":2,"exactIntervals":407,"routeEvaluations":813,"exactEvaluations":811,"pureExacts":62,"minimum":"2884","where":[40,3,0,26,1],"arith":{"cap":"73181346159","sum":"323120582598","numericFallback":152,"bigIntFallback":0},"audit":{"literal":true,"C":"122056","g":"97068","cross":"2884"}},
+    {"R":46,"widthRows":290,"leftwidths":143,"prices":29449,"routePrices":6133,"exactPrices":23316,"routeIntervals":22,"exactIntervals":350,"routeEvaluations":740,"exactEvaluations":718,"pureExacts":32,"minimum":"22041","where":[46,1,0,6,1],"arith":{"cap":"90071527368","sum":"328047395190","numericFallback":142,"bigIntFallback":0},"audit":{"literal":true,"C":"23234","g":"14179","cross":"22041"}},
+    {"R":52,"widthRows":289,"leftwidths":133,"prices":27913,"routePrices":113,"exactPrices":27800,"routeIntervals":5,"exactIntervals":334,"routeEvaluations":673,"exactEvaluations":668,"pureExacts":28,"minimum":"135299","where":[52,7,24,44,0],"arith":{"cap":"107204825357","sum":"341999229908","numericFallback":133,"bigIntFallback":0},"audit":{"literal":true,"C":"997070","g":"629185","cross":"842355"}},
+    {"R":58,"widthRows":289,"leftwidths":124,"prices":26597,"routePrices":139,"exactPrices":26458,"routeIntervals":6,"exactIntervals":308,"routeEvaluations":621,"exactEvaluations":615,"pureExacts":6,"minimum":"45487","where":[58,5,36,70,0],"arith":{"cap":"134007130548","sum":"341999505120","numericFallback":124,"bigIntFallback":0},"audit":{"literal":true,"C":"769176","g":"527605","cross":"438679"}},
+    {"R":64,"widthRows":290,"leftwidths":115,"prices":24645,"routePrices":423,"exactPrices":24222,"routeIntervals":11,"exactIntervals":276,"routeEvaluations":567,"exactEvaluations":556,"pureExacts":6,"minimum":"65518","where":[64,3,0,24,1],"arith":{"cap":"152244758765","sum":"164509956816","numericFallback":115,"bigIntFallback":0},"audit":{"literal":true,"C":"263452","g":"197658","cross":"65518"}},
+    {"R":70,"widthRows":290,"leftwidths":107,"prices":22979,"routePrices":1349,"exactPrices":21630,"routeIntervals":20,"exactIntervals":252,"routeEvaluations":537,"exactEvaluations":516,"pureExacts":3,"minimum":"1126","where":[70,1,0,22,1],"arith":{"cap":"170137664340","sum":"169435805064","numericFallback":106,"bigIntFallback":0},"audit":{"literal":true,"C":"49244","g":"39170","cross":"1126"}},
+    {"R":76,"widthRows":289,"leftwidths":97,"prices":21943,"routePrices":9147,"exactPrices":12796,"routeIntervals":36,"exactIntervals":224,"routeEvaluations":512,"exactEvaluations":476,"pureExacts":1,"minimum":"229854","where":[76,7,0,36,1],"arith":{"cap":"187654444953","sum":"194164076652","numericFallback":97,"bigIntFallback":0},"audit":{"literal":true,"C":"1401496","g":"1075226","cross":"229854"}},
+    {"R":82,"widthRows":289,"leftwidths":89,"prices":21236,"routePrices":15611,"exactPrices":5625,"routeIntervals":66,"exactIntervals":185,"routeEvaluations":493,"exactEvaluations":427,"pureExacts":1,"minimum":"44843","where":[82,13,0,26,0],"arith":{"cap":"220744781496","sum":"189171276224","numericFallback":89,"bigIntFallback":0},"audit":{"literal":true,"C":"4331604","g":"2999357","cross":"2329631"}},
+    {"R":88,"widthRows":290,"leftwidths":81,"prices":19900,"routePrices":14706,"exactPrices":5194,"routeIntervals":63,"exactIntervals":176,"routeEvaluations":469,"exactEvaluations":406,"pureExacts":2,"minimum":"265358","where":[88,3,0,22,1],"arith":{"cap":"238890831297","sum":"204789321104","numericFallback":81,"bigIntFallback":0},"audit":{"literal":true,"C":"466702","g":"320290","cross":"265358"}},
+    {"R":94,"widthRows":290,"leftwidths":72,"prices":18738,"routePrices":13857,"exactPrices":4881,"routeIntervals":65,"exactIntervals":163,"routeEvaluations":449,"exactEvaluations":383,"pureExacts":4,"minimum":"26937","where":[94,1,0,18,1],"arith":{"cap":"256513650996","sum":"182972236512","numericFallback":71,"bigIntFallback":0},"audit":{"literal":true,"C":"81398","g":"59731","cross":"26937"}},
+    {"R":100,"widthRows":289,"leftwidths":65,"prices":18061,"routePrices":13455,"exactPrices":4606,"routeIntervals":69,"exactIntervals":144,"routeEvaluations":425,"exactEvaluations":356,"pureExacts":0,"minimum":"348221","where":[100,15,0,26,0],"arith":{"cap":"273930610271","sum":"193813395066","numericFallback":65,"bigIntFallback":0},"audit":{"literal":true,"C":"7642264","g":"5281417","cross":"4161971"}},
+    {"R":106,"widthRows":289,"leftwidths":66,"prices":17720,"routePrices":13382,"exactPrices":4338,"routeIntervals":68,"exactIntervals":141,"routeEvaluations":415,"exactEvaluations":347,"pureExacts":0,"minimum":"45544","where":[106,61,46,90,0],"arith":{"cap":"313709931800","sum":"222842751624","numericFallback":66,"bigIntFallback":0},"audit":{"literal":true,"C":"105861324","g":"71448962","cross":"66200486"}},
+    {"R":112,"widthRows":290,"leftwidths":65,"prices":16769,"routePrices":12860,"exactPrices":3909,"routeIntervals":71,"exactIntervals":135,"routeEvaluations":409,"exactEvaluations":338,"pureExacts":1,"minimum":"39117","where":[112,11,0,36,0],"arith":{"cap":"332042951813","sum":"266002349760","numericFallback":65,"bigIntFallback":0},"audit":{"literal":true,"C":"5750982","g":"4207673","cross":"1965563"}},
+    {"R":118,"widthRows":290,"leftwidths":63,"prices":15979,"routePrices":12207,"exactPrices":3772,"routeIntervals":71,"exactIntervals":132,"routeEvaluations":403,"exactEvaluations":332,"pureExacts":3,"minimum":"5394","where":[118,1,0,26,1],"arith":{"cap":"349913695848","sum":"274989406000","numericFallback":63,"bigIntFallback":0},"audit":{"literal":true,"C":"119696","g":"94678","cross":"5394"}},
+    {"R":124,"widthRows":289,"leftwidths":60,"prices":15575,"routePrices":11970,"exactPrices":3605,"routeIntervals":73,"exactIntervals":125,"routeEvaluations":392,"exactEvaluations":319,"pureExacts":0,"minimum":"52156","where":[124,7,0,48,0],"arith":{"cap":"367448003009","sum":"310276883554","numericFallback":60,"bigIntFallback":0},"audit":{"literal":true,"C":"3459636","g":"2580482","cross":"936134"}},
+    {"R":130,"widthRows":289,"leftwidths":57,"prices":15369,"routePrices":12128,"exactPrices":3241,"routeIntervals":79,"exactIntervals":118,"routeEvaluations":390,"exactEvaluations":311,"pureExacts":0,"minimum":"643786","where":[130,5,0,38,0],"arith":{"cap":"415191958788","sum":"305011352492","numericFallback":57,"bigIntFallback":0},"audit":{"literal":true,"C":"2168294","g":"1530244","cross":"1021956"}},
+    {"R":136,"widthRows":290,"leftwidths":55,"prices":14667,"routePrices":11564,"exactPrices":3103,"routeIntervals":73,"exactIntervals":117,"routeEvaluations":376,"exactEvaluations":303,"pureExacts":0,"minimum":"417056","where":[136,3,0,30,1],"arith":{"cap":"434275764907","sum":"335798635512","numericFallback":55,"bigIntFallback":0},"audit":{"literal":true,"C":"963994","g":"687784","cross":"417056"}},
+    {"R":142,"widthRows":290,"leftwidths":53,"prices":14118,"routePrices":11175,"exactPrices":2943,"routeIntervals":77,"exactIntervals":113,"routeEvaluations":377,"exactEvaluations":299,"pureExacts":5,"minimum":"94610","where":[142,1,0,16,1],"arith":{"cap":"453144792486","sum":"336412110792","numericFallback":53,"bigIntFallback":0},"audit":{"literal":true,"C":"164200","g":"112438","cross":"94610"}},
+    {"R":148,"widthRows":289,"leftwidths":50,"prices":13873,"routePrices":11084,"exactPrices":2789,"routeIntervals":81,"exactIntervals":106,"routeEvaluations":370,"exactEvaluations":288,"pureExacts":0,"minimum":"378704","where":[148,23,0,26,0],"arith":{"cap":"471476742811","sum":"362454478360","numericFallback":50,"bigIntFallback":0},"audit":{"literal":true,"C":"29565778","g":"20763510","cross":"14445562"}},
+    {"R":154,"widthRows":289,"leftwidths":48,"prices":13775,"routePrices":11244,"exactPrices":2531,"routeIntervals":81,"exactIntervals":101,"routeEvaluations":358,"exactEvaluations":277,"pureExacts":0,"minimum":"146731","where":[154,13,0,60,1],"arith":{"cap":"528424752688","sum":"357827765152","numericFallback":48,"bigIntFallback":0},"audit":{"literal":true,"C":"13619654","g":"10866377","cross":"146731"}},
+    {"R":160,"widthRows":290,"leftwidths":46,"prices":13243,"routePrices":10914,"exactPrices":2329,"routeIntervals":82,"exactIntervals":96,"routeEvaluations":352,"exactEvaluations":269,"pureExacts":0,"minimum":"144948","where":[160,11,0,50,0],"arith":{"cap":"548165958813","sum":"377587820708","numericFallback":46,"bigIntFallback":0},"audit":{"literal":true,"C":"11213242","g":"8465026","cross":"2527838"}},
+    {"R":166,"widthRows":290,"leftwidths":44,"prices":12825,"routePrices":10525,"exactPrices":2300,"routeIntervals":84,"exactIntervals":93,"routeEvaluations":350,"exactEvaluations":265,"pureExacts":3,"minimum":"36445","where":[166,1,0,28,1],"arith":{"cap":"567658666380","sum":"367126340924","numericFallback":44,"bigIntFallback":0},"audit":{"literal":true,"C":"214790","g":"164543","cross":"36445"}},
+    {"R":172,"widthRows":289,"leftwidths":41,"prices":12697,"routePrices":10586,"exactPrices":2111,"routeIntervals":87,"exactIntervals":88,"routeEvaluations":346,"exactEvaluations":259,"pureExacts":0,"minimum":"614690","where":[172,103,30,56,0],"arith":{"cap":"587019085813","sum":"379377976740","numericFallback":41,"bigIntFallback":0},"audit":{"literal":true,"C":"461290138","g":"298996324","cross":"350178932"}},
+    {"R":178,"widthRows":289,"leftwidths":39,"prices":12668,"routePrices":10615,"exactPrices":2053,"routeIntervals":85,"exactIntervals":86,"routeEvaluations":341,"exactEvaluations":255,"pureExacts":0,"minimum":"1175251","where":[178,5,0,48,0],"arith":{"cap":"654632161688","sum":"362802920100","numericFallback":38,"bigIntFallback":0},"audit":{"literal":true,"C":"3828474","g":"2741365","cross":"1607071"}},
+    {"R":184,"widthRows":290,"leftwidths":39,"prices":12236,"routePrices":10380,"exactPrices":1856,"routeIntervals":88,"exactIntervals":81,"routeEvaluations":337,"exactEvaluations":248,"pureExacts":0,"minimum":"828290","where":[184,3,0,38,1],"arith":{"cap":"675083379641","sum":"408189630048","numericFallback":39,"bigIntFallback":0},"audit":{"literal":true,"C":"1695670","g":"1190878","cross":"828290"}},
+    {"R":190,"widthRows":290,"leftwidths":40,"prices":11912,"routePrices":10220,"exactPrices":1692,"routeIntervals":90,"exactIntervals":82,"routeEvaluations":339,"exactEvaluations":248,"pureExacts":3,"minimum":"88893","where":[190,1,0,26,1],"arith":{"cap":"695717300604","sum":"452437408832","numericFallback":40,"bigIntFallback":0},"audit":{"literal":true,"C":"271532","g":"199447","cross":"88893"}},
+    {"R":196,"widthRows":289,"leftwidths":37,"prices":11868,"routePrices":10261,"exactPrices":1607,"routeIntervals":93,"exactIntervals":76,"routeEvaluations":332,"exactEvaluations":237,"pureExacts":0,"minimum":"639176","where":[196,15,0,56,1],"arith":{"cap":"715874416083","sum":"454402470122","numericFallback":36,"bigIntFallback":0},"audit":{"literal":true,"C":"26287264","g":"20901976","cross":"639176"}},
+    {"R":202,"widthRows":289,"leftwidths":34,"prices":11690,"routePrices":10644,"exactPrices":1046,"routeIntervals":105,"exactIntervals":66,"routeEvaluations":337,"exactEvaluations":231,"pureExacts":0,"minimum":"1722175","where":[202,13,0,48,0],"arith":{"cap":"794168227238","sum":"401305861584","numericFallback":33,"bigIntFallback":0},"audit":{"literal":true,"C":"22795562","g":"16847773","cross":"6943383"}},
+    {"R":208,"widthRows":290,"leftwidths":32,"prices":10217,"routePrices":9526,"exactPrices":691,"routeIntervals":85,"exactIntervals":49,"routeEvaluations":263,"exactEvaluations":174,"pureExacts":0,"minimum":"695654","where":[208,3,0,28,0],"arith":{"cap":"816077275057","sum":"392242686588","numericFallback":31,"bigIntFallback":0},"audit":{"literal":true,"C":"2091408","g":"1373338","cross":"1498942"}},
+    {"R":214,"widthRows":290,"leftwidths":29,"prices":9371,"routePrices":4500,"exactPrices":4871,"routeIntervals":35,"exactIntervals":66,"routeEvaluations":201,"exactEvaluations":163,"pureExacts":1,"minimum":"155997","where":[214,1,0,24,1],"arith":{"cap":"836711933922","sum":"333618077448","numericFallback":28,"bigIntFallback":0},"audit":{"literal":true,"C":"334418","g":"236335","cross":"155997"}},
+    {"R":220,"widthRows":289,"leftwidths":27,"prices":8835,"routePrices":8353,"exactPrices":482,"routeIntervals":56,"exactIntervals":36,"routeEvaluations":184,"exactEvaluations":123,"pureExacts":0,"minimum":"1791198","where":[220,31,34,130,0],"arith":{"cap":"858089236389","sum":"339824650404","numericFallback":26,"bigIntFallback":0},"audit":{"literal":true,"C":"141415652","g":"106388028","cross":"33722468"}},
+    {"R":226,"widthRows":289,"leftwidths":28,"prices":8503,"routePrices":1466,"exactPrices":7037,"routeIntervals":27,"exactIntervals":46,"routeEvaluations":145,"exactEvaluations":114,"pureExacts":0,"minimum":"4315196","where":[226,5,0,30,0],"arith":{"cap":"947625763486","sum":"378922593562","numericFallback":27,"bigIntFallback":0},"audit":{"literal":true,"C":"5949454","g":"3792244","cross":"4836596"}},
+    {"R":232,"widthRows":290,"leftwidths":28,"prices":7870,"routePrices":92,"exactPrices":7778,"routeIntervals":8,"exactIntervals":51,"routeEvaluations":118,"exactEvaluations":105,"pureExacts":0,"minimum":"1108909","where":[232,11,0,70,1],"arith":{"cap":"970311353843","sum":"412757209040","numericFallback":27,"bigIntFallback":0},"audit":{"literal":true,"C":"22473536","g":"17757047","cross":"1108909"}},
+    {"R":238,"widthRows":290,"leftwidths":28,"prices":7299,"routePrices":6907,"exactPrices":392,"routeIntervals":30,"exactIntervals":26,"routeEvaluations":112,"exactEvaluations":55,"pureExacts":1,"minimum":"34444","where":[238,1,0,20,0],"arith":{"cap":"991746316038","sum":"426489700800","numericFallback":18,"bigIntFallback":0},"audit":{"literal":true,"C":"403448","g":"269242","cross":"267582"}},
+    {"R":244,"widthRows":289,"leftwidths":27,"prices":6860,"routePrices":6632,"exactPrices":228,"routeIntervals":30,"exactIntervals":22,"routeEvaluations":104,"exactEvaluations":44,"pureExacts":0,"minimum":"2806206","where":[244,15,12,96,0],"arith":{"cap":"1013157139053","sum":"462046258506","numericFallback":14,"bigIntFallback":0},"audit":{"literal":true,"C":"46912056","g":"35344246","cross":"10926994"}},
+    {"R":250,"widthRows":289,"leftwidths":27,"prices":6648,"routePrices":6464,"exactPrices":184,"routeIntervals":31,"exactIntervals":19,"routeEvaluations":100,"exactEvaluations":39,"pureExacts":0,"minimum":"4816351","where":[250,13,8,80,0],"arith":{"cap":"1116587074250","sum":"476071595202","numericFallback":13,"bigIntFallback":0},"audit":{"literal":true,"C":"37791574","g":"27799675","cross":"12167921"}},
+    {"R":256,"widthRows":290,"leftwidths":28,"prices":6123,"routePrices":5957,"exactPrices":166,"routeIntervals":32,"exactIntervals":18,"routeEvaluations":99,"exactEvaluations":36,"pureExacts":0,"minimum":"2113376","where":[256,3,0,16,0],"arith":{"cap":"1138236483173","sum":"552864188140","numericFallback":13,"bigIntFallback":0},"audit":{"literal":true,"C":"3101236","g":"1819654","cross":"3306674"}},
+    {"R":262,"widthRows":290,"leftwidths":28,"prices":5644,"routePrices":5472,"exactPrices":172,"routeIntervals":29,"exactIntervals":17,"routeEvaluations":92,"exactEvaluations":34,"pureExacts":0,"minimum":"107973","where":[262,1,0,36,1],"arith":{"cap":"1161496275546","sum":"568559598332","numericFallback":13,"bigIntFallback":0},"audit":{"literal":true,"C":"478622","g":"361303","cross":"107973"}},
+    {"R":268,"widthRows":289,"leftwidths":27,"prices":5195,"routePrices":5068,"exactPrices":127,"routeIntervals":31,"exactIntervals":13,"routeEvaluations":88,"exactEvaluations":26,"pureExacts":0,"minimum":"7340162","where":[268,199,0,28,1],"arith":{"cap":"1182003531311","sum":"610532866888","numericFallback":11,"bigIntFallback":0},"audit":{"literal":false,"C":"1508439448","g":"1205283526","cross":"7340162"}},
+    {"R":274,"widthRows":289,"leftwidths":27,"prices":5039,"routePrices":4934,"exactPrices":105,"routeIntervals":31,"exactIntervals":11,"routeEvaluations":83,"exactEvaluations":22,"pureExacts":0,"minimum":"1377292","where":[274,205,0,28,1],"arith":{"cap":"1299617706498","sum":"626363033924","numericFallback":10,"bigIntFallback":0},"audit":{"literal":false,"C":"1628491148","g":"1302517460","cross":"1377292"}},
+    {"R":280,"widthRows":290,"leftwidths":28,"prices":4590,"routePrices":4498,"exactPrices":92,"routeIntervals":33,"exactIntervals":10,"routeEvaluations":84,"exactEvaluations":20,"pureExacts":0,"minimum":"3332864","where":[280,3,0,10,0],"arith":{"cap":"1322025895785","sum":"721548692736","numericFallback":10,"bigIntFallback":0},"audit":{"literal":true,"C":"3681678","g":"2049076","cross":"4481332"}},
+    {"R":286,"widthRows":290,"leftwidths":28,"prices":4168,"routePrices":4069,"exactPrices":99,"routeIntervals":30,"exactIntervals":10,"routeEvaluations":79,"exactEvaluations":20,"pureExacts":0,"minimum":"262645","where":[286,1,0,30,1],"arith":{"cap":"1343080748022","sum":"739121361504","numericFallback":10,"bigIntFallback":0},"audit":{"literal":true,"C":"559940","g":"395423","cross":"262645"}},
+    {"R":292,"widthRows":289,"leftwidths":27,"prices":3731,"routePrices":3663,"exactPrices":68,"routeIntervals":30,"exactIntervals":8,"routeEvaluations":75,"exactEvaluations":16,"pureExacts":0,"minimum":"12749310","where":[292,7,0,30,0],"arith":{"cap":"1364577967727","sum":"787840533150","numericFallback":8,"bigIntFallback":0},"audit":{"literal":true,"C":"16932290","g":"10733288","cross":"14062720"}},
+    {"R":298,"widthRows":289,"leftwidths":27,"prices":3581,"routePrices":3525,"exactPrices":56,"routeIntervals":31,"exactIntervals":7,"routeEvaluations":75,"exactEvaluations":14,"pureExacts":0,"minimum":"9061731","where":[298,5,0,18,0],"arith":{"cap":"1495883520738","sum":"805359887950","numericFallback":7,"bigIntFallback":0},"audit":{"literal":true,"C":"9947784","g":"5860111","cross":"10490581"}},
+    {"R":304,"widthRows":290,"leftwidths":28,"prices":3174,"routePrices":3126,"exactPrices":48,"routeIntervals":32,"exactIntervals":7,"routeEvaluations":77,"exactEvaluations":14,"pureExacts":0,"minimum":"4339389","where":[304,3,0,6,0],"arith":{"cap":"1517749995991","sum":"921462774284","numericFallback":7,"bigIntFallback":0},"audit":{"literal":true,"C":"4268680","g":"2310979","cross":"5519825"}},
+    {"R":310,"widthRows":290,"leftwidths":28,"prices":2799,"routePrices":2752,"exactPrices":47,"routeIntervals":30,"exactIntervals":7,"routeEvaluations":73,"exactEvaluations":14,"pureExacts":0,"minimum":"71537","where":[310,1,0,24,0],"arith":{"cap":"1540292466468","sum":"940778823660","numericFallback":7,"bigIntFallback":0},"audit":{"literal":true,"C":"647402","g":"426905","cross":"455083"}},
+    {"R":316,"widthRows":289,"leftwidths":27,"prices":2414,"routePrices":2377,"exactPrices":37,"routeIntervals":29,"exactIntervals":6,"routeEvaluations":69,"exactEvaluations":12,"pureExacts":0,"minimum":"17788796","where":[316,7,2,28,0],"arith":{"cap":"1561508463463","sum":"996525314892","numericFallback":6,"bigIntFallback":0},"audit":{"literal":true,"C":"20324362","g":"12308216","cross":"19756368"}},
+    {"R":322,"widthRows":289,"leftwidths":27,"prices":2204,"routePrices":2176,"exactPrices":28,"routeIntervals":30,"exactIntervals":5,"routeEvaluations":69,"exactEvaluations":10,"pureExacts":0,"minimum":"12602246","where":[322,5,0,14,0],"arith":{"cap":"1707426640298","sum":"1015570881504","numericFallback":5,"bigIntFallback":0},"audit":{"literal":true,"C":"11573814","g":"6601880","cross":"13285856"}},
+    {"R":328,"widthRows":290,"leftwidths":28,"prices":1845,"routePrices":1819,"exactPrices":26,"routeIntervals":31,"exactIntervals":5,"routeEvaluations":70,"exactEvaluations":10,"pureExacts":0,"minimum":"5093045","where":[328,3,0,4,0],"arith":{"cap":"1729022045757","sum":"1155258484240","numericFallback":5,"bigIntFallback":0},"audit":{"literal":true,"C":"4921522","g":"2617531","cross":"6598433"}},
+    {"R":334,"widthRows":290,"leftwidths":28,"prices":1505,"routePrices":1485,"exactPrices":20,"routeIntervals":31,"exactIntervals":4,"routeEvaluations":68,"exactEvaluations":8,"pureExacts":0,"minimum":"220176","where":[334,1,0,20,0],"arith":{"cap":"1751592777984","sum":"1176135818144","numericFallback":4,"bigIntFallback":0},"audit":{"literal":true,"C":"741008","g":"465862","cross":"634722"}},
+    {"R":340,"widthRows":289,"leftwidths":27,"prices":1160,"routePrices":1146,"exactPrices":14,"routeIntervals":30,"exactIntervals":3,"routeEvaluations":64,"exactEvaluations":6,"pureExacts":0,"minimum":"26427090","where":[340,7,8,26,0],"arith":{"cap":"1772811106065","sum":"1239143269714","numericFallback":3,"bigIntFallback":0},"audit":{"literal":true,"C":"24446190","g":"13974136","cross":"27914080"}},
+    {"R":346,"widthRows":289,"leftwidths":27,"prices":899,"routePrices":890,"exactPrices":9,"routeIntervals":31,"exactIntervals":2,"routeEvaluations":65,"exactEvaluations":4,"pureExacts":0,"minimum":"13927506","where":[346,5,0,12,0],"arith":{"cap":"1934248983640","sum":"1259504738810","numericFallback":2,"bigIntFallback":0},"audit":{"literal":true,"C":"13213084","g":"7456160","cross":"15571536"}},
+    {"R":352,"widthRows":290,"leftwidths":28,"prices":569,"routePrices":561,"exactPrices":8,"routeIntervals":31,"exactIntervals":2,"routeEvaluations":65,"exactEvaluations":4,"pureExacts":0,"minimum":"6421249","where":[352,3,0,2,0],"arith":{"cap":"1955903709773","sum":"1425587874060","numericFallback":2,"bigIntFallback":0},"audit":{"literal":true,"C":"5686948","g":"2937859","cross":"8058497"}},
+    {"R":358,"widthRows":290,"leftwidths":28,"prices":262,"routePrices":258,"exactPrices":4,"routeIntervals":31,"exactIntervals":1,"routeEvaluations":63,"exactEvaluations":2,"pureExacts":0,"minimum":"437456","where":[358,1,0,14,0],"arith":{"cap":"55466985766","sum":"1447796178300","numericFallback":1,"bigIntFallback":0},"audit":{"literal":true,"C":"818926","g":"496008","cross":"795664"}},
+    {"R":364,"widthRows":289,"leftwidths":12,"prices":35,"routePrices":35,"exactPrices":0,"routeIntervals":12,"exactIntervals":0,"routeEvaluations":21,"exactEvaluations":0,"pureExacts":0,"minimum":"37043010","where":[364,7,14,24,0],"arith":null,"audit":{"literal":true,"C":"29317650","g":"15726584","cross":"38637680"}},
+    {"R":370,"widthRows":289,"leftwidths":7,"prices":18,"routePrices":18,"exactPrices":0,"routeIntervals":7,"exactIntervals":0,"routeEvaluations":12,"exactEvaluations":0,"pureExacts":0,"minimum":"17222506","where":[370,5,0,10,0],"arith":null,"audit":{"literal":true,"C":"15077194","g":"8348184","cross":"18567856"}},
+    {"R":376,"widthRows":290,"leftwidths":7,"prices":12,"routePrices":12,"exactPrices":0,"routeIntervals":7,"exactIntervals":0,"routeEvaluations":10,"exactEvaluations":0,"pureExacts":0,"minimum":"7670289","where":[376,3,0,0,0],"arith":null,"audit":{"literal":true,"C":"6365446","g":"3269803","cross":"9112769"}},
+    {"R":382,"widthRows":290,"leftwidths":5,"prices":13,"routePrices":13,"exactPrices":0,"routeIntervals":5,"exactIntervals":0,"routeEvaluations":8,"exactEvaluations":0,"pureExacts":0,"minimum":"639167","where":[382,1,0,10,0],"arith":null,"audit":{"literal":true,"C":"923284","g":"534109","cross":"1022591"}},
+    {"R":388,"widthRows":289,"leftwidths":3,"prices":5,"routePrices":5,"exactPrices":0,"routeIntervals":3,"exactIntervals":0,"routeEvaluations":4,"exactEvaluations":0,"pureExacts":0,"minimum":"46385134","where":[388,7,18,22,0],"arith":null,"audit":{"literal":true,"C":"33951896","g":"17559688","cross":"48009144"}},
+    {"R":394,"widthRows":289,"leftwidths":2,"prices":5,"routePrices":5,"exactPrices":0,"routeIntervals":2,"exactIntervals":0,"routeEvaluations":3,"exactEvaluations":0,"pureExacts":0,"minimum":"23172181","where":[394,5,4,10,0],"arith":null,"audit":{"literal":true,"C":"17759484","g":"9401039","cross":"24032741"}},
+    {"R":400,"widthRows":290,"leftwidths":1,"prices":1,"routePrices":1,"exactPrices":0,"routeIntervals":1,"exactIntervals":0,"routeEvaluations":1,"exactEvaluations":0,"pureExacts":0,"minimum":"1212001379","where":[400,219,0,0,0],"arith":null,"audit":{"literal":false,"C":"3437892810","g":"1744377961","cross":"5029681435"}},
+    {"R":406,"widthRows":290,"leftwidths":1,"prices":4,"routePrices":4,"exactPrices":0,"routeIntervals":1,"exactIntervals":0,"routeEvaluations":2,"exactEvaluations":0,"pureExacts":0,"minimum":"864254","where":[406,1,0,6,0],"arith":null,"audit":{"literal":true,"C":"1033786","g":"572450","cross":"1272894"}},
+    {"R":418,"widthRows":289,"leftwidths":1,"prices":1,"routePrices":1,"exactPrices":0,"routeIntervals":1,"exactIntervals":0,"routeEvaluations":1,"exactEvaluations":0,"pureExacts":0,"minimum":"28749451","where":[418,5,8,8,0],"arith":null,"audit":{"literal":true,"C":"20384734","g":"10375983","cross":"29659021"}},
+    {"R":430,"widthRows":290,"leftwidths":1,"prices":2,"routePrices":2,"exactPrices":0,"routeIntervals":1,"exactIntervals":0,"routeEvaluations":2,"exactEvaluations":0,"pureExacts":0,"minimum":"1118317","where":[430,1,0,2,0],"arith":null,"audit":{"literal":true,"C":"1150432","g":"609911","cross":"1552173"}}
+  ]
+}

@@ -1,0 +1,3 @@
+# Old guard fails on real negative nineteen
+
+At R64,s233,T8 the earlier physical −17 guard accepts the selected real ideal K head (quarter 23), with 4H=85853718. The actual −19 probe r1356 and physical h-origin have U=1, raw residue 2444, and 4δ=−66. Thus the corrected fine coordinate 5358 lies strictly before [5359,5592), the allegedly unchanged quarter. Its actual original height 134408945 uses 77 ordinary B letters in the winning first positive winding. Raw original Dijkstra and exact predecessor membership independently verify the true route. Three further real source controls detect preceding-quarter spill; these falsify the old clearance premise, not original W.
