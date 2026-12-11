@@ -1,0 +1,10 @@
+"use strict";
+const fs=require("node:fs"), path=require("node:path"), crypto=require("node:crypto");
+const parts=["negative-five-core-1.js.part","negative-five-core-2.js.part","negative-five-core-3.js.part"];
+const source=parts.map(file=>fs.readFileSync(path.join(__dirname,file),"utf8")).join("");
+const expected="7b632d2edb14925d241446f1f9fab6991b7dd9f4dac534a2141ed4314edb052f";
+const actual=crypto.createHash("sha256").update(source,"utf8").digest("hex");
+if(actual!==expected)throw Error("assembled replay digest mismatch: "+actual);
+const main=new Function("module",source+"\nreturn main;")({exports:{}});
+if(require.main===module)main(process.argv[2]||"--full");
+module.exports={main};

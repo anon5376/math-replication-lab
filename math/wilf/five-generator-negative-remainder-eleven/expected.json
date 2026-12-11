@@ -1,0 +1,2508 @@
+{
+  "totals": [
+    "20033",
+    "1636458036",
+    "355831980",
+    "1257933446",
+    "20995488",
+    "341958",
+    "989055",
+    "366109"
+  ],
+  "frontierPerAspect": {
+    "10": 11076,
+    "16": 11401,
+    "22": 11814,
+    "28": 13790,
+    "34": 15686,
+    "40": 13913,
+    "46": 13029,
+    "52": 12515,
+    "58": 12052,
+    "64": 10727,
+    "70": 10246,
+    "76": 9942,
+    "82": 9674,
+    "88": 8697,
+    "94": 8373,
+    "100": 8202,
+    "106": 8072,
+    "112": 7340,
+    "118": 7117,
+    "124": 7044,
+    "130": 7002,
+    "136": 6433,
+    "142": 6274,
+    "148": 6263,
+    "154": 6276,
+    "160": 5804,
+    "166": 5699,
+    "172": 5729,
+    "178": 5776,
+    "184": 5369,
+    "190": 5293,
+    "196": 5343,
+    "202": 5409,
+    "208": 5057,
+    "214": 4985,
+    "220": 5055,
+    "226": 5131,
+    "232": 4815,
+    "238": 4748,
+    "244": 4278,
+    "250": 4075,
+    "256": 3549,
+    "262": 3392,
+    "268": 3276,
+    "274": 3166,
+    "280": 2758,
+    "286": 2634,
+    "292": 2533,
+    "298": 2430,
+    "304": 2099,
+    "310": 1980,
+    "316": 1877,
+    "322": 1767,
+    "328": 1500,
+    "334": 1377,
+    "340": 1269,
+    "346": 1152,
+    "352": 934,
+    "358": 810,
+    "364": 689,
+    "370": 562,
+    "376": 395,
+    "382": 259,
+    "388": 130,
+    "394": 24,
+    "400": 11,
+    "406": 2,
+    "412": 5,
+    "418": 2,
+    "424": 2,
+    "436": 1
+  },
+  "frontierWidths": 2086,
+  "Rlast": 436,
+  "smax": 1151,
+  "ideal": {
+    "initial": [
+      853,
+      733154,
+      26616772,
+      140
+    ],
+    "extension": [
+      298,
+      599129,
+      21646720,
+      300
+    ],
+    "eleven": [
+      54,
+      127575,
+      4606848,
+      324
+    ]
+  },
+  "r4": {
+    "rows": 257,
+    "prices": 264196,
+    "intervals": 1439,
+    "endpoints": 2878,
+    "min": "1896",
+    "where": [
+      541,
+      0,
+      132
+    ],
+    "maxCap": "102824803616",
+    "maxSum": "102488377005",
+    "controls": 40,
+    "audit": [
+      [
+        541,
+        0,
+        132,
+        "1896"
+      ],
+      [
+        77,
+        0,
+        32,
+        "12130"
+      ],
+      [
+        21,
+        0,
+        22,
+        "15998"
+      ],
+      [
+        37,
+        0,
+        26,
+        "35578"
+      ],
+      [
+        173,
+        164,
+        326,
+        "39297"
+      ],
+      [
+        13,
+        0,
+        6,
+        "46225"
+      ],
+      [
+        29,
+        0,
+        18,
+        "67809"
+      ],
+      [
+        165,
+        156,
+        310,
+        "77468"
+      ],
+      [
+        69,
+        0,
+        28,
+        "78415"
+      ],
+      [
+        549,
+        0,
+        134,
+        "101732"
+      ],
+      [
+        157,
+        148,
+        294,
+        "111671"
+      ],
+      [
+        149,
+        140,
+        278,
+        "141906"
+      ],
+      [
+        141,
+        132,
+        262,
+        "168173"
+      ],
+      [
+        45,
+        36,
+        70,
+        "173873"
+      ],
+      [
+        133,
+        124,
+        246,
+        "190472"
+      ],
+      [
+        53,
+        44,
+        86,
+        "195222"
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "R": 10,
+      "widthRows": 194,
+      "leftwidths": 144,
+      "prices": 11076,
+      "routePrices": 0,
+      "exactPrices": 11076,
+      "routeIntervals": 0,
+      "exactIntervals": 337,
+      "routeEvaluations": 0,
+      "exactEvaluations": 671,
+      "pureExacts": 85,
+      "minimum": "18519",
+      "where": [
+        10,
+        39,
+        0,
+        52,
+        1
+      ],
+      "arith": {
+        "cap": "2115891953",
+        "sum": "26445709200",
+        "numericFallback": 143,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "934076",
+        "g": "743557",
+        "cross": "18519"
+      }
+    },
+    {
+      "R": 16,
+      "widthRows": 194,
+      "leftwidths": 123,
+      "prices": 11401,
+      "routePrices": 0,
+      "exactPrices": 11401,
+      "routeIntervals": 0,
+      "exactIntervals": 306,
+      "routeEvaluations": 0,
+      "exactEvaluations": 610,
+      "pureExacts": 84,
+      "minimum": "88782",
+      "where": [
+        16,
+        129,
+        0,
+        38,
+        1
+      ],
+      "arith": {
+        "cap": "3453040676",
+        "sum": "41669564706",
+        "numericFallback": 123,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "10349138",
+        "g": "8261554",
+        "cross": "88782"
+      }
+    },
+    {
+      "R": 22,
+      "widthRows": 195,
+      "leftwidths": 111,
+      "prices": 11814,
+      "routePrices": 0,
+      "exactPrices": 11814,
+      "routeIntervals": 0,
+      "exactIntervals": 279,
+      "routeEvaluations": 0,
+      "exactEvaluations": 556,
+      "pureExacts": 81,
+      "minimum": "26416",
+      "where": [
+        22,
+        19,
+        0,
+        30,
+        1
+      ],
+      "arith": {
+        "cap": "6883104889",
+        "sum": "57295616402",
+        "numericFallback": 110,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "873074",
+        "g": "693176",
+        "cross": "26416"
+      }
+    },
+    {
+      "R": 28,
+      "widthRows": 194,
+      "leftwidths": 100,
+      "prices": 13790,
+      "routePrices": 0,
+      "exactPrices": 13790,
+      "routeIntervals": 0,
+      "exactIntervals": 268,
+      "routeEvaluations": 0,
+      "exactEvaluations": 533,
+      "pureExacts": 84,
+      "minimum": "22696",
+      "where": [
+        28,
+        37,
+        0,
+        40,
+        1
+      ],
+      "arith": {
+        "cap": "14713544074",
+        "sum": "67662181032",
+        "numericFallback": 100,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "3588624",
+        "g": "2866360",
+        "cross": "22696"
+      }
+    },
+    {
+      "R": 34,
+      "widthRows": 194,
+      "leftwidths": 90,
+      "prices": 15686,
+      "routePrices": 0,
+      "exactPrices": 15686,
+      "routeIntervals": 0,
+      "exactIntervals": 232,
+      "routeEvaluations": 0,
+      "exactEvaluations": 461,
+      "pureExacts": 68,
+      "minimum": "167120",
+      "where": [
+        34,
+        7,
+        0,
+        16,
+        1
+      ],
+      "arith": {
+        "cap": "25851161805",
+        "sum": "71648703150",
+        "numericFallback": 90,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "370760",
+        "g": "263184",
+        "cross": "167120"
+      }
+    },
+    {
+      "R": 40,
+      "widthRows": 195,
+      "leftwidths": 82,
+      "prices": 13913,
+      "routePrices": 0,
+      "exactPrices": 13913,
+      "routeIntervals": 0,
+      "exactIntervals": 210,
+      "routeEvaluations": 0,
+      "exactEvaluations": 416,
+      "pureExacts": 33,
+      "minimum": "22041",
+      "where": [
+        40,
+        1,
+        0,
+        6,
+        1
+      ],
+      "arith": {
+        "cap": "31198411968",
+        "sum": "70028827232",
+        "numericFallback": 81,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "23234",
+        "g": "14179",
+        "cross": "22041"
+      }
+    },
+    {
+      "R": 46,
+      "widthRows": 195,
+      "leftwidths": 73,
+      "prices": 13029,
+      "routePrices": 2537,
+      "exactPrices": 10492,
+      "routeIntervals": 13,
+      "exactIntervals": 182,
+      "routeEvaluations": 385,
+      "exactEvaluations": 372,
+      "pureExacts": 25,
+      "minimum": "95136",
+      "where": [
+        46,
+        3,
+        0,
+        16,
+        1
+      ],
+      "arith": {
+        "cap": "40286583441",
+        "sum": "68043621888",
+        "numericFallback": 73,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "166754",
+        "g": "114376",
+        "cross": "95136"
+      }
+    },
+    {
+      "R": 52,
+      "widthRows": 194,
+      "leftwidths": 64,
+      "prices": 12515,
+      "routePrices": 182,
+      "exactPrices": 12333,
+      "routeIntervals": 8,
+      "exactIntervals": 162,
+      "routeEvaluations": 334,
+      "exactEvaluations": 326,
+      "pureExacts": 20,
+      "minimum": "7344",
+      "where": [
+        52,
+        5,
+        38,
+        74,
+        0
+      ],
+      "arith": {
+        "cap": "50263787552",
+        "sum": "27999057050",
+        "numericFallback": 64,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "703926",
+        "g": "475624",
+        "cross": "437584"
+      }
+    },
+    {
+      "R": 58,
+      "widthRows": 194,
+      "leftwidths": 55,
+      "prices": 12052,
+      "routePrices": 233,
+      "exactPrices": 11819,
+      "routeIntervals": 9,
+      "exactIntervals": 151,
+      "routeEvaluations": 313,
+      "exactEvaluations": 304,
+      "pureExacts": 4,
+      "minimum": "38772",
+      "where": [
+        58,
+        31,
+        142,
+        280,
+        0
+      ],
+      "arith": {
+        "cap": "61052367141",
+        "sum": "25910273710",
+        "numericFallback": 55,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "20813818",
+        "g": "14779272",
+        "cross": "9358912"
+      }
+    },
+    {
+      "R": 64,
+      "widthRows": 195,
+      "leftwidths": 47,
+      "prices": 10727,
+      "routePrices": 396,
+      "exactPrices": 10331,
+      "routeIntervals": 11,
+      "exactIntervals": 136,
+      "routeEvaluations": 290,
+      "exactEvaluations": 279,
+      "pureExacts": 3,
+      "minimum": "1126",
+      "where": [
+        64,
+        1,
+        0,
+        22,
+        1
+      ],
+      "arith": {
+        "cap": "64948459734",
+        "sum": "26745562440",
+        "numericFallback": 46,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "49244",
+        "g": "39170",
+        "cross": "1126"
+      }
+    },
+    {
+      "R": 70,
+      "widthRows": 195,
+      "leftwidths": 44,
+      "prices": 10246,
+      "routePrices": 1264,
+      "exactPrices": 8982,
+      "routeIntervals": 19,
+      "exactIntervals": 120,
+      "routeEvaluations": 278,
+      "exactEvaluations": 259,
+      "pureExacts": 3,
+      "minimum": "39194",
+      "where": [
+        70,
+        35,
+        0,
+        34,
+        1
+      ],
+      "arith": {
+        "cap": "76126805513",
+        "sum": "28294710000",
+        "numericFallback": 44,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "13817186",
+        "g": "11045910",
+        "cross": "39194"
+      }
+    },
+    {
+      "R": 76,
+      "widthRows": 194,
+      "leftwidths": 44,
+      "prices": 9942,
+      "routePrices": 3869,
+      "exactPrices": 6073,
+      "routeIntervals": 28,
+      "exactIntervals": 107,
+      "routeEvaluations": 269,
+      "exactEvaluations": 241,
+      "pureExacts": 1,
+      "minimum": "103207",
+      "where": [
+        76,
+        5,
+        0,
+        30,
+        0
+      ],
+      "arith": {
+        "cap": "87965508386",
+        "sum": "39364794308",
+        "numericFallback": 44,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "862508",
+        "g": "619727",
+        "cross": "351397"
+      }
+    },
+    {
+      "R": 82,
+      "widthRows": 194,
+      "leftwidths": 42,
+      "prices": 9674,
+      "routePrices": 7400,
+      "exactPrices": 2274,
+      "routeIntervals": 48,
+      "exactIntervals": 87,
+      "routeEvaluations": 267,
+      "exactEvaluations": 219,
+      "pureExacts": 0,
+      "minimum": "120271",
+      "where": [
+        82,
+        55,
+        98,
+        194,
+        0
+      ],
+      "arith": {
+        "cap": "100542812751",
+        "sum": "42224022162",
+        "numericFallback": 42,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "78657238",
+        "g": "52759561",
+        "cross": "50831147"
+      }
+    },
+    {
+      "R": 88,
+      "widthRows": 195,
+      "leftwidths": 40,
+      "prices": 8697,
+      "routePrices": 6581,
+      "exactPrices": 2116,
+      "routeIntervals": 46,
+      "exactIntervals": 86,
+      "routeEvaluations": 261,
+      "exactEvaluations": 215,
+      "pureExacts": 4,
+      "minimum": "26937",
+      "where": [
+        88,
+        1,
+        0,
+        18,
+        1
+      ],
+      "arith": {
+        "cap": "101864393046",
+        "sum": "48516468096",
+        "numericFallback": 39,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "81398",
+        "g": "59731",
+        "cross": "26937"
+      }
+    },
+    {
+      "R": 94,
+      "widthRows": 195,
+      "leftwidths": 37,
+      "prices": 8373,
+      "routePrices": 6469,
+      "exactPrices": 1904,
+      "routeIntervals": 46,
+      "exactIntervals": 79,
+      "routeEvaluations": 248,
+      "exactEvaluations": 202,
+      "pureExacts": 1,
+      "minimum": "282687",
+      "where": [
+        94,
+        3,
+        0,
+        22,
+        1
+      ],
+      "arith": {
+        "cap": "114721566111",
+        "sum": "47849174304",
+        "numericFallback": 37,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "529388",
+        "g": "366973",
+        "cross": "282687"
+      }
+    },
+    {
+      "R": 100,
+      "widthRows": 194,
+      "leftwidths": 34,
+      "prices": 8202,
+      "routePrices": 6477,
+      "exactPrices": 1725,
+      "routeIntervals": 50,
+      "exactIntervals": 72,
+      "routeEvaluations": 241,
+      "exactEvaluations": 191,
+      "pureExacts": 0,
+      "minimum": "542731",
+      "where": [
+        100,
+        13,
+        0,
+        46,
+        1
+      ],
+      "arith": {
+        "cap": "128319311334",
+        "sum": "52057581066",
+        "numericFallback": 34,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "6183704",
+        "g": "4838417",
+        "cross": "542731"
+      }
+    },
+    {
+      "R": 106,
+      "widthRows": 194,
+      "leftwidths": 31,
+      "prices": 8072,
+      "routePrices": 6422,
+      "exactPrices": 1650,
+      "routeIntervals": 51,
+      "exactIntervals": 68,
+      "routeEvaluations": 235,
+      "exactEvaluations": 184,
+      "pureExacts": 0,
+      "minimum": "106836",
+      "where": [
+        106,
+        15,
+        0,
+        48,
+        1
+      ],
+      "arith": {
+        "cap": "142705244931",
+        "sum": "49314584322",
+        "numericFallback": 31,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "8490704",
+        "g": "6771196",
+        "cross": "106836"
+      }
+    },
+    {
+      "R": 112,
+      "widthRows": 195,
+      "leftwidths": 30,
+      "prices": 7340,
+      "routePrices": 5846,
+      "exactPrices": 1494,
+      "routeIntervals": 54,
+      "exactIntervals": 64,
+      "routeEvaluations": 233,
+      "exactEvaluations": 178,
+      "pureExacts": 3,
+      "minimum": "5394",
+      "where": [
+        112,
+        1,
+        0,
+        26,
+        1
+      ],
+      "arith": {
+        "cap": "141350292288",
+        "sum": "54434460380",
+        "numericFallback": 30,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "119696",
+        "g": "94678",
+        "cross": "5394"
+      }
+    },
+    {
+      "R": 118,
+      "widthRows": 195,
+      "leftwidths": 27,
+      "prices": 7117,
+      "routePrices": 5868,
+      "exactPrices": 1249,
+      "routeIntervals": 55,
+      "exactIntervals": 56,
+      "routeEvaluations": 221,
+      "exactEvaluations": 166,
+      "pureExacts": 0,
+      "minimum": "260247",
+      "where": [
+        118,
+        3,
+        0,
+        36,
+        1
+      ],
+      "arith": {
+        "cap": "156163641769",
+        "sum": "49549290940",
+        "numericFallback": 27,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "801758",
+        "g": "589357",
+        "cross": "260247"
+      }
+    },
+    {
+      "R": 124,
+      "widthRows": 194,
+      "leftwidths": 26,
+      "prices": 7044,
+      "routePrices": 5908,
+      "exactPrices": 1136,
+      "routeIntervals": 56,
+      "exactIntervals": 53,
+      "routeEvaluations": 217,
+      "exactEvaluations": 161,
+      "pureExacts": 0,
+      "minimum": "401972",
+      "where": [
+        124,
+        5,
+        0,
+        40,
+        0
+      ],
+      "arith": {
+        "cap": "171990473536",
+        "sum": "56814623316",
+        "numericFallback": 26,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "2008128",
+        "g": "1456392",
+        "cross": "750552"
+      }
+    },
+    {
+      "R": 130,
+      "widthRows": 194,
+      "leftwidths": 26,
+      "prices": 7002,
+      "routePrices": 5984,
+      "exactPrices": 1018,
+      "routeIntervals": 58,
+      "exactIntervals": 51,
+      "routeEvaluations": 216,
+      "exactEvaluations": 158,
+      "pureExacts": 0,
+      "minimum": "387534",
+      "where": [
+        130,
+        7,
+        0,
+        44,
+        0
+      ],
+      "arith": {
+        "cap": "188694635895",
+        "sum": "63673266030",
+        "numericFallback": 26,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "3712296",
+        "g": "2765582",
+        "cross": "1021274"
+      }
+    },
+    {
+      "R": 136,
+      "widthRows": 195,
+      "leftwidths": 26,
+      "prices": 6433,
+      "routePrices": 5435,
+      "exactPrices": 998,
+      "routeIntervals": 57,
+      "exactIntervals": 53,
+      "routeEvaluations": 216,
+      "exactEvaluations": 159,
+      "pureExacts": 5,
+      "minimum": "44174",
+      "where": [
+        136,
+        9,
+        0,
+        50,
+        0
+      ],
+      "arith": {
+        "cap": "184650858702",
+        "sum": "71679295008",
+        "numericFallback": 26,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "6173366",
+        "g": "4625602",
+        "cross": "1565454"
+      }
+    },
+    {
+      "R": 142,
+      "widthRows": 195,
+      "leftwidths": 22,
+      "prices": 6274,
+      "routePrices": 5417,
+      "exactPrices": 857,
+      "routeIntervals": 57,
+      "exactIntervals": 44,
+      "routeEvaluations": 199,
+      "exactEvaluations": 142,
+      "pureExacts": 0,
+      "minimum": "10766",
+      "where": [
+        142,
+        3,
+        0,
+        28,
+        0
+      ],
+      "arith": {
+        "cap": "201903393605",
+        "sum": "56552133672",
+        "numericFallback": 22,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "1076288",
+        "g": "744370",
+        "cross": "583302"
+      }
+    },
+    {
+      "R": 148,
+      "widthRows": 194,
+      "leftwidths": 19,
+      "prices": 6263,
+      "routePrices": 5583,
+      "exactPrices": 680,
+      "routeIntervals": 64,
+      "exactIntervals": 36,
+      "routeEvaluations": 199,
+      "exactEvaluations": 135,
+      "pureExacts": 0,
+      "minimum": "995390",
+      "where": [
+        148,
+        85,
+        26,
+        50,
+        0
+      ],
+      "arith": {
+        "cap": "220227138624",
+        "sum": "50524101056",
+        "numericFallback": 19,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "262881716",
+        "g": "167068840",
+        "cross": "216182664"
+      }
+    },
+    {
+      "R": 154,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 6276,
+      "routePrices": 5683,
+      "exactPrices": 593,
+      "routeIntervals": 65,
+      "exactIntervals": 34,
+      "routeEvaluations": 198,
+      "exactEvaluations": 133,
+      "pureExacts": 0,
+      "minimum": "1349706",
+      "where": [
+        154,
+        23,
+        0,
+        26,
+        0
+      ],
+      "arith": {
+        "cap": "239705022795",
+        "sum": "50386658400",
+        "numericFallback": 18,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "32206902",
+        "g": "22418296",
+        "cross": "16736128"
+      }
+    },
+    {
+      "R": 160,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 5804,
+      "routePrices": 5102,
+      "exactPrices": 702,
+      "routeIntervals": 61,
+      "exactIntervals": 39,
+      "routeEvaluations": 200,
+      "exactEvaluations": 139,
+      "pureExacts": 3,
+      "minimum": "36445",
+      "where": [
+        160,
+        1,
+        0,
+        28,
+        1
+      ],
+      "arith": {
+        "cap": "232914266484",
+        "sum": "60226080264",
+        "numericFallback": 19,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "214790",
+        "g": "164543",
+        "cross": "36445"
+      }
+    },
+    {
+      "R": 166,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 5699,
+      "routePrices": 5178,
+      "exactPrices": 521,
+      "routeIntervals": 64,
+      "exactIntervals": 31,
+      "routeEvaluations": 190,
+      "exactEvaluations": 126,
+      "pureExacts": 0,
+      "minimum": "316092",
+      "where": [
+        166,
+        3,
+        0,
+        46,
+        1
+      ],
+      "arith": {
+        "cap": "252771949951",
+        "sum": "66631508412",
+        "numericFallback": 19,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "1426658",
+        "g": "1078108",
+        "cross": "316092"
+      }
+    },
+    {
+      "R": 172,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 5729,
+      "routePrices": 5180,
+      "exactPrices": 549,
+      "routeIntervals": 63,
+      "exactIntervals": 31,
+      "routeEvaluations": 188,
+      "exactEvaluations": 124,
+      "pureExacts": 0,
+      "minimum": "794887",
+      "where": [
+        172,
+        5,
+        0,
+        50,
+        0
+      ],
+      "arith": {
+        "cap": "273973133118",
+        "sum": "70515523440",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "3614548",
+        "g": "2643889",
+        "cross": "1238747"
+      }
+    },
+    {
+      "R": 178,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 5776,
+      "routePrices": 5266,
+      "exactPrices": 510,
+      "routeIntervals": 66,
+      "exactIntervals": 31,
+      "routeEvaluations": 194,
+      "exactEvaluations": 127,
+      "pureExacts": 0,
+      "minimum": "752950",
+      "where": [
+        178,
+        7,
+        0,
+        60,
+        0
+      ],
+      "arith": {
+        "cap": "296635706781",
+        "sum": "77681963130",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "6759620",
+        "g": "5075456",
+        "cross": "1661200"
+      }
+    },
+    {
+      "R": 184,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 5369,
+      "routePrices": 4738,
+      "exactPrices": 631,
+      "routeIntervals": 62,
+      "exactIntervals": 35,
+      "routeEvaluations": 194,
+      "exactEvaluations": 132,
+      "pureExacts": 3,
+      "minimum": "88893",
+      "where": [
+        184,
+        1,
+        0,
+        26,
+        1
+      ],
+      "arith": {
+        "cap": "286283671140",
+        "sum": "91038613856",
+        "numericFallback": 19,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "271532",
+        "g": "199447",
+        "cross": "88893"
+      }
+    },
+    {
+      "R": 190,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 5293,
+      "routePrices": 4882,
+      "exactPrices": 411,
+      "routeIntervals": 67,
+      "exactIntervals": 27,
+      "routeEvaluations": 188,
+      "exactEvaluations": 119,
+      "pureExacts": 0,
+      "minimum": "162210",
+      "where": [
+        190,
+        3,
+        0,
+        36,
+        0
+      ],
+      "arith": {
+        "cap": "309711529943",
+        "sum": "99772715520",
+        "numericFallback": 18,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "1843292",
+        "g": "1261144",
+        "cross": "1067448"
+      }
+    },
+    {
+      "R": 196,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 5343,
+      "routePrices": 4939,
+      "exactPrices": 404,
+      "routeIntervals": 68,
+      "exactIntervals": 26,
+      "routeEvaluations": 188,
+      "exactEvaluations": 119,
+      "pureExacts": 0,
+      "minimum": "876768",
+      "where": [
+        196,
+        13,
+        0,
+        48,
+        0
+      ],
+      "arith": {
+        "cap": "333756016026",
+        "sum": "103787633538",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "21334368",
+        "g": "16010660",
+        "cross": "5284172"
+      }
+    },
+    {
+      "R": 202,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 5409,
+      "routePrices": 4980,
+      "exactPrices": 429,
+      "routeIntervals": 68,
+      "exactIntervals": 26,
+      "routeEvaluations": 188,
+      "exactEvaluations": 119,
+      "pureExacts": 0,
+      "minimum": "673357",
+      "where": [
+        202,
+        23,
+        0,
+        44,
+        1
+      ],
+      "arith": {
+        "cap": "359527468461",
+        "sum": "113392656556",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "52418138",
+        "g": "41799839",
+        "cross": "673357"
+      }
+    },
+    {
+      "R": 208,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 5057,
+      "routePrices": 4709,
+      "exactPrices": 348,
+      "routeIntervals": 73,
+      "exactIntervals": 24,
+      "routeEvaluations": 194,
+      "exactEvaluations": 120,
+      "pureExacts": 1,
+      "minimum": "155997",
+      "where": [
+        208,
+        1,
+        0,
+        24,
+        1
+      ],
+      "arith": {
+        "cap": "346077246726",
+        "sum": "130891144608",
+        "numericFallback": 18,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "334418",
+        "g": "236335",
+        "cross": "155997"
+      }
+    },
+    {
+      "R": 214,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 4985,
+      "routePrices": 4720,
+      "exactPrices": 265,
+      "routeIntervals": 75,
+      "exactIntervals": 19,
+      "routeEvaluations": 188,
+      "exactEvaluations": 111,
+      "pureExacts": 0,
+      "minimum": "77810",
+      "where": [
+        214,
+        43,
+        0,
+        20,
+        0
+      ],
+      "arith": {
+        "cap": "372338331931",
+        "sum": "142404201468",
+        "numericFallback": 18,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "138536768",
+        "g": "97418434",
+        "cross": "67054902"
+      }
+    },
+    {
+      "R": 220,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 5055,
+      "routePrices": 4780,
+      "exactPrices": 275,
+      "routeIntervals": 73,
+      "exactIntervals": 19,
+      "routeEvaluations": 184,
+      "exactEvaluations": 110,
+      "pureExacts": 0,
+      "minimum": "543612",
+      "where": [
+        220,
+        21,
+        0,
+        36,
+        0
+      ],
+      "arith": {
+        "cap": "399878660042",
+        "sum": "146157466332",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "54207428",
+        "g": "40507660",
+        "cross": "14291412"
+      }
+    },
+    {
+      "R": 226,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 5131,
+      "routePrices": 4812,
+      "exactPrices": 319,
+      "routeIntervals": 72,
+      "exactIntervals": 21,
+      "routeEvaluations": 186,
+      "exactEvaluations": 113,
+      "pureExacts": 0,
+      "minimum": "4201289",
+      "where": [
+        226,
+        7,
+        0,
+        42,
+        0
+      ],
+      "arith": {
+        "cap": "429489831129",
+        "sum": "158649486582",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "10477600",
+        "g": "7155845",
+        "cross": "6131175"
+      }
+    },
+    {
+      "R": 232,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 4815,
+      "routePrices": 4507,
+      "exactPrices": 308,
+      "routeIntervals": 76,
+      "exactIntervals": 20,
+      "routeEvaluations": 192,
+      "exactEvaluations": 115,
+      "pureExacts": 1,
+      "minimum": "34444",
+      "where": [
+        232,
+        1,
+        0,
+        20,
+        0
+      ],
+      "arith": {
+        "cap": "411345132846",
+        "sum": "180946270920",
+        "numericFallback": 18,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "403448",
+        "g": "269242",
+        "cross": "267582"
+      }
+    },
+    {
+      "R": 238,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 4748,
+      "routePrices": 4497,
+      "exactPrices": 251,
+      "routeIntervals": 76,
+      "exactIntervals": 16,
+      "routeEvaluations": 183,
+      "exactEvaluations": 106,
+      "pureExacts": 0,
+      "minimum": "1902879",
+      "where": [
+        238,
+        3,
+        0,
+        18,
+        0
+      ],
+      "arith": {
+        "cap": "440852030929",
+        "sum": "174991282840",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "2768048",
+        "g": "1646929",
+        "cross": "2837547"
+      }
+    },
+    {
+      "R": 244,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 4278,
+      "routePrices": 4155,
+      "exactPrices": 123,
+      "routeIntervals": 64,
+      "exactIntervals": 11,
+      "routeEvaluations": 150,
+      "exactEvaluations": 82,
+      "pureExacts": 0,
+      "minimum": "4733042",
+      "where": [
+        244,
+        5,
+        0,
+        26,
+        0
+      ],
+      "arith": {
+        "cap": "471771042022",
+        "sum": "198724361598",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "6849486",
+        "g": "4293010",
+        "cross": "5932894"
+      }
+    },
+    {
+      "R": 250,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 4075,
+      "routePrices": 2604,
+      "exactPrices": 1471,
+      "routeIntervals": 32,
+      "exactIntervals": 22,
+      "routeEvaluations": 108,
+      "exactEvaluations": 72,
+      "pureExacts": 0,
+      "minimum": "2126392",
+      "where": [
+        250,
+        23,
+        10,
+        82,
+        1
+      ],
+      "arith": {
+        "cap": "505069757331",
+        "sum": "214583201112",
+        "numericFallback": 17,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "91612948",
+        "g": "72865080",
+        "cross": "2126392"
+      }
+    },
+    {
+      "R": 256,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 3549,
+      "routePrices": 3413,
+      "exactPrices": 136,
+      "routeIntervals": 39,
+      "exactIntervals": 10,
+      "routeEvaluations": 98,
+      "exactEvaluations": 55,
+      "pureExacts": 0,
+      "minimum": "107973",
+      "where": [
+        256,
+        1,
+        0,
+        36,
+        1
+      ],
+      "arith": {
+        "cap": "482148414744",
+        "sum": "242366591192",
+        "numericFallback": 18,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "478622",
+        "g": "361303",
+        "cross": "107973"
+      }
+    },
+    {
+      "R": 262,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 3392,
+      "routePrices": 214,
+      "exactPrices": 3178,
+      "routeIntervals": 14,
+      "exactIntervals": 20,
+      "routeEvaluations": 67,
+      "exactEvaluations": 47,
+      "pureExacts": 0,
+      "minimum": "552336",
+      "where": [
+        262,
+        91,
+        0,
+        12,
+        0
+      ],
+      "arith": {
+        "cap": "515362118829",
+        "sum": "233283525640",
+        "numericFallback": 16,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": false,
+        "C": "536126304",
+        "g": "343938446",
+        "cross": "424812986"
+      }
+    },
+    {
+      "R": 268,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 3276,
+      "routePrices": 3081,
+      "exactPrices": 195,
+      "routeIntervals": 21,
+      "exactIntervals": 8,
+      "routeEvaluations": 58,
+      "exactEvaluations": 19,
+      "pureExacts": 0,
+      "minimum": "5433000",
+      "where": [
+        268,
+        37,
+        64,
+        252,
+        0
+      ],
+      "arith": {
+        "cap": "550153921084",
+        "sum": "262587659112",
+        "numericFallback": 9,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "325015676",
+        "g": "248460756",
+        "cross": "57758924"
+      }
+    },
+    {
+      "R": 274,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 3166,
+      "routePrices": 3111,
+      "exactPrices": 55,
+      "routeIntervals": 22,
+      "exactIntervals": 5,
+      "routeEvaluations": 53,
+      "exactEvaluations": 10,
+      "pureExacts": 0,
+      "minimum": "466634",
+      "where": [
+        274,
+        15,
+        8,
+        90,
+        0
+      ],
+      "arith": {
+        "cap": "587685479883",
+        "sum": "282324548050",
+        "numericFallback": 5,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "56096046",
+        "g": "43183144",
+        "cross": "8468464"
+      }
+    },
+    {
+      "R": 280,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 2758,
+      "routePrices": 2695,
+      "exactPrices": 63,
+      "routeIntervals": 20,
+      "exactIntervals": 6,
+      "routeEvaluations": 52,
+      "exactEvaluations": 12,
+      "pureExacts": 0,
+      "minimum": "262645",
+      "where": [
+        280,
+        1,
+        0,
+        30,
+        1
+      ],
+      "arith": {
+        "cap": "558888422058",
+        "sum": "316314703824",
+        "numericFallback": 6,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "559940",
+        "g": "395423",
+        "cross": "262645"
+      }
+    },
+    {
+      "R": 286,
+      "widthRows": 195,
+      "leftwidths": 18,
+      "prices": 2634,
+      "routePrices": 2609,
+      "exactPrices": 25,
+      "routeIntervals": 22,
+      "exactIntervals": 3,
+      "routeEvaluations": 49,
+      "exactEvaluations": 6,
+      "pureExacts": 0,
+      "minimum": "3539718",
+      "where": [
+        286,
+        3,
+        0,
+        8,
+        0
+      ],
+      "arith": {
+        "cap": "596339094561",
+        "sum": "303266194416",
+        "numericFallback": 3,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "3822908",
+        "g": "2126494",
+        "cross": "4659162"
+      }
+    },
+    {
+      "R": 292,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 2533,
+      "routePrices": 2511,
+      "exactPrices": 22,
+      "routeIntervals": 21,
+      "exactIntervals": 3,
+      "routeEvaluations": 48,
+      "exactEvaluations": 6,
+      "pureExacts": 0,
+      "minimum": "8794560",
+      "where": [
+        292,
+        5,
+        0,
+        18,
+        0
+      ],
+      "arith": {
+        "cap": "635567731290",
+        "sum": "338846698650",
+        "numericFallback": 3,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "9600226",
+        "g": "5686244",
+        "cross": "9969684"
+      }
+    },
+    {
+      "R": 298,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 2430,
+      "routePrices": 2416,
+      "exactPrices": 14,
+      "routeIntervals": 22,
+      "exactIntervals": 2,
+      "routeEvaluations": 47,
+      "exactEvaluations": 4,
+      "pureExacts": 0,
+      "minimum": "14112658",
+      "where": [
+        298,
+        7,
+        0,
+        30,
+        0
+      ],
+      "arith": {
+        "cap": "676626969861",
+        "sum": "363004275300",
+        "numericFallback": 2,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "17864462",
+        "g": "11207774",
+        "cross": "15418978"
+      }
+    },
+    {
+      "R": 304,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 2099,
+      "routePrices": 2092,
+      "exactPrices": 7,
+      "routeIntervals": 23,
+      "exactIntervals": 1,
+      "routeEvaluations": 47,
+      "exactEvaluations": 2,
+      "pureExacts": 0,
+      "minimum": "71537",
+      "where": [
+        304,
+        1,
+        0,
+        24,
+        0
+      ],
+      "arith": {
+        "cap": "33266486886",
+        "sum": "403953207216",
+        "numericFallback": 1,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "647402",
+        "g": "426905",
+        "cross": "455083"
+      }
+    },
+    {
+      "R": 310,
+      "widthRows": 195,
+      "leftwidths": 18,
+      "prices": 1980,
+      "routePrices": 1980,
+      "exactPrices": 0,
+      "routeIntervals": 22,
+      "exactIntervals": 0,
+      "routeEvaluations": 43,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "4665846",
+      "where": [
+        310,
+        3,
+        0,
+        6,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "4500782",
+        "g": "2424286",
+        "cross": "5881698"
+      }
+    },
+    {
+      "R": 316,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 1877,
+      "routePrices": 1877,
+      "exactPrices": 0,
+      "routeIntervals": 22,
+      "exactIntervals": 0,
+      "routeEvaluations": 43,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "11485330",
+      "where": [
+        316,
+        5,
+        0,
+        16,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "11198608",
+        "g": "6499644",
+        "cross": "12296212"
+      }
+    },
+    {
+      "R": 322,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 1767,
+      "routePrices": 1767,
+      "exactPrices": 0,
+      "routeIntervals": 21,
+      "exactIntervals": 0,
+      "routeEvaluations": 41,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "16919100",
+      "where": [
+        322,
+        7,
+        0,
+        28,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "20746360",
+        "g": "12813758",
+        "cross": "18916650"
+      }
+    },
+    {
+      "R": 328,
+      "widthRows": 195,
+      "leftwidths": 19,
+      "prices": 1500,
+      "routePrices": 1500,
+      "exactPrices": 0,
+      "routeIntervals": 21,
+      "exactIntervals": 0,
+      "routeEvaluations": 41,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "220176",
+      "where": [
+        328,
+        1,
+        0,
+        20,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "741008",
+        "g": "465862",
+        "cross": "634722"
+      }
+    },
+    {
+      "R": 334,
+      "widthRows": 195,
+      "leftwidths": 18,
+      "prices": 1377,
+      "routePrices": 1377,
+      "exactPrices": 0,
+      "routeIntervals": 20,
+      "exactIntervals": 0,
+      "routeEvaluations": 38,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "5653547",
+      "where": [
+        334,
+        3,
+        0,
+        2,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "5170520",
+        "g": "2695213",
+        "cross": "7206015"
+      }
+    },
+    {
+      "R": 340,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 1269,
+      "routePrices": 1269,
+      "exactPrices": 0,
+      "routeIntervals": 19,
+      "exactIntervals": 0,
+      "routeEvaluations": 37,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "14061067",
+      "where": [
+        340,
+        5,
+        0,
+        12,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "12899614",
+        "g": "7264253",
+        "cross": "15277191"
+      }
+    },
+    {
+      "R": 346,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 1152,
+      "routePrices": 1152,
+      "exactPrices": 0,
+      "routeIntervals": 19,
+      "exactIntervals": 0,
+      "routeEvaluations": 37,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "23171805",
+      "where": [
+        346,
+        7,
+        2,
+        24,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "24118160",
+        "g": "14361209",
+        "cross": "24666595"
+      }
+    },
+    {
+      "R": 352,
+      "widthRows": 195,
+      "leftwidths": 18,
+      "prices": 934,
+      "routePrices": 934,
+      "exactPrices": 0,
+      "routeIntervals": 18,
+      "exactIntervals": 0,
+      "routeEvaluations": 36,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "437456",
+      "where": [
+        352,
+        1,
+        0,
+        14,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "818926",
+        "g": "496008",
+        "cross": "795664"
+      }
+    },
+    {
+      "R": 358,
+      "widthRows": 195,
+      "leftwidths": 18,
+      "prices": 810,
+      "routePrices": 810,
+      "exactPrices": 0,
+      "routeIntervals": 18,
+      "exactIntervals": 0,
+      "routeEvaluations": 35,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "6984951",
+      "where": [
+        358,
+        3,
+        0,
+        0,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "5856578",
+        "g": "3014533",
+        "cross": "8353647"
+      }
+    },
+    {
+      "R": 364,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 689,
+      "routePrices": 689,
+      "exactPrices": 0,
+      "routeIntervals": 18,
+      "exactIntervals": 0,
+      "routeEvaluations": 36,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "17490697",
+      "where": [
+        364,
+        5,
+        0,
+        10,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "14749548",
+        "g": "8145357",
+        "cross": "18271407"
+      }
+    },
+    {
+      "R": 370,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 562,
+      "routePrices": 562,
+      "exactPrices": 0,
+      "routeIntervals": 18,
+      "exactIntervals": 0,
+      "routeEvaluations": 36,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "32908482",
+      "where": [
+        370,
+        7,
+        8,
+        24,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "28991588",
+        "g": "16290206",
+        "cross": "34515322"
+      }
+    },
+    {
+      "R": 376,
+      "widthRows": 195,
+      "leftwidths": 18,
+      "prices": 395,
+      "routePrices": 395,
+      "exactPrices": 0,
+      "routeIntervals": 18,
+      "exactIntervals": 0,
+      "routeEvaluations": 36,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "639167",
+      "where": [
+        376,
+        1,
+        0,
+        10,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "923284",
+        "g": "534109",
+        "cross": "1022591"
+      }
+    },
+    {
+      "R": 382,
+      "widthRows": 195,
+      "leftwidths": 17,
+      "prices": 259,
+      "routePrices": 259,
+      "exactPrices": 0,
+      "routeIntervals": 17,
+      "exactIntervals": 0,
+      "routeEvaluations": 34,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "99301621",
+      "where": [
+        382,
+        11,
+        36,
+        48,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "77941754",
+        "g": "41670083",
+        "cross": "103416601"
+      }
+    },
+    {
+      "R": 388,
+      "widthRows": 194,
+      "leftwidths": 18,
+      "prices": 130,
+      "routePrices": 130,
+      "exactPrices": 0,
+      "routeIntervals": 18,
+      "exactIntervals": 0,
+      "routeEvaluations": 36,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "20083110",
+      "where": [
+        388,
+        5,
+        0,
+        10,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "16723322",
+        "g": "9186692",
+        "cross": "20959828"
+      }
+    },
+    {
+      "R": 394,
+      "widthRows": 194,
+      "leftwidths": 7,
+      "prices": 24,
+      "routePrices": 24,
+      "exactPrices": 0,
+      "routeIntervals": 7,
+      "exactIntervals": 0,
+      "routeEvaluations": 12,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "42064364",
+      "where": [
+        394,
+        7,
+        12,
+        22,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "33616186",
+        "g": "18148974",
+        "cross": "43719874"
+      }
+    },
+    {
+      "R": 400,
+      "widthRows": 195,
+      "leftwidths": 4,
+      "prices": 11,
+      "routePrices": 11,
+      "exactPrices": 0,
+      "routeIntervals": 4,
+      "exactIntervals": 0,
+      "routeEvaluations": 7,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "864254",
+      "where": [
+        400,
+        1,
+        0,
+        6,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "1033786",
+        "g": "572450",
+        "cross": "1272894"
+      }
+    },
+    {
+      "R": 406,
+      "widthRows": 195,
+      "leftwidths": 1,
+      "prices": 2,
+      "routePrices": 2,
+      "exactPrices": 0,
+      "routeIntervals": 1,
+      "exactIntervals": 0,
+      "routeEvaluations": 2,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "126896787",
+      "where": [
+        406,
+        11,
+        44,
+        46,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "91422980",
+        "g": "46420923",
+        "cross": "133587305"
+      }
+    },
+    {
+      "R": 412,
+      "widthRows": 194,
+      "leftwidths": 2,
+      "prices": 5,
+      "routePrices": 5,
+      "exactPrices": 0,
+      "routeIntervals": 2,
+      "exactIntervals": 0,
+      "routeEvaluations": 3,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "23187014",
+      "where": [
+        412,
+        5,
+        2,
+        8,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "18923386",
+        "g": "10150716",
+        "cross": "24939964"
+      }
+    },
+    {
+      "R": 418,
+      "widthRows": 194,
+      "leftwidths": 1,
+      "prices": 2,
+      "routePrices": 2,
+      "exactPrices": 0,
+      "routeIntervals": 1,
+      "exactIntervals": 0,
+      "routeEvaluations": 2,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "54440466",
+      "where": [
+        418,
+        7,
+        18,
+        20,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "39350862",
+        "g": "20083278",
+        "cross": "56987058"
+      }
+    },
+    {
+      "R": 424,
+      "widthRows": 195,
+      "leftwidths": 1,
+      "prices": 2,
+      "routePrices": 2,
+      "exactPrices": 0,
+      "routeIntervals": 1,
+      "exactIntervals": 0,
+      "routeEvaluations": 2,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "1118317",
+      "where": [
+        424,
+        1,
+        0,
+        2,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "1150432",
+        "g": "609911",
+        "cross": "1552173"
+      }
+    },
+    {
+      "R": 436,
+      "widthRows": 194,
+      "leftwidths": 1,
+      "prices": 1,
+      "routePrices": 1,
+      "exactPrices": 0,
+      "routeIntervals": 1,
+      "exactIntervals": 0,
+      "routeEvaluations": 1,
+      "exactEvaluations": 0,
+      "pureExacts": 0,
+      "minimum": "31547062",
+      "where": [
+        436,
+        5,
+        6,
+        6,
+        0
+      ],
+      "arith": null,
+      "audit": {
+        "literal": true,
+        "C": "22053188",
+        "g": "11145236",
+        "cross": "32486572"
+      }
+    }
+  ],
+  "stats": {
+    "aspects": 71,
+    "physicalPrices": 366109,
+    "routePrices": 199493,
+    "exactPrices": 166616,
+    "routeIntervals": 2345,
+    "exactIntervals": 3729,
+    "routeEvaluations": 8812,
+    "exactEvaluations": 9266,
+    "pureExacts": 512,
+    "maxActualLiteralGraphs": 70,
+    "numericStrips": 1695,
+    "bigIntFallbacks": 0,
+    "minimum": {
+      "R": 64,
+      "widthRows": 195,
+      "leftwidths": 47,
+      "prices": 10727,
+      "routePrices": 396,
+      "exactPrices": 10331,
+      "routeIntervals": 11,
+      "exactIntervals": 136,
+      "routeEvaluations": 290,
+      "exactEvaluations": 279,
+      "pureExacts": 3,
+      "minimum": "1126",
+      "where": [
+        64,
+        1,
+        0,
+        22,
+        1
+      ],
+      "arith": {
+        "cap": "64948459734",
+        "sum": "26745562440",
+        "numericFallback": 46,
+        "bigIntFallback": 0
+      },
+      "audit": {
+        "literal": true,
+        "C": "49244",
+        "g": "39170",
+        "cross": "1126"
+      }
+    }
+  }
+}

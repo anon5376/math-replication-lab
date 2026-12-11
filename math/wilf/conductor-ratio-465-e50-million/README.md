@@ -55,3 +55,11 @@ See the [joint omitted-row debit](prefix-omission-reserve.md) for the explicit r
 ## Extension through 4.720m
 
 The [4.720m extension](addendum-4720.md) holds for at least 50 million minimal generators, with no multiplicity restriction. Use the replay commands in that addendum for its 11 certificates.
+
+## Same-threshold extension through 4.725m
+
+The [4.725 addendum](addendum-4725.md) proves `c ≤ 4.725m` for the same `e ≥ 50,000,000`, at every multiplicity. The new case is the intermediate quartic conductor interval. Its [pinned replay manifest](certificates/q725-replay.json) and [replay driver](certificates/q725-replay.py) preserve the actual physical-strip comparisons.
+
+```sh
+python3 -I -B certificates/q725-replay.py
+```

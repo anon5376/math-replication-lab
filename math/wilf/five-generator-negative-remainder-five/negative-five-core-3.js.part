@@ -1,0 +1,522 @@
+Q(5),H),Q(BigInt(R)*be)));
+  loss=addQ(Q(8n*mi+21n*B+x),divQ(V,Q(24)));up=addQ(mean,Q(52n*mi+20n*B));
+ }
+ const r=BigInt(q*s+t),y=optU(S,r),Y=7n*a+8n*y,n=Number(Y),F=Z.C-1n;
+ ok(cmpQ(Q(y),subQ(H,loss))>=0n&&cmpQ(Q(2n*Z.g+m-1n,2),addQ(Q(7n*a,2),mulQ(Q(8),up)))<=0n&&direct(Z.S0,n)&&!direct(Z.S0,Number(Y-m)),"strict true moderate check",S,r,Y);
+ return {R,s,T,r,Y,F,g:Z.g,W:Z.W,rat:[w,al]};
+}
+function heavy5(R,s,T0){
+ const S0=ascii(R,s,5,0,-1),T=T0==="max"?8n*S0.x-2n:T0,S=ascii(R,s,5,T,-1),{A,B,w,a,x,u,m}=S,D=Q(A*B,12),E=BigInt(ceilQ(Q(13*s+24,12))),H=addQ(D,cmpQ(Q(2n*a),addQ(Q(a),D))<=0n?Q(2n*a):addQ(Q(a),D)),g=BigInt(ceilQ(mulQ(Q(s),addQ(divQ(H,Q(w)),Q(5))))),r=(5n*A)/12n-E-g,Z=stats5(S);
+ ok(w>=BigInt(s===1?8:4)*S.s*B&&R>=1540&&A>12n*(2n*E+g+1n)&&cmpQ(Q(a),mulQ(Q(2),D))<0n,"heavy actual scope",S);
+ for(const {o} of menu(Z.S0,7)){
+  const v=MD(r-BigInt(o),A),p=v/S.s;
+  ok(v<=A-g&&cmpQ(Q(w*(S.R-p-5n)),H)>=0n,"physical heavy all-start check",S,r,v,p,g);
+ }
+ const y=optU(S,r),Y=7n*a+8n*y,up=addQ(addQ(mulQ(Q(4),D),Q(25n*a,2)),Q(8n*((2n*E+1n)*B+u)));
+ ok(cmpQ(Q(y),subQ(H,Q((2n*E+g+1n)*B+2n*x)))>=0n&&cmpQ(Q(2n*Z.g+m-1n,2),up)<=0n&&direct(Z.S0,Number(Y))&&!direct(Z.S0,Number(Y-m)),"literal heavy actual lower, upper, and gap",S,r,Y,g);
+ return {R,s,T,r,Y,F:Z.C-1n,g:Z.g,W:Z.W,rat:[w,S.s*B]};
+}
+
+
+const out={
+ moderate:[[2770,17,0],[2770,17,2],[2770,17,102],[2770,105,0],[2776,7,22],[2782,5,6]].map(q=>moderate5(...q)),
+ heavy:[[1540,3,0],[1546,1,0],[1546,1,"max"],[1552,7,24],[1558,5,8],[2770,17,104],[2770,105,808]].map(q=>heavy5(...q))
+};
+console.log(how(out));
+
+};
+const oneB=()=>{ const console={log:write};
+
+const mod=(x,m)=>(x%m+m)%m,ok=(x,...u)=>{if(!x)throw u};
+function src(R,s,T=0,invalid=false){
+ const A=R*s-3,J=(A-s)/4,x=(J-3)/3,B=8*A+1,u=(17*A+1)/2,Z=3*B+T*A,p=Z+x,h=p+x,a=h+x,b=5*a-8*x,w=4*a,m=8*A;
+ ok(R%6===4&&(R-1)*s%8===7&&Number.isInteger(x)&&A%2===1&&a%2===1&&T%2===0&&2*u===B+9*A,"source residues",R,s,T);
+ if(!invalid)ok(x>=1&&T>=0&&T<8*x&&B<u&&u<p&&J<u%A&&p<(x+3)*B&&h<(2*x+3)*B&&a<J*B&&a>8*A&&b>8*u&&w>12*B,"source primitive gaps",R,s,T);
+ return {R,s,T,A,J,x,B,u,Z,p,h,a,b,w,m};
+}
+function menu(S,t){
+ const f=t<2?[0,S.h,2*S.h]:t<5?[0,S.h,S.p]:[0,-S.x,S.p];
+ return f.flatMap((v,j)=>[0,1].flatMap(i=>[0,1,2,3].map(k=>({j,i,k,o:v+i*S.u+k*S.a}))));
+}
+function lift(S,v,z){
+ const {R,s,w,B}=S,p=Math.floor(v/s),t=v%s,q=Math.floor((t+3*z)/s),N=R*z-p-q,b=(t+3*z)%s;
+ ok(z>=1&&N>=1&&v+N*s-z*S.A===b&&b>=0&&b<s,"real negative lift",S,v,z,N,b);
+ return {N,b,z,p:N*w+b*B};
+}
+function three(S,v){
+ const z=S.s<=3?1:Math.ceil((S.s-v%S.s)/3);
+ return Math.min(v*S.B,lift(S,v,1).p,lift(S,v,z).p);
+}
+function direct(S,y){
+ if(y<0)return false;
+ for(let j=0;j*S.b<=y;j++){
+  const v=y-j*S.b;let i=0;while(mod(v-i*S.a,8))i++;
+  for(;i*S.a<=v;i+=8){const h=(v-i*S.a)/8;if(h>=mod(h,S.A)*S.B||h>=S.u+mod(h-S.u,S.A)*S.B)return true;}
+ }
+ return false;
+}
+function graph(S){
+ const {A,m, B,u,a,b}=S,nodes=[8*B,8*u,a,b],at=new Float64Array(m);at.fill(Infinity);at[0]=0;const h=[];
+ const add=(r,v)=>{let i=h.length;h.push([r,v]);while(i){const p=(i-1)>>1;if(h[p][1]<=v)break;h[i]=h[p];i=p;}h[i]=[r,v];};
+ function pop(){const f=h[0],e=h.pop();if(h.length){let i=0;while(2*i+1<h.length){let j=2*i+1;if(j+1<h.length&&h[j+1][1]<h[j][1])j++;if(h[j][1]>=e[1])break;h[i]=h[j];i=j;}h[i]=e;}return f;}
+ add(0,0);while(h.length){const [r,z]=pop();if(at[r]!==z)continue;for(const p of nodes){const rr=(r+p)%m,w=z+p;if(w<at[rr]){at[rr]=w;add(rr,w);}}}
+ return at;
+}
+
+function actualW(S,G=null){
+ const D=G??graph(S),H=D.reduce((a,b)=>Math.max(a,b),0),sum=D.reduce((a,b)=>a+BigInt(b),0n),F=H-S.m,g=(2n*sum-BigInt(S.m-1)*BigInt(S.m))/(2n*BigInt(S.m));
+ return {H,F,g:g.toString(),W:(4n*BigInt(F+1)-5n*g).toString()};
+}
+
+const CF=(n,d)=>n>=0n?n/d:(n-d+1n)/d,CL=(n,d)=>-CF(-n,d),MD=(n,d)=>n-d*CF(n,d);
+const mn=(x,y)=>x<y?x:y,mx=(x,y)=>x>y?x:y,clip=(x,l,h)=>mn(h,mx(x,l));
+const ints=x=>[...new Set(x)].sort((a,b)=>a<b?-1:a>b?1:0);
+function ascii(R,s,e,T,sign){
+ [R,s,e,T,sign]=[R,s,e,T,sign].map(BigInt);
+ const n=2n+MD(sign*e-2n,3n),A=R*s+sign*e,J=(A+sign*s)/4n,x=(J-n)/3n,B=8n*A+1n,u=(17n*A+1n)/2n,Z=n*B+T*A,p=Z+x,h=p+x,a=h+x,b=5n*a-8n*x,w=4n*a,m=8n*A;
+ ok(x>=1n&&3n*x===J-n&&4n*J===A+sign*s&&A>s&&T>=0n&&T<8n*x&&T%2n===0n&&A%2n===1n&&a%2n===1n&&2n*u===B+9n*A&&B<u&&u<p&&J<MD(u,A)&&p<(x+n)*B&&h<(2n*x+n)*B&&a<J*B&&a>8n*A&&b>8n*u&&MD(w,A)===MD(sign*s,A),"source",R,s,e,T,sign);
+ return {R,s,e,T,sign,n,A,J,x,B,u,Z,p,h,a,b,w,m};
+}
+function corridor(S,force="auto"){
+ const {R,s,e,T,sign,n,A,J,x,B,u,Z,p,h,a,b,w,m}=S;
+ const heavy=sign===1n&&w>=s*B;
+ ok(e>=1n&&e<=s&&((sign===-1n&&(R-1n)*w>(e-1n)*B)||(sign===1n&&(heavy||(R+1n)*w>(e-1n)*B))),"physical rail pricing",S);
+ const byFine=force==="fine"||(force==="auto"&&s<=R*e);
+ let visited=0n,total=0n; const rows=[];
+ function exactGroup(t){
+  const fs=t===1n?[0n,h,2n*h]:t===4n?[0n,h,p]:[0n,-x,p];
+  const starts=fs.flatMap(f=>[0n,1n].flatMap(i=>[0n,1n,2n,3n].map(k=>{let o=f+i*u+k*a;return [o,MD(o,A)];})));
+  let H=null,sm=0n,covered=0n,cells=0n;
+  function line(r,sizes){
+   const N=sizes,up=byFine?(sign===1n&&!heavy?w:s*B):e*B,down=byFine?-w:-R*w;
+   let U=null,V=null;
+   const higher=y=>{if(U===null||y<U)U=y;},lower=y=>{if(V===null||y<V)V=y;};
+   for(const [o,rr] of starts){
+    const v=MD(r-rr,A),p0=v/s,t0=v%s,z=CL(s-t0,e);
+    if(sign===-1n){
+     const N1=R-p0-(t0+e)/s,b1=(t0+e)%s,N2=R*z-p0-1n,b2=(t0+e*z)%s;
+     ok(N1>=1n&&N2>=1n&&v+N1*s-A===b1&&v+N2*s-z*A===b2,"negative physical starts",S,r,o);
+     higher(o+v*B);
+     if(byFine)lower(o+N1*w+b1*B);else higher(o+N1*w+b1*B);
+     lower(o+N2*w+b2*B);
+    }else if(heavy)higher(o+v*B);
+    else{
+     const N2=R*z+p0+1n,b2=(t0+e*z)%s;
+     ok(v+z*A-N2*s===b2,"positive physical seam",S,r,o);
+     higher(o+p0*w+t0*B);
+     if(byFine)higher(o+N2*w+b2*B);else lower(o+N2*w+b2*B);
+    }
+   }
+   function add(n,k,q,d){
+    if(n===0n)return;
+    const f=q+k*d,l=f+(n-1n)*d;
+    sm+=n*(f+l)/2n;const h=mx(f,l);if(H===null||h>H)H=h;
+   }
+   const cut=V===null?N:U===null?0n:clip(CF(V-U,up-down)+1n,0n,N);
+   add(cut,0n,U,up);add(N-cut,cut,V,down);
+   covered+=N;cells++;
+  }
+  if(byFine){
+   for(let ft=0n;ft<s;ft++){
+    const qLast=CF(A-1n-ft,s)+1n;
+    if(qLast<=0n)continue;
+    const cuts=ints([0n,qLast,...starts.map(([o,r])=>clip(CL(r-ft,s),0n,qLast))]);
+    for(let i=1;i<cuts.length;i++)line(cuts[i-1]*s+ft,cuts[i]-cuts[i-1]);
+   }
+  }else{
+   const raw=[0n,A];
+   for(const [o,r] of starts)for(let i=0n;i<A;i+=s){
+    raw.push(MD(r+i,A));if(sign===-1n&&i+s-e<A)raw.push(MD(r+i+s-e,A));
+   }
+   const cuts=ints(raw);
+   for(let i=1;i<cuts.length;i++)for(let r=cuts[i-1];r<mn(cuts[i],cuts[i-1]+e);r++){
+    line(r,CF(cuts[i]-1n-r,e)+1n);
+   }
+  }
+  ok(covered===A,"exact whole original group",S,t,covered,A);visited+=cells;
+  return {H,sm,cells};
+ }
+ for(const t of [1n,4n,7n])rows.push(exactGroup(t));
+ const C=1n+rows.reduce((H,x,i)=>mx(H,[1n,4n,7n][i]*a+8n*x.H),0n)-m,sum=28n*A*a+8n*(2n*rows[0].sm+3n*rows[1].sm+3n*rows[2].sm),gn=2n*sum-m*(m-1n),g=gn/(2n*m);
+ ok(gn%(2n*m)===0n,"exact genus");
+ return {mode:byFine?"fine":"stride",C,g,W:4n*C-5n*g,visited,rows};
+}
+const how=x=>JSON.stringify(x,(_,q)=>typeof q==="bigint"?q.toString():q);
+
+
+function foil5(R,s,L){
+ const S=ascii(R,s,5,0,-1),X=Object.fromEntries(Object.keys(S).map(k=>[k,Number(S[k])])),{a,A,B,m,w}=X,r=s-5*L+1,D=graph(X),C=actualW(X,D),out=[];
+ ok(s>(68*R+20)*L+60&&L>=2,"late -5 proof scope",S,L);
+ function price(v,z){const p=Math.floor(v/s),t=v%s,q=Math.floor((t+5*z)/s),N=R*z-p-q,b=(t+5*z)%s;ok(v+N*s-z*A===b&&N>0,"actual physical -5 wind",S,v,z,N,b);return {N,b,z,price:N*w+b*B};}
+ for(let t=0;t<8;t++){
+  let y=Infinity,earlier=Infinity,wrong=Infinity,bfree=Infinity,G=[];
+  for(const o of menu(X,t)){
+   const r0=mod(r-o.o,A),p=Math.floor(r0/s),t0=r0%s,x=o.o+r0*B,f=price(r0,1);
+   if(x<y){G=[];y=x;}if(x===y)G.push({j:o.j,i:o.i,k:o.k,z:0});
+   earlier=Math.min(earlier,x);wrong=Math.min(wrong,x,o.o+f.price,o.o+price(r0,Math.ceil((s-t0)/3)).price);bfree=Math.min(bfree,x,o.o+f.price);
+   for(let j=1;j<=5;j++)if((j*s-t0)%5===0){bfree=Math.min(bfree,o.o+price(r0,(j*s-t0)/5).price);break;}
+   for(let z=1;z<=L+2;z++){
+    const q=price(r0,z),v=o.o+q.price;
+    if(z<L)earlier=Math.min(earlier,v);
+    if(v<y){y=v;G=[];}if(v===y)G.push({j:o.j,i:o.i,k:o.k,...q});
+   }
+  }
+  const Y=(t+32*(R*L-1))*a+8*B;
+  ok(y*8+t*a===Y&&D[mod(t*a+8*r*B,m)]===Y&&direct(X,Y)&&!direct(X,Y-m)&&G.length===1&&G[0].j===0&&G[0].i===0&&G[0].k===0&&G[0].z===L&&G[0].b===1&&Math.min(earlier,wrong,bfree)>y,"literal all original phases -5",S,L,t,Y,y,earlier,wrong,bfree,G);
+  if(t===1)out.push({t,Y,earlier:t*a+8*earlier,wrong:t*a+8*wrong,bfree:t*a+8*bfree,wind:G[0]});
+ }
+ return {R,s,L,A,r,...C,out};
+}
+for(const q of [[4,651,2],[4,29267,100],[10,14073,20],[16,2279,2]])console.log(how(foil5(...q)));
+
+};
+const unified=(section)=>{ const console={log:write};
+
+const mod=(x,m)=>(x%m+m)%m,ok=(x,...u)=>{if(!x)throw u};
+function src(R,s,T=0,invalid=false){
+ const A=R*s-3,J=(A-s)/4,x=(J-3)/3,B=8*A+1,u=(17*A+1)/2,Z=3*B+T*A,p=Z+x,h=p+x,a=h+x,b=5*a-8*x,w=4*a,m=8*A;
+ ok(R%6===4&&(R-1)*s%8===7&&Number.isInteger(x)&&A%2===1&&a%2===1&&T%2===0&&2*u===B+9*A,"source residues",R,s,T);
+ if(!invalid)ok(x>=1&&T>=0&&T<8*x&&B<u&&u<p&&J<u%A&&p<(x+3)*B&&h<(2*x+3)*B&&a<J*B&&a>8*A&&b>8*u&&w>12*B,"source primitive gaps",R,s,T);
+ return {R,s,T,A,J,x,B,u,Z,p,h,a,b,w,m};
+}
+function menu(S,t){
+ const f=t<2?[0,S.h,2*S.h]:t<5?[0,S.h,S.p]:[0,-S.x,S.p];
+ return f.flatMap((v,j)=>[0,1].flatMap(i=>[0,1,2,3].map(k=>({j,i,k,o:v+i*S.u+k*S.a}))));
+}
+function lift(S,v,z){
+ const {R,s,w,B}=S,p=Math.floor(v/s),t=v%s,q=Math.floor((t+3*z)/s),N=R*z-p-q,b=(t+3*z)%s;
+ ok(z>=1&&N>=1&&v+N*s-z*S.A===b&&b>=0&&b<s,"real negative lift",S,v,z,N,b);
+ return {N,b,z,p:N*w+b*B};
+}
+function three(S,v){
+ const z=S.s<=3?1:Math.ceil((S.s-v%S.s)/3);
+ return Math.min(v*S.B,lift(S,v,1).p,lift(S,v,z).p);
+}
+function direct(S,y){
+ if(y<0)return false;
+ for(let j=0;j*S.b<=y;j++){
+  const v=y-j*S.b;let i=0;while(mod(v-i*S.a,8))i++;
+  for(;i*S.a<=v;i+=8){const h=(v-i*S.a)/8;if(h>=mod(h,S.A)*S.B||h>=S.u+mod(h-S.u,S.A)*S.B)return true;}
+ }
+ return false;
+}
+function graph(S){
+ const {A,m, B,u,a,b}=S,nodes=[8*B,8*u,a,b],at=new Float64Array(m);at.fill(Infinity);at[0]=0;const h=[];
+ const add=(r,v)=>{let i=h.length;h.push([r,v]);while(i){const p=(i-1)>>1;if(h[p][1]<=v)break;h[i]=h[p];i=p;}h[i]=[r,v];};
+ function pop(){const f=h[0],e=h.pop();if(h.length){let i=0;while(2*i+1<h.length){let j=2*i+1;if(j+1<h.length&&h[j+1][1]<h[j][1])j++;if(h[j][1]>=e[1])break;h[i]=h[j];i=j;}h[i]=e;}return f;}
+ add(0,0);while(h.length){const [r,z]=pop();if(at[r]!==z)continue;for(const p of nodes){const rr=(r+p)%m,w=z+p;if(w<at[rr]){at[rr]=w;add(rr,w);}}}
+ return at;
+}
+
+function actualW(S,G=null){
+ const D=G??graph(S),H=D.reduce((a,b)=>Math.max(a,b),0),sum=D.reduce((a,b)=>a+BigInt(b),0n),F=H-S.m,g=(2n*sum-BigInt(S.m-1)*BigInt(S.m))/(2n*BigInt(S.m));
+ return {H,F,g:g.toString(),W:(4n*BigInt(F+1)-5n*g).toString()};
+}
+
+const CF=(n,d)=>n>=0n?n/d:(n-d+1n)/d,CL=(n,d)=>-CF(-n,d),MD=(n,d)=>n-d*CF(n,d);
+const mn=(x,y)=>x<y?x:y,mx=(x,y)=>x>y?x:y,clip=(x,l,h)=>mn(h,mx(x,l));
+const ints=x=>[...new Set(x)].sort((a,b)=>a<b?-1:a>b?1:0);
+function ascii(R,s,e,T,sign){
+ [R,s,e,T,sign]=[R,s,e,T,sign].map(BigInt);
+ const n=2n+MD(sign*e-2n,3n),A=R*s+sign*e,J=(A+sign*s)/4n,x=(J-n)/3n,B=8n*A+1n,u=(17n*A+1n)/2n,Z=n*B+T*A,p=Z+x,h=p+x,a=h+x,b=5n*a-8n*x,w=4n*a,m=8n*A;
+ ok(x>=1n&&3n*x===J-n&&4n*J===A+sign*s&&A>s&&T>=0n&&T<8n*x&&T%2n===0n&&A%2n===1n&&a%2n===1n&&2n*u===B+9n*A&&B<u&&u<p&&J<MD(u,A)&&p<(x+n)*B&&h<(2n*x+n)*B&&a<J*B&&a>8n*A&&b>8n*u&&MD(w,A)===MD(sign*s,A),"source",R,s,e,T,sign);
+ return {R,s,e,T,sign,n,A,J,x,B,u,Z,p,h,a,b,w,m};
+}
+function corridor(S,force="auto"){
+ const {R,s,e,T,sign,n,A,J,x,B,u,Z,p,h,a,b,w,m}=S;
+ const heavy=sign===1n&&w>=s*B;
+ ok(e>=1n&&e<=s&&((sign===-1n&&(R-1n)*w>(e-1n)*B)||(sign===1n&&(heavy||(R+1n)*w>(e-1n)*B))),"physical rail pricing",S);
+ const byFine=force==="fine"||(force==="auto"&&s<=R*e);
+ let visited=0n,total=0n; const rows=[];
+ function exactGroup(t){
+  const fs=t===1n?[0n,h,2n*h]:t===4n?[0n,h,p]:[0n,-x,p];
+  const starts=fs.flatMap(f=>[0n,1n].flatMap(i=>[0n,1n,2n,3n].map(k=>{let o=f+i*u+k*a;return [o,MD(o,A)];})));
+  let H=null,sm=0n,covered=0n,cells=0n;
+  function line(r,sizes){
+   const N=sizes,up=byFine?(sign===1n&&!heavy?w:s*B):e*B,down=byFine?-w:-R*w;
+   let U=null,V=null;
+   const higher=y=>{if(U===null||y<U)U=y;},lower=y=>{if(V===null||y<V)V=y;};
+   for(const [o,rr] of starts){
+    const v=MD(r-rr,A),p0=v/s,t0=v%s,z=CL(s-t0,e);
+    if(sign===-1n){
+     const N1=R-p0-(t0+e)/s,b1=(t0+e)%s,N2=R*z-p0-1n,b2=(t0+e*z)%s;
+     ok(N1>=1n&&N2>=1n&&v+N1*s-A===b1&&v+N2*s-z*A===b2,"negative physical starts",S,r,o);
+     higher(o+v*B);
+     if(byFine)lower(o+N1*w+b1*B);else higher(o+N1*w+b1*B);
+     lower(o+N2*w+b2*B);
+    }else if(heavy)higher(o+v*B);
+    else{
+     const N2=R*z+p0+1n,b2=(t0+e*z)%s;
+     ok(v+z*A-N2*s===b2,"positive physical seam",S,r,o);
+     higher(o+p0*w+t0*B);
+     if(byFine)higher(o+N2*w+b2*B);else lower(o+N2*w+b2*B);
+    }
+   }
+   function add(n,k,q,d){
+    if(n===0n)return;
+    const f=q+k*d,l=f+(n-1n)*d;
+    sm+=n*(f+l)/2n;const h=mx(f,l);if(H===null||h>H)H=h;
+   }
+   const cut=V===null?N:U===null?0n:clip(CF(V-U,up-down)+1n,0n,N);
+   add(cut,0n,U,up);add(N-cut,cut,V,down);
+   covered+=N;cells++;
+  }
+  if(byFine){
+   for(let ft=0n;ft<s;ft++){
+    const qLast=CF(A-1n-ft,s)+1n;
+    if(qLast<=0n)continue;
+    const cuts=ints([0n,qLast,...starts.map(([o,r])=>clip(CL(r-ft,s),0n,qLast))]);
+    for(let i=1;i<cuts.length;i++)line(cuts[i-1]*s+ft,cuts[i]-cuts[i-1]);
+   }
+  }else{
+   const raw=[0n,A];
+   for(const [o,r] of starts)for(let i=0n;i<A;i+=s){
+    raw.push(MD(r+i,A));if(sign===-1n&&i+s-e<A)raw.push(MD(r+i+s-e,A));
+   }
+   const cuts=ints(raw);
+   for(let i=1;i<cuts.length;i++)for(let r=cuts[i-1];r<mn(cuts[i],cuts[i-1]+e);r++){
+    line(r,CF(cuts[i]-1n-r,e)+1n);
+   }
+  }
+  ok(covered===A,"exact whole original group",S,t,covered,A);visited+=cells;
+  return {H,sm,cells};
+ }
+ for(const t of [1n,4n,7n])rows.push(exactGroup(t));
+ const C=1n+rows.reduce((H,x,i)=>mx(H,[1n,4n,7n][i]*a+8n*x.H),0n)-m,sum=28n*A*a+8n*(2n*rows[0].sm+3n*rows[1].sm+3n*rows[2].sm),gn=2n*sum-m*(m-1n),g=gn/(2n*m);
+ ok(gn%(2n*m)===0n,"exact genus");
+ return {mode:byFine?"fine":"stride",C,g,W:4n*C-5n*g,visited,rows};
+}
+const how=x=>JSON.stringify(x,(_,q)=>typeof q==="bigint"?q.toString():q);
+
+const ASet=[[[0,0],[1,1],[2,2]],[[0,0],[1,1],[1,2]],[[0,0],[0,1],[1,2]]];
+function originalFast(S0,rStride){
+ const {A,R,s,a,u,x,B}=S0,C=[];
+ function prune(a){a.sort((x,y)=>x[0]-y[0]||x[1]-y[1]);const z=[];let v=Infinity;for(const [k,b] of a)if(b<v){v=b;z.push(k,b);}return z;}
+ function make(O,l,d,t,stride){
+  const U=[],V=[];
+  for(const {g,b,o} of O){
+   const r=stride?l:l*s+t,v=mod(r-o,A),p=Math.floor(v/s),q=v%s,e=Math.floor((q+5)/s),n1=R-p-e,b1=(q+5)%s,z=s<5?1:Math.ceil((s-q)/5),n2=R*z-p-Math.floor((q+5*z)/s),b2=(q+5*z)%s;
+   U.push([g,b+v*B]);
+   if(stride){U.push([g+4*n1,b+b1*B]);V.push([g+4*n2,b+b2*B]);}
+   else if(s<5){for(let j=1;j<=s;j++)V.push([g+4*(R*j-p-Math.floor((q+5*j)/s)),b+((q+5*j)%s)*B]);}else V.push([g+4*n1,b+b1*B],[g+4*n2,b+b2*B]);
+  }
+  return {U:prune(U),V:prune(V),d};
+ }
+ for(let i=0;i<3;i++){
+  const O=ASet[i].flatMap(([L,X])=>[0,1].flatMap(j=>[0,1,2,3].map(k=>{const g=L+k,b=j*u-X*x;return {g,b,o:mod(g*a+b,A)};}))),V=[];
+  if(rStride){
+   const cuts=[...new Set([0,A,...O.flatMap(z=>Array.from({length:Math.floor((A-1)/s)+1},(_,j)=>[j*s,j*s+s-5]).flat().filter(x=>x<A).map(x=>mod(z.o+x,A)))])].sort((a,b)=>a-b);
+   for(let z=0;z+1<cuts.length;z++)for(let f=0;f<5;f++){const l=cuts[z]+f,h=cuts[z+1]-1;if(l<=h)V.push(make(O,l,Math.floor((h-l)/5),0,true));}
+  }else{
+   for(let t=0;t<s;t++){
+    const n=Math.max(0,Math.floor((A-1-t)/s)+1),cuts=[...new Set([0,n,...O.map(v=>Math.min(n,Math.max(0,Math.ceil((v.o-t)/s))))])].sort((a,b)=>a-b);
+    for(let z=0;z+1<cuts.length;z++)V.push(make(O,cuts[z],cuts[z+1]-cuts[z]-1,t,false));
+   }
+  }
+  C.push(V);
+ }
+ return function(S){
+  const up=(rStride?5:s)*B,dn=-(rStride?R:1)*S.w,D=up-dn;
+  const add=(n,a,b)=>n%2===0?n/2*(a+b):n*((a+b)/2);
+  const W=C.map(row=>{
+   let big=0n,small=0,H=-Infinity;
+   function put(t){if(small+t>3000000000000000){big+=BigInt(small);small=0;}small+=t;}
+   for(const {U,V,d} of row){
+    let u=Infinity,v=Infinity;for(let i=0;i<U.length;i+=2)u=Math.min(u,U[i]*S.a+U[i+1]);for(let i=0;i<V.length;i+=2)v=Math.min(v,V[i]*S.a+V[i+1]);
+    const s0=v-u,k=Math.min(d,Math.max(-1,(s0-mod(s0,D))/D)),p=k+1;
+    if(k>=0){const x=u+k*up;put(add(k+1,u,x));H=Math.max(H,x);}
+    if(p<=d){const x=v+p*dn;put(add(d-p+1,x,v+d*dn));H=Math.max(H,x);}
+   }return {H,SUM:big+BigInt(small)};
+  });
+  const H=Math.max(...W.map((x,i)=>[1,4,7][i]*S.a+8*x.H)),F=H-S.m,G=7n*BigInt(S.a)*BigInt(A)+2n*(2n*W[0].SUM+3n*W[1].SUM+3n*W[2].SUM)-BigInt(S.m-1)*BigInt(A),dd=2n*BigInt(A);
+  ok(G%dd===0n&&Number.isSafeInteger(F),"exact original genus",S,F,G.toString());
+  const g=G/dd;return {F,g,W:4n*BigInt(F+1)-5n*g};
+ };
+}
+
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+function frac(a,b){if(b<0){a=-a;b=-b;}const d=gcd(a,b);return [a/d,b/d];}
+const cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],key=a=>a.join("/"),ZERO=[0,1];
+const groups=[[[0,0],[2,1],[4,2]],[[0,0],[2,1],[1,1]],[[0,0],[-1,0],[1,1]]];
+const count=[2,3,3],phase=[1,4,7];
+function starts(R,i){
+ const nu=(R-1)/3;
+ return groups[i].flatMap(([f,l])=>[0,1].flatMap(u=>[0,1,2,3].map(k=>[mod(nu*(3*k+6*u+f)+2*u,4*R),l+k])));
+}
+function lowerHull(lines){
+ lines.sort((x,y)=>y[0]-x[0]||x[1]-y[1]); const h=[];
+ for(let j=0;j<lines.length;j++){
+  const [a,b]=lines[j];if(j&&a===lines[j-1][0])continue;
+  let t=null;
+  while(h.length){
+   const q=h.at(-1);t=frac(b-q.b,q.a-a);if(q.t===null||cmp(t,q.t)>0)break;h.pop();
+  }
+  h.push({a,b,t:h.length?t:null});
+ }
+ return h;
+}
+const median=(a,b)=>[a[0]+b[0],a[1]+b[1]];
+const sum=(l,r)=>(l+r)*(r-l+1)/2;
+function compile(R){
+ const top=[(R-1)/3+1,1],strips=[],events=new Map([[key(top),{t:top,u:[]}]]);
+ function flag(t,id,rec){
+  const K=key(t);if(!events.has(K))events.set(K,{t,u:[]});events.get(K).u.push([id,rec]);
+ }
+ events.set("1/1",{t:[1,1],u:[]});let localPieces=0,maxNum=0,maxDen=0;
+ for(let i=0;i<3;i++)for(let t=0;t<4;t++){
+  const base=starts(R,i).map(([v,g])=>{
+   const p=(v-v%4)/4+(t<v%4?1:0);return {p:mod(p,R),f:mod(t-v,4),g};
+  });
+  const qs=[...new Set([0,R,...base.map(o=>o.p)])].sort((a,b)=>a-b);
+  for(let j=0;j+1<qs.length;j++){
+   const l=qs[j],r=qs[j+1]-1,id=strips.length;strips.push({i,t,l,r});
+   const F=[],D=[];
+   for(const {p,f,g} of base){const c=mod(l-p,R)-l;F.push([g,f+4*c]);D.push([g+4*(R-c),f]);}
+   const fu=lowerHull(F),du=lowerHull(D),aff=new Map([[key(ZERO),ZERO],[key(top),top]]);
+   for(const p of [...fu,...du])if(p.t&&cmp(p.t,ZERO)>0&&cmp(p.t,top)<0)aff.set(key(p.t),p.t);
+   const ac=[...aff.values()].sort(cmp);let uf=0,df=0; 
+   for(let j0=0;j0+1<ac.length;j0++){
+    const L=ac[j0],H=ac[j0+1];
+    while(uf+1<fu.length&&cmp(fu[uf+1].t,L)<=0)uf++;
+    while(df+1<du.length&&cmp(du[df+1].t,L)<=0)df++;
+    const A=fu[uf],B=du[df],slope=B.a-A.a,ice=B.b-A.b;
+    const z=[L,H];
+    for(let q=l;q<=r;q++){
+     const aa=slope-4*q,bb=ice-4*q;if(!aa)continue;
+     const t=frac(-bb,aa);if(cmp(t,L)>0&&cmp(t,H)<0)z.push(t);
+    }
+    z.sort(cmp);
+    for(let k=0;k+1<z.length;k++){
+     if(cmp(z[k],z[k+1])===0)continue;
+     const [num,den]=median(z[k],z[k+1]),h=Math.max(l-1,Math.min(r,((slope*num+ice*den)-mod(slope*num+ice*den,4*(num+den)))/(4*(num+den)))),heads=[];
+     const nU=h-l+1,nD=r-h;
+     const SA=nU*A.a+nD*B.a-4*sum(h+1,r),SB=nU*A.b+nD*B.b+4*sum(l,h);
+     if(nU)heads.push([A.a,A.b+4*h,4*h+t]);
+     if(nD)heads.push([B.a-4*(h+1),B.b,4*(h+1)+t]);
+     maxNum=Math.max(maxNum,Math.abs(z[k][0]));maxDen=Math.max(maxDen,z[k][1]);
+     flag(z[k],id,{SA:count[i]*SA,SB:count[i]*SB,heads});localPieces++;
+    }
+   }
+  }
+ }
+ return {R,top,events:[...events.values()].sort((a,b)=>cmp(a.t,b.t)),strips,localPieces,maxNum,maxDen};
+}
+
+
+function model(R){
+ const m=compile(R),kap=4,den=16*kap*R,H=[],cur=[];let sa=0,sb=0;
+ for(let i=0;i+1<m.events.length;i++){
+  const L=m.events[i].t,U=m.events[i+1].t;
+  for(const [j,n]of m.events[i].u){if(cur[j]){sa-=cur[j].SA;sb-=cur[j].SB;}cur[j]=n;sa+=n.SA;sb+=n.SB;}
+  const ca=-70*kap*R-5*kap*sa,cb=-80*kap*R-5*kap*sb,scale=128*kap*R-160;
+  const E=cur.flatMap((x,j)=>x.heads.map(p=>[ca+phase[m.strips[j].i]*den+scale*p[0],cb+scale*(p[1]+1)]));
+  H.push({L,U,E});
+ }
+ return {den,H};
+}
+const bi=BigInt,floor=(n,d)=>n>=0n?n/d:(n-d+1n)/d,ceil=(n,d)=>-floor(-n,d);
+function uncovered5(S,M,last){
+ if(S.s<107n)return [[0,last]];
+ const ds=S.s*S.B,w=S.w,h=8n*S.A,limit=1616n*bi(M.den)*bi(S.B),bands=[];
+ for(const {L,U,E} of M.H){
+  let a=Math.max(0,Number(ceil(bi(L[0])*ds-bi(L[1])*w,bi(L[1])*h))),b=Math.min(last,Number(floor(bi(U[0])*ds-bi(U[1])*w,bi(U[1])*h)));
+  for(const [x,y] of E){
+   if(a>b)break;const c=limit-bi(y)*ds-bi(x)*w;
+   if(x>0)b=Math.min(b,Number(floor(c,bi(x)*h)));
+   else if(x<0)a=Math.max(a,Number(ceil(-c,-bi(x)*h)));
+   else if(c<0n){b=a-1;break;}
+  }if(a<=b)bands.push([a,b]);
+ }
+ const r=[];for(const p of bands.sort((x,y)=>x[0]-y[0]))if(r.length&&p[0]<=r.at(-1)[1]+1)r.at(-1)[1]=Math.max(r.at(-1)[1],p[1]);else r.push(p);
+ return r;
+}
+
+
+
+const toN=S=>Object.fromEntries(Object.keys(S).map(k=>[k,Number(S[k])]));
+function heavyCut(S,last){
+ const {R,A,B,x,u,s,a,w}=S,E=CL(13n*s+24n,12n),D=2n*A*B-2n*((144n*E+160n*s+104n)*B+64n*x+40n*u+12n*A)+3n;
+ let t=last+1n;
+ if(R>=262n&&D>0n)t=mn(t,mx(0n,CL(mx(s*B,CF(4n*A*s*B*B,3n*D)+1n)-a,2n*A)));
+ if(R>=1540n)t=mn(t,mx(0n,CL(4n*s*B-w,8n*A)));
+ return t;
+}
+function band(lo,hi){
+ let widthRows=0,prices=0,heavy=0,ideal=0,intervals=0,endpoints=0,min=null,where=null,maxCap=0,maxSum=0;
+ for(let R=lo;R<=hi;R+=6){
+  const M=model(R),upto=Math.max(105,Math.floor((1616-4*R)/2));
+  for(let s=1;s<=upto;s+=2){
+   if(mod((R-1)*s-5,8)!==4||((R-1)*s-5)<28)continue;
+   const S=ascii(R,s,5,0,-1),oldLast=4n*S.x-1n,cut=heavyCut(S,oldLast),last=Number(cut-1n);widthRows++;heavy+=Number(oldLast-cut+1n);
+   if(last<0)continue;
+   const todo=uncovered5(S,M,last),n=todo.reduce((a,[l,h])=>a+h-l+1,0);ideal+=last+1-n;
+   if(!n)continue;
+   const lastFinite=Math.max(...todo.map(x=>x[1])),L=toN(ascii(R,s,5,2*lastFinite,-1)),bnd=(R*(s<5?s:Math.ceil(s/5))+1)*L.w+(s+1)*L.B+5*L.a+L.u,sum=(Math.max(R,Math.ceil(s/5))+1)*L.A*L.B;
+   ok(Number.isSafeInteger(bnd)&&sum<2e15,"arithmetic exact original strip caps",R,s,bnd,sum,L);maxCap=Math.max(maxCap,bnd);maxSum=Math.max(maxSum,sum);
+   const memo=new Map(),run=originalFast(toN(S),s>=5*R);
+   const at=j=>{if(!memo.has(j))memo.set(j,run(toN(ascii(R,s,5,2*j,-1))));return memo.get(j);};
+   let hit=0;
+   while(todo.length){
+    const [l,h]=todo.pop(),X=at(l),Y=at(h),W=4n*BigInt(X.F+1)-5n*Y.g;
+    if(W>0n){hit+=h-l+1;intervals++;if(min===null||W<min){min=W;where=[R,s,2*l,2*h];}}
+    else{ok(l<h,"original singleton failure",R,s,l,X,W);const m=(l+h)>>1;todo.push([l,m],[m+1,h]);}
+   }
+   ok(hit===n,"exact disjoint source cover",R,s,hit,n);prices+=hit;endpoints+=memo.size;
+  }
+ }
+ if(where){
+  const [R,s,l,h]=where,L=actualW(toN(ascii(R,s,5,l,-1))),H=actualW(toN(ascii(R,s,5,h,-1)));
+  ok(4n*BigInt(L.F+1)-5n*BigInt(H.g)===min,"literal batch smallest cross margin",where,L,H,min);
+ }
+ return {lo,hi,widthRows,prices,heavy,ideal,intervals,endpoints,min:min?.toString()??null,where,maxCap,maxSum};
+}
+
+function sourceCaps(){
+
+let rows=0,maxC=0n,maxS=0n,atC=null,atS=null,heavy=0n,rem=0n;
+for(let R=70;R<=2764;R+=6)for(let s0=1;s0<=Math.max(105,Math.floor((1616-4*R)/2));s0+=2){
+ if(mod((R-1)*s0-5,8)!==4||((R-1)*s0-5)<28)continue;
+ const S=ascii(R,s0,5,0,-1),{A,B,x,u,s,a,w}=S,oldLast=4n*x-1n,E=CL(13n*s+24n,12n),D=2n*A*B-2n*((144n*E+160n*s+104n)*B+64n*x+40n*u+12n*A)+3n;
+ let cut=oldLast+1n;
+ if(R>=262&&D>0n)cut=mn(cut,mx(0n,CL(mx(s*B,CF(4n*A*s*B*B,3n*D)+1n)-a,2n*A)));
+ if(R>=1540)cut=mn(cut,mx(0n,CL(4n*s*B-w,8n*A)));
+ rows++;heavy+=oldLast+1n-cut;rem+=cut;
+ if(!cut)continue;
+ const T=2n*(cut-1n),L=ascii(R,s,5,T,-1),wZ=s0<5?s0:Math.ceil(s0/5);
+ const c=BigInt(R*wZ+1)*L.w+(s+1n)*B+5n*L.a+u+1n,d=BigInt(Math.max(R,Math.ceil(s0/5))+1)*A*B;
+ if(c>maxC){maxC=c;atC=[R,s0,T];}if(d>maxS){maxS=d;atS=[R,s0,T];}
+}
+ok(maxC<2n**53n&&maxS<2n*10n**15n,"independent all candidate integer arithmetic bound",maxC,maxS);
+console.log(how({rows,heavy,rem,maxC,atC,maxS,atS}));
+
+}
+const expected=[{"lo":70,"hi":118,"widthRows":697,"prices":194893,"heavy":0,"ideal":6402223,"intervals":1000,"endpoints":1999,"min":"5394","where":[106,1,0,26],"maxCap":933022082546,"maxSum":135108847335},{"lo":124,"hi":196,"widthRows":793,"prices":480248,"heavy":0,"ideal":9586068,"intervals":1576,"endpoints":3152,"min":"298","where":[124,11,444,886],"maxCap":3921957222763,"maxSum":593086034379},{"lo":202,"hi":298,"widthRows":655,"prices":992176,"heavy":0,"ideal":7300492,"intervals":2218,"endpoints":4436,"min":"9905","where":[208,23,0,48],"maxCap":16299802284414,"maxSum":2341182284415},{"lo":304,"hi":448,"widthRows":383,"prices":713728,"heavy":1537619,"ideal":705289,"intervals":2565,"endpoints":5130,"min":"1671","where":[310,13,0,82],"maxCap":20919448864343,"maxSum":7646696613443},{"lo":454,"hi":598,"widthRows":331,"prices":124301,"heavy":2944031,"ideal":0,"intervals":1789,"endpoints":3578,"min":"50470","where":[484,3,476,950],"maxCap":3738669110034,"maxSum":17775925250175},{"lo":604,"hi":748,"widthRows":331,"prices":87079,"heavy":3851293,"ideal":0,"intervals":1617,"endpoints":3234,"min":"431617","where":[610,1,196,390],"maxCap":4692399259554,"maxSum":34353874861695},{"lo":754,"hi":898,"widthRows":332,"prices":74449,"heavy":4761503,"ideal":0,"intervals":1548,"endpoints":3096,"min":"441968","where":[874,1,284,566],"maxCap":6190127589504,"maxSum":63934528292415},{"lo":904,"hi":998,"widthRows":212,"prices":42568,"heavy":3506744,"ideal":0,"intervals":944,"endpoints":1885,"min":"3439470","where":[922,1,0,58],"maxCap":7305435380904,"maxSum":86700847514175},{"lo":1000,"hi":1174,"widthRows":397,"prices":78088,"heavy":7545732,"ideal":0,"intervals":1742,"endpoints":3484,"min":"7838993","where":[1018,1,0,8],"maxCap":9983460002694,"maxSum":138492229004415},{"lo":1180,"hi":1354,"widthRows":398,"prices":78034,"heavy":8810326,"ideal":0,"intervals":1740,"endpoints":3480,"min":"47824048","where":[1192,15,0,86],"maxCap":13555088959254,"maxSum":219086210152575},{"lo":1360,"hi":1534,"widthRows":397,"prices":78028,"heavy":10073832,"ideal":0,"intervals":1740,"endpoints":3480,"min":"91775513","where":[1360,15,0,86],"maxCap":17127415011444,"maxSum":311150825079615},{"lo":1540,"hi":1774,"widthRows":530,"prices":104040,"heavy":15398440,"ideal":0,"intervals":2320,"endpoints":4640,"min":"113865409","where":[1552,15,0,86],"maxCap":22954696243944,"maxSum":482735818916415},{"lo":1780,"hi":2014,"widthRows":530,"prices":104040,"heavy":17645640,"ideal":0,"intervals":2320,"endpoints":4640,"min":"182679703","where":[1792,15,0,86],"maxCap":29633693124444,"maxSum":708039160849215},{"lo":2020,"hi":2254,"widthRows":530,"prices":104040,"heavy":19892840,"ideal":0,"intervals":2320,"endpoints":4640,"min":"266187629","where":[2032,15,0,86],"maxCap":37164405652944,"maxSum":994376511678015},{"lo":2260,"hi":2494,"widthRows":530,"prices":104040,"heavy":22140040,"ideal":0,"intervals":2320,"endpoints":4640,"min":"329832323","where":[2272,15,0,86],"maxCap":45546833829444,"maxSum":1349063532202815},{"lo":2500,"hi":2764,"widthRows":596,"prices":116892,"heavy":27557644,"ideal":0,"intervals":2607,"endpoints":5214,"min":"413535193","where":[2512,15,0,86],"maxCap":55751236397034,"maxSum":1826894364443775}];
+const mode=section;
+if(mode==="--bounds"||mode==="--full")sourceCaps();
+if(mode!=="--bounds"){
+ const ids=mode==="--full"?expected.map((_,i)=>i):[Number(mode)];
+ let totals=[0,0,0,0,0,0];
+ const fields=["widthRows","prices","heavy","ideal","intervals","endpoints"];
+ for(const i of ids){
+  ok(Number.isInteger(i)&&i>=0&&i<expected.length,"pass --full, --bounds or a zero-based batch number");
+  const {lo,hi}=expected[i],b=band(lo,hi);ok(JSON.stringify(b)===JSON.stringify(expected[i]),"exact physical batch replay",b,expected[i]);
+  totals=totals.map((x,j)=>x+b[fields[j]]);console.log(JSON.stringify(b));
+ }
+ ok(mode!=="--full"||totals.join()==="7642,3476644,145665684,23994072,30366,60728","state totals",totals);
+ console.log(JSON.stringify({totals,fields}));
+}
+
+};
+const controls=()=>{stage("true one-B wind",oneB);stage("true analytic short seam",analyticShort);stage("true analytic wide seam",analyticWide);stage("true tightened analytic bridge",analyticBridge);stage("literal physical transfer",physical);};
+if(mode==="--full"){controls(); stage("aspect four",aspectFour);stage("all rational ideal aspects",()=>ideal());stage("nearby finite",nearbyFinite);stage("all sixteen finite batches",()=>unified("--full"));}
+else if(mode==="--quick"){controls();stage("aspect four",aspectFour);stage("sampled aspects (not complete)",()=>ideal(true));stage("arithmetic caps",()=>unified("--bounds"));}
+else if(mode==="--controls"){controls();}
+else if(mode==="--ideal"){stage("all rational ideal aspects",()=>ideal());}
+else if(mode==="--finite"){stage("aspect four",aspectFour);stage("nearby finite",nearbyFinite);stage("all sixteen finite batches",()=>unified("--full"));}
+else if(mode==="--bounds"){stage("arithmetic caps",()=>unified("--bounds"));}
+else if(/^--batch=(?:[0-9]|1[0-5])$/.test(mode)){const n=mode.split("=")[1];stage("finite batch "+n,()=>unified(n));}
+else throw Error("Usage: --full | --quick | --controls | --ideal | --finite | --bounds | --batch=0…15");
+write("REPLAY PASSED "+mode);
+}
+if(typeof require!=="undefined"&&typeof module!=="undefined"&&require.main===module)main(process.argv[2]||"--full");
+if(typeof module!=="undefined")module.exports={main};
