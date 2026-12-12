@@ -1,0 +1,204 @@
+{
+  "roles": {
+    "(1, 10)": {
+      "analytic": {
+        "cut_tiles": 979,
+        "interval_tiles": 947,
+        "intervals": 31,
+        "min_D_per_u": "4",
+        "tail_at_12": [
+          12,
+          336
+        ],
+        "tail_slopes": [
+          0,
+          24
+        ]
+      },
+      "stats": {
+        "E_floor": 15,
+        "literal": 47634,
+        "prices": 469,
+        "pure_D": 417,
+        "residual_width": 422,
+        "small_width_count": 318,
+        "small_width_tuples": 740,
+        "width_count": 37
+      },
+      "worst": {
+        "C": 131,
+        "generators": [
+          24,
+          27,
+          30,
+          34,
+          52
+        ],
+        "scaled_score": "263/4",
+        "sum": 1884
+      }
+    },
+    "(1, 4)": {
+      "analytic": {
+        "cut_tiles": 239,
+        "interval_tiles": 212,
+        "intervals": 16,
+        "min_D_per_u": "4",
+        "tail_at_12": [
+          12,
+          336
+        ],
+        "tail_slopes": [
+          0,
+          24
+        ]
+      },
+      "stats": {
+        "literal": 53868,
+        "prices": 151,
+        "pure_D": 122,
+        "residual_width": 325,
+        "small_width_count": 255,
+        "small_width_tuples": 580,
+        "width_count": 29
+      },
+      "worst": {
+        "C": 56,
+        "generators": [
+          12,
+          15,
+          18,
+          19,
+          28
+        ],
+        "scaled_score": "133/2",
+        "sum": 378
+      }
+    },
+    "(1, 7)": {
+      "analytic": {
+        "cut_tiles": 519,
+        "interval_tiles": 506,
+        "intervals": 42,
+        "min_D_per_u": "4",
+        "tail_at_12": [
+          12,
+          336
+        ],
+        "tail_slopes": [
+          0,
+          24
+        ]
+      },
+      "stats": {
+        "E_floor": 3,
+        "literal": 11237,
+        "prices": 310,
+        "pure_D": 275,
+        "residual_width": 276,
+        "small_width_count": 364,
+        "small_width_tuples": 640,
+        "width_count": 32
+      },
+      "worst": {
+        "C": 137,
+        "generators": [
+          24,
+          27,
+          33,
+          34,
+          70
+        ],
+        "scaled_score": "291/4",
+        "sum": 1932
+      }
+    },
+    "(2, 5)": {
+      "analytic": {
+        "cut_tiles": 281,
+        "interval_tiles": 240,
+        "intervals": 10,
+        "min_D_per_u": "4",
+        "tail_at_12": [
+          12,
+          336
+        ],
+        "tail_slopes": [
+          0,
+          24
+        ]
+      },
+      "stats": {
+        "E_floor": 14,
+        "literal": 16448,
+        "prices": 642,
+        "pure_D": 603,
+        "residual_width": 245,
+        "small_width_count": 255,
+        "small_width_tuples": 500,
+        "width_count": 25
+      },
+      "worst": {
+        "C": 145,
+        "generators": [
+          24,
+          27,
+          39,
+          44,
+          62
+        ],
+        "scaled_score": "275/4",
+        "sum": 2124
+      }
+    },
+    "(4, 1)": {
+      "analytic": {
+        "cut_tiles": 81,
+        "interval_tiles": 54,
+        "intervals": 2,
+        "min_D_per_u": "4",
+        "tail_at_12": [
+          12,
+          336
+        ],
+        "tail_slopes": [
+          0,
+          24
+        ]
+      },
+      "stats": {
+        "E_floor": 44,
+        "literal": 13930,
+        "prices": 528,
+        "pure_D": 450,
+        "residual_width": 205,
+        "small_width_count": 475,
+        "small_width_tuples": 680,
+        "width_count": 34
+      },
+      "worst": {
+        "C": 127,
+        "generators": [
+          24,
+          27,
+          30,
+          32,
+          50
+        ],
+        "scaled_score": "251/4",
+        "sum": 1836
+      }
+    }
+  },
+  "totals": {
+    "E_floor": 76,
+    "literal": 143117,
+    "prices": 2100,
+    "pure_D": 1867,
+    "residual_width": 1473,
+    "small_width_count": 1667,
+    "small_width_tuples": 3140,
+    "width_count": 157
+  },
+  "unresolved": 0
+}

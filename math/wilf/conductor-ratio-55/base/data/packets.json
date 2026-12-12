@@ -1,0 +1,93 @@
+[
+  {
+    "id": "4700",
+    "lower_D": ".7",
+    "upper_D": ".85",
+    "file": "data/offset-4700.wg.z",
+    "frontier": 153,
+    "boxes": 920,
+    "leaves": 461,
+    "depth": 18,
+    "bytes": 83028,
+    "compressed_sha256": "52668bd3b93db024ae142b1bc9c1b221f0635c862f0d25c4f6ce766e77896932",
+    "decoded_sha256": "f346b2641e3bd1460399fc5043d639473864f291b8d422489d3b66a718720362"
+  },
+  {
+    "id": "4850",
+    "lower_D": ".85",
+    "upper_D": "1",
+    "file": "data/offset-4850.wg.z",
+    "frontier": 186,
+    "boxes": 1560,
+    "leaves": 781,
+    "depth": 19,
+    "bytes": 135847,
+    "compressed_sha256": "73419a5729372df82b3e3d8a9be1f56124fafb13f9e3863c1d0aa1938a57fab7",
+    "decoded_sha256": "7bd9c8423dc73921d566ac4be311ca51dde0361c884a19a637bbb8df870110af"
+  },
+  {
+    "id": "5000",
+    "lower_D": "1",
+    "upper_D": "1.05",
+    "file": "data/offset-5000.wg.z",
+    "frontier": 199,
+    "boxes": 1710,
+    "leaves": 856,
+    "depth": 21,
+    "bytes": 153368,
+    "compressed_sha256": "88816995fc36d671190d57dd451e85c12b4b64e1c6deae134a1403142e5775df",
+    "decoded_sha256": "d2f546215d1c169a2715691798b2b15cb08a7323e702b484ee498a40f0ac5a04"
+  },
+  {
+    "id": "5050",
+    "lower_D": "1.05",
+    "upper_D": "1.25",
+    "file": "data/offset-5050.wg.z",
+    "frontier": 251,
+    "boxes": 3524,
+    "leaves": 1763,
+    "depth": 24,
+    "bytes": 284853,
+    "compressed_sha256": "24380abbedf15afef4fd4c4abc2008f03c3e1b74136daab4957bf534a3092a66",
+    "decoded_sha256": "4c6cf7739d2db590a52cc48b04ff16d207b184da7becb2ed8962a7dfc4ce8b73"
+  },
+  {
+    "id": "5250",
+    "lower_D": "1.25",
+    "upper_D": "1.35",
+    "file": "data/offset-5250.wg.z",
+    "frontier": 266,
+    "boxes": 4596,
+    "leaves": 2299,
+    "depth": 24,
+    "bytes": 349956,
+    "compressed_sha256": "0b821625be3b22e23344a9f1635c55544d501fa1d0a4c38751edb9d8cec80911",
+    "decoded_sha256": "eeabfcbf4a2d60718a1e4c9e4346c2e82ec92444234bdfb1f3489b5764077cae"
+  },
+  {
+    "id": "5350",
+    "lower_D": "1.35",
+    "upper_D": "1.395",
+    "file": "data/offset-5350.wg.z",
+    "frontier": 263,
+    "boxes": 4258,
+    "leaves": 2130,
+    "depth": 24,
+    "bytes": 329198,
+    "compressed_sha256": "7b9a4f74522b837335fac5035ce33a0d1cb6a2bf98841b8b9a6cb72d41bb462b",
+    "decoded_sha256": "a9af027473d32371029b7ffdb5712bf3886e7b8756820666e52cd0e243103a19"
+  },
+  {
+    "id": "5400",
+    "lower_D": "1.395",
+    "upper_D": "1.4",
+    "file": "data/offset-5400.wg.z",
+    "frontier": 258,
+    "boxes": 3884,
+    "leaves": 1943,
+    "depth": 23,
+    "bytes": 305905,
+    "compressed_sha256": "98bfe7486f3e3035a2be31d7a5416ecd6e0e0e4128db6488fa39d812d6589884",
+    "decoded_sha256": "058e2153368ecec91c93837a9506b98c9cb96125abad7c3d88a904f70737406c"
+  }
+]

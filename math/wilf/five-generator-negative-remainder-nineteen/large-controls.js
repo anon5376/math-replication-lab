@@ -1,0 +1,145 @@
+const mod=(x,m)=>(x%m+m)%m,ok=(x,...u)=>{if(!x)throw u};
+function menu(S,t){
+ const f=t<2?[0,S.h,2*S.h]:t<5?[0,S.h,S.p]:[0,-S.x,S.p];
+ return f.flatMap((v,j)=>[0,1].flatMap(i=>[0,1,2,3].map(k=>({j,i,k,o:v+i*S.u+k*S.a}))));
+}
+function direct(S,y){
+ if(y<0)return false;
+ for(let j=0;j*S.b<=y;j++){
+  const v=y-j*S.b;let i=0;while(mod(v-i*S.a,8))i++;
+  for(;i*S.a<=v;i+=8){const h=(v-i*S.a)/8;if(h>=mod(h,S.A)*S.B||h>=S.u+mod(h-S.u,S.A)*S.B)return true;}
+ }
+ return false;
+}
+function graph(S){
+ const {A,m, B,u,a,b}=S,nodes=[8*B,8*u,a,b],at=new Float64Array(m);at.fill(Infinity);at[0]=0;const h=[];
+ const add=(r,v)=>{let i=h.length;h.push([r,v]);while(i){const p=(i-1)>>1;if(h[p][1]<=v)break;h[i]=h[p];i=p;}h[i]=[r,v];};
+ function pop(){const f=h[0],e=h.pop();if(h.length){let i=0;while(2*i+1<h.length){let j=2*i+1;if(j+1<h.length&&h[j+1][1]<h[j][1])j++;if(h[j][1]>=e[1])break;h[i]=h[j];i=j;}h[i]=e;}return f;}
+ add(0,0);while(h.length){const [r,z]=pop();if(at[r]!==z)continue;for(const p of nodes){const rr=(r+p)%m,w=z+p;if(w<at[rr]){at[rr]=w;add(rr,w);}}}
+ return at;
+}
+
+function actualW(S,G=null){
+ const D=G??graph(S),H=D.reduce((a,b)=>Math.max(a,b),0),sum=D.reduce((a,b)=>a+BigInt(b),0n),F=H-S.m,g=(2n*sum-BigInt(S.m-1)*BigInt(S.m))/(2n*BigInt(S.m));
+ return {H,F,g:g.toString(),W:(4n*BigInt(F+1)-5n*g).toString()};
+}
+
+const CF=(n,d)=>n>=0n?n/d:(n-d+1n)/d,CL=(n,d)=>-CF(-n,d),MD=(n,d)=>n-d*CF(n,d);
+const mn=(x,y)=>x<y?x:y,mx=(x,y)=>x>y?x:y,clip=(x,l,h)=>mn(h,mx(x,l));
+const ints=x=>[...new Set(x)].sort((a,b)=>a<b?-1:a>b?1:0);
+function ascii(R,s,e,T,sign){
+ [R,s,e,T,sign]=[R,s,e,T,sign].map(BigInt);
+ const n=2n+MD(sign*e-2n,3n),A=R*s+sign*e,J=(A+sign*s)/4n,x=(J-n)/3n,B=8n*A+1n,u=(17n*A+1n)/2n,Z=n*B+T*A,p=Z+x,h=p+x,a=h+x,b=5n*a-8n*x,w=4n*a,m=8n*A;
+ ok(x>=1n&&3n*x===J-n&&4n*J===A+sign*s&&A>s&&T>=0n&&T<8n*x&&T%2n===0n&&A%2n===1n&&a%2n===1n&&2n*u===B+9n*A&&B<u&&u<p&&J<MD(u,A)&&p<(x+n)*B&&h<(2n*x+n)*B&&a<J*B&&a>8n*A&&b>8n*u&&MD(w,A)===MD(sign*s,A),"source",R,s,e,T,sign);
+ return {R,s,e,T,sign,n,A,J,x,B,u,Z,p,h,a,b,w,m};
+}
+function corridor(S,force="auto"){
+ const {R,s,e,T,sign,n,A,J,x,B,u,Z,p,h,a,b,w,m}=S;
+ const heavy=sign===1n&&w>=s*B;
+ ok(e>=1n&&e<=s&&((sign===-1n&&(R-1n)*w>(e-1n)*B)||(sign===1n&&(heavy||(R+1n)*w>(e-1n)*B))),"physical rail pricing",S);
+ const byFine=force==="fine"||(force==="auto"&&s<=R*e);
+ let visited=0n,total=0n; const rows=[];
+ function exactGroup(t){
+  const fs=t===1n?[0n,h,2n*h]:t===4n?[0n,h,p]:[0n,-x,p];
+  const starts=fs.flatMap(f=>[0n,1n].flatMap(i=>[0n,1n,2n,3n].map(k=>{let o=f+i*u+k*a;return [o,MD(o,A)];})));
+  let H=null,sm=0n,covered=0n,cells=0n;
+  function line(r,sizes){
+   const N=sizes,up=byFine?(sign===1n&&!heavy?w:s*B):e*B,down=byFine?-w:-R*w;
+   let U=null,V=null;
+   const higher=y=>{if(U===null||y<U)U=y;},lower=y=>{if(V===null||y<V)V=y;};
+   for(const [o,rr] of starts){
+    const v=MD(r-rr,A),p0=v/s,t0=v%s,z=CL(s-t0,e);
+    if(sign===-1n){
+     const N1=R-p0-(t0+e)/s,b1=(t0+e)%s,N2=R*z-p0-1n,b2=(t0+e*z)%s;
+     ok(N1>=1n&&N2>=1n&&v+N1*s-A===b1&&v+N2*s-z*A===b2,"negative physical starts",S,r,o);
+     higher(o+v*B);
+     if(byFine)lower(o+N1*w+b1*B);else higher(o+N1*w+b1*B);
+     lower(o+N2*w+b2*B);
+    }else if(heavy)higher(o+v*B);
+    else{
+     const N2=R*z+p0+1n,b2=(t0+e*z)%s;
+     ok(v+z*A-N2*s===b2,"positive physical seam",S,r,o);
+     higher(o+p0*w+t0*B);
+     if(byFine)higher(o+N2*w+b2*B);else lower(o+N2*w+b2*B);
+    }
+   }
+   function add(n,k,q,d){
+    if(n===0n)return;
+    const f=q+k*d,l=f+(n-1n)*d;
+    sm+=n*(f+l)/2n;const h=mx(f,l);if(H===null||h>H)H=h;
+   }
+   const cut=V===null?N:U===null?0n:clip(CF(V-U,up-down)+1n,0n,N);
+   add(cut,0n,U,up);add(N-cut,cut,V,down);
+   covered+=N;cells++;
+  }
+  if(byFine){
+   for(let ft=0n;ft<s;ft++){
+    const qLast=CF(A-1n-ft,s)+1n;
+    if(qLast<=0n)continue;
+    const cuts=ints([0n,qLast,...starts.map(([o,r])=>clip(CL(r-ft,s),0n,qLast))]);
+    for(let i=1;i<cuts.length;i++)line(cuts[i-1]*s+ft,cuts[i]-cuts[i-1]);
+   }
+  }else{
+   const raw=[0n,A];
+   for(const [o,r] of starts)for(let i=0n;i<A;i+=s){
+    raw.push(MD(r+i,A));if(sign===-1n&&i+s-e<A)raw.push(MD(r+i+s-e,A));
+   }
+   const cuts=ints(raw);
+   for(let i=1;i<cuts.length;i++)for(let r=cuts[i-1];r<mn(cuts[i],cuts[i-1]+e);r++){
+    line(r,CF(cuts[i]-1n-r,e)+1n);
+   }
+  }
+  ok(covered===A,"exact whole original group",S,t,covered,A);visited+=cells;
+  return {H,sm,cells};
+ }
+ for(const t of [1n,4n,7n])rows.push(exactGroup(t));
+ const C=1n+rows.reduce((H,x,i)=>mx(H,[1n,4n,7n][i]*a+8n*x.H),0n)-m,sum=28n*A*a+8n*(2n*rows[0].sm+3n*rows[1].sm+3n*rows[2].sm),gn=2n*sum-m*(m-1n),g=gn/(2n*m);
+ ok(gn%(2n*m)===0n,"exact genus");
+ return {mode:byFine?"fine":"stride",C,g,W:4n*C-5n*g,visited,rows};
+}
+const how=x=>JSON.stringify(x,(_,q)=>typeof q==="bigint"?q.toString():q);
+
+
+
+const Q=(a,b=1n)=>[BigInt(a),BigInt(b)],P=(a,b)=>[a[0]*b[0],a[1]*b[1]],U=(a,b)=>[a[0]*b[1]+a[1]*b[0],a[1]*b[1]],
+N=a=>[-a[0],a[1]],S=(a,b)=>U(a,N(b)),D=(a,b)=>[a[0]*b[1],a[1]*b[0]],le=(a,b)=>a[0]*b[1]<=b[0]*a[1],ceil=a=>CL(a[0],a[1]),md=(a,b)=>S(a,P(b,Q(CF(a[0]*b[1],a[1]*b[0])))),M=(a,b)=>le(a,b)?a:b;
+const num=Z=>Object.fromEntries(Object.keys(Z).map(k=>[k,Number(Z[k])]));
+function run(R,s,e,T,raw,means,whole){
+ const Z=ascii(R,s,e,T,-1),{A,B,w,a,x,u}=Z,r0=Z.R,s0=Z.s,e0=Z.e,alpha=s0*B,beta=w,c0=4n*e0+2n;
+ ok(s0>=40n*e0&&w*A<32n*s0*s0*B&&w<alpha,"literal wide residual",Z);
+ const C=Q(r0,12), V=Q(alpha,4),O=P(C,Q(alpha*beta,alpha+beta)),t0=Q(alpha,alpha+beta),k=le(P(C,Q(beta)),V);
+ const H=k?U(P(Q(2),O),V):U(O,P(U(Q(1),t0),V)),Mu=k?U(O,P(Q(1,2),V)):S(U(P(Q(1,2),O),V),D(P(V,V),P(C,Q(2n*(alpha+beta))))),
+ q0=k?P(P(Q(2),C),Q(beta,alpha+beta)):D(U(P(C,Q(beta)),V),Q(alpha+beta));
+ const Hideal=Array.from({length:12},(_,j)=>{
+  const p=md(S(q0,P(Q(j),C)),Q(r0));return U(M(P(p,Q(alpha)),P(S(Q(r0),p),Q(beta))),P(Q(j%2?2:1),V));
+ }).reduce(M);
+ ok(le(H,Hideal)&&le(Hideal,H)&&le(U(q0,Q(8)),C),"exact larger apex and safe coarse advance",Z,H,Hideal,q0);
+ const b=c0+e0+ceil(D(P(Q(e0),H),Q(r0*w))),q=ceil(q0)+4n,t=s0/4n-b,r=q*s0+t;
+ ok(t>=0n&&4n*(b+c0+1n)<s0,"exact literal fine clearance",Z,t,b);
+ const X=num(Z),V0=menu(X,7).map(o=>{
+  ok(Number.isSafeInteger(o.o),"exact control origin",o);
+  const v=MD(r-BigInt(o.o),A),tp=v%s0,p0=v/s0,z2=CL(s0-tp,e0);
+  ok(le(P(Q(e0),H),Q((s0-tp-e0)*r0*w)),"true after-seam clearance",Z,v,tp,z2);
+  const z=whole?Array.from({length:Number(s0)},(_,j)=>BigInt(j+1)):[1n,z2];
+  if(!whole)ok((r0-1n)*w>(e0-1n)*B,"real three-choice price dominance",Z);
+  return BigInt(o.o)+[v*B,...z.map(z=>{
+   const n=r0*z-p0-(tp+e0*z)/s0,j=(tp+e0*z)%s0;
+   ok(n>=1n&&v+n*s0-z*A===j,"actual full nonnegative word",Z,v,z,n,j);
+   if(z>=z2)ok(le(H,Q(n*w)),"physical later wind lower",Z,v,z,n,H);
+   return n*w+j*B;
+  })].reduce(mn);
+ }).reduce(mn);
+ ok(le(S(H,Q(8n*w+(b+c0+1n)*B+2n*x)),Q(V0)),"true lifted Q head",Z,V0,H);
+ const Y=7n*a+8n*V0;let actual=null;
+ if(means){
+  const G=corridor(Z),model=U(Q(7n*a,2),P(Q(8),U(Mu,Q(60n*w+(2n*c0+e0+3n)*B+u))));
+  ok(le(Q(2n*G.g+Z.m-1n,2),model),"independent true original mean",Z,G,model);
+  if(raw){const E=graph(X),F=actualW(X,E);ok(BigInt(F.W)===G.W&&BigInt(E[mod(Number(Y),X.m)])===Y&&direct(X,Number(Y))&&!direct(X,Number(Y-Z.m)),"independent full original graph and gap",Z,Y,F,G);}
+  actual={W:G.W,g:G.g};
+ }
+ const linear=S(U(Q((r0-5312n)*w,2),P(V,Q(8n*r0-4n*e0,r0))),Q((1960n*e0+1560n)*B,3));
+ if(r0>=5443n+CL(490n*e0,3n))ok(le(Q(1),linear),"strict-sign asymptotic physical bound",Z,linear);
+ return {R,s,e,T,r,Y,b,actual,large:r0>=5443n+CL(490n*e0,3n)};
+}
+const rows=[[208,769,19,0,true,true,true],[8548,3005,19,0,false,false,true],[8554,3007,19,2,false,false,true]];
+console.log(how(rows.map(q=>run(...q))));

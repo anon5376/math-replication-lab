@@ -1,0 +1,33 @@
+# Exact physical gap-route mixed interval proof for the negative-thirteen frontier
+
+This is an independent faster certificate for the literal actual e=13,n=2 source terms left by the tight analytic frontier. It neither assumes actual W is monotone nor discards any B filler. It uses actual source words for the upper mean and true Apéry representations for the lower conductor.
+
+Fix $R,s$. Then $A,B,u,x$ are fixed and $a$ increases by $2A$ per ordered price step $j=T/2$. The labels $(t,r)$ with $0\le t<8,0\le r<A$ still index each physical original residue exactly once through $ta+8rB\bmod8A$, separately at each price (there is no need for the same numerical residue to retain its label). The actual normalized origin $o=f+i u+k a$ stays in a fixed residue $p=o\bmod A$ because $a\bmod A$ is fixed. The three true kernel mode menus have 24 starts; physical phase representatives $t=1,4,7$ give the largest phase offsets in their respective groups of sizes 2,3,3. Every possible normalized word has nondecreasing affine cost in $a$, since $o=(\ell_f+k)a+i u-dx$ with $\ell_f+k\ge0$, every positive ray costs $4a$ and normalized residue arithmetic is unchanged. Thus the true original conductor and genus are individually nondecreasing in ordered price (the original residue labels may permute).
+
+## Upper original mean from explicit route sums
+
+In a phase, choose either its actual 12 starts with $i=0$, or all 24. Sort those actual residues on the A-circle (collapse duplicate positions to their cheapest real start if necessary). A cyclic gap of size $g$ from actual left and right starts of costs $l,h$ has locations $y=0,\ldots,g-1$ measured from the left. At location $y$, the legal left cost is $l+yB$. The legal first right wind has $\ell=g-y$, $N=\lceil\ell/s\rceil$, $b=Ns-\ell\ge0$, and cost $h+Nw+bB$. This is the true physical wording identity, not an ideal cost. We select the left route for $0\le y<n$, right otherwise, with
+$$
+ n=\operatorname{clip}_{[0,g]}\left(1+\left\lfloor\frac{g w+s(h-l)}{sB+w}\right\rfloor\right).
+$$
+This split is only a choice of real routes, not a claim about the actual minimum. If $g-n=qs+r$, the right interval ray sum is $s q(q+1)/2+(q+1)r$, and the filler sum is $s$ times the ray sum minus $(g-n)(g-n+1)/2$. This follows by summing real $\ell=1,\dots,g-n$, so every position and every nonnegative filler is counted once. The left sum is $nl+B n(n-1)/2$. Take the smaller total obtained from the two choices of actual start sets in that group. Adding all groups with weights 2,3,3 and adding the exact phase shift $28Aa$ yields an upper bound for the sum of original Apéry values. Subtracting $m(m-1)/2$ and dividing by $m=8A$ gives a valid integer genus upper bound, with exact divisibility checked.
+
+## Lower original conductor from true literal phase heads
+
+Probe the two largest-subset-gap candidates for each chosen group (one largest gap from each of the two actual origin sets) at the integer neighbours of the weighted and unweighted rate split. The location does not matter for proof validity: any computed actual Apéry representative yields a lower bound on the actual conductor. Compute its exact reduced position value using **all 24 actual starts** and pure B plus the exact physical winds, never just the subset used for the mean. For $s<13$ keep a full literal period $s/\gcd(s,13)$. For $s\ge13$, within a constant floor block, increasing wind count increases price; after the first positive wind, starts of later blocks have ray count rising by at least $R-1$ and their fillers in $[0,12]$, so $(R-1)w>12B$ forces later block starts to cost more. Thus it suffices to consider the first wind and the first floor crossing, with exact nonnegative filler. This is independently verified by source Dijkstra controls, notably the failed no-filler case R22,s13 and literal near R10,s265 where the route bound is appropriately allowed to be weak.
+
+The physical head tested in each group is equivalent to $ta+8y$ for the corresponding literal original phase. Take the maximum over all tested heads and subtract $8A-1$ to obtain a lower bound $c_{\rm lo}$ for its actual source conductor. The physical head is computed independently from the mean route sum; no averaging loss is allowed to modify the original residue.
+
+## Certified mixed intervals and exact fallback
+
+At endpoints $l,u$ of an interval of physical prices in the remaining analytic set, a positive integer cross margin $4c_{\rm lo}(l)-5g_{\rm up}(u)$ certifies every price in that entire interval, by the actual monotonicity of conductor/genus. If insufficient, evaluate exact original conductor and genus in the fixed-price 24-start strip engine and use the exact cross margin; recursively bisect only if that is not positive. All fallback arithmetic is bounded before Number is used; the exact BigInt corridor/no-ceiling graph independently audits each aspect extremum. A failed cheap cross inequality is a method failure, not a numerical Wilf counterexample. All widths, price counts, and two coverage modes are disjointly reconciled.
+
+
+
+# Exact pure-B dominance, and why unweighted gaps give a false test
+
+This is a cheap exact fallback for the literal negative-thirteen source, not an additional cut in the analytic count. At a fixed physical price, compute the maximum of the actual 24-start pure-B lower envelope in each phase. Every positive wind uses at least one ray, and its actual start costs at least $-x$, so if each pure-B maximum is at most $w-x$, no positive wind can improve any physical representative. The pure-B result is then the **exact** original Apéry set.
+
+Computing this test and the exact pure-B statistics is inexpensive: sort the actual normalized origin positions. In a gap of length $g$, all 24 pure-B offers from those origins have the same slope $B$, with no interior wrap. Find the least actual offer $z$ at its left endpoint; the gap maximum is $z+(g-1)B$, and its exact sum is $g(2z+(g-1)B)/2$. Apply the physical phase weights $2,3,3$ and exact phase shifts. Independent original Dijkstra finds exactly the same conductor and genus whenever dominance is certified; otherwise retain the full nonnegative physical wind calculation.
+
+The tempting unweighted criterion "largest actual geometric gap times B is at most w" is **false**. At actual R34,s137,T734 it passes, yet pretending all winds are dominated gives conductor 198,580,342 and genus 95,387,739; the original exact source instead has conductor 178,067,470 and genus 94,084,139. Actual start costs matter. At the same width and T1486 the weighted true test passes and both exact original statistics agree (conductor 271,950,508, genus 140,587,369). Four more genuine source pairs show the same distinction.
